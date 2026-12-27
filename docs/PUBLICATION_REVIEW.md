@@ -1,6 +1,6 @@
 # Publication review
 
-This is a review version of the existing `50s-zerotohero/neuron-basis` repository. **The repository remains private.** Changing it to public is outside the current preparation work.
+This page documents the publication review of `50s-zerotohero/neuron-basis`. Preparation was completed while the repository was private. **The repository is now public, following the owner's explicit request.** The visibility change did not involve additional model experiments or interventions.
 
 ## Included
 

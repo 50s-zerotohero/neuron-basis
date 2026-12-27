@@ -2,7 +2,7 @@
 
 An exploratory study of MLP neurons involved in recalling an athlete's sport with Qwen3-4B, together with a local analysis UI. Candidates were ranked by their estimated contribution to a contrastive score between sports on S1/S2 prompts. Interventions were evaluated on held-out E1/E2 prompts, and candidates were compared with Neuron Lens and J-Lens readouts.
 
-**Publication preparation: this repository remains private for review.** Original code is licensed under [MIT](LICENSE). Third-party material retains the terms listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Original code is licensed under [MIT](LICENSE). Third-party material retains the terms listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Start here
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Inspect the explicit file list for the private publication-preparation commit."""
+"""Inspect the explicit file list for the published research repository."""
 from pathlib import Path
 import argparse
 import csv
@@ -73,7 +73,7 @@ def main():
         excluded=['model weights','all-layer tensors','complete catalog','J-Lens fit binary',
                   'full frozen archives','API caches','personal local previews','activation-context excerpts'],
         local_links_valid=True,credential_patterns_found=0,personal_absolute_paths_found=0,
-        repository_visibility_expected='private',license='MIT for original code; third-party terms retained',
+        repository_visibility_expected='public',license='MIT for original code; third-party terms retained',
         additional_model_experiments=0)
     (ROOT/'docs/publication-checks.json').write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(result,ensure_ascii=False,indent=2))

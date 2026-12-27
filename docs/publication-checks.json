@@ -1,7 +1,7 @@
 {
   "status": "passed",
   "payload_files": 917,
-  "payload_bytes": 14141846,
+  "payload_bytes": 14141990,
   "maximum_file_bytes": 2886043,
   "excluded": [
     "model weights",
@@ -16,7 +16,7 @@
   "local_links_valid": true,
   "credential_patterns_found": 0,
   "personal_absolute_paths_found": 0,
-  "repository_visibility_expected": "private",
+  "repository_visibility_expected": "public",
   "license": "MIT for original code; third-party terms retained",
   "additional_model_experiments": 0
 }

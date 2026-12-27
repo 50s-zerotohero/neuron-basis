@@ -6,5 +6,5 @@ Read the [shared agent guide](docs/AGENT_GUIDE.md) before starting the UI or cho
 - For documentation or publication preparation, use model-free checks. Documenting a GPU/browser procedure does not authorize executing it. Follow the user's current scope; existing authorization for live testing does not need to be requested again.
 - Preserve fixed research inputs and results. Keep new outputs separate, and do not stage weights, tensors, caches, or UI output files.
 - Keep repository documentation in English. Retain original Japanese source artifacts and quoted UI labels unless their translation is requested.
-- Keep the repository private unless the user explicitly authorizes a visibility change.
+- Preserve the current repository visibility unless the user explicitly authorizes a change.
 - Report which checks actually ran. Distinguish CPU, GPU, and browser passes from source review and skipped checks.

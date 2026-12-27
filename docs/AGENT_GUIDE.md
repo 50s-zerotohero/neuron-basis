@@ -206,4 +206,4 @@ uv run python scripts/check_publication.py
 
 This checks the explicit distribution list, file types/sizes, known credential patterns, personal absolute paths, and local Markdown links, then refreshes `docs/publication-file-list.csv` and `docs/publication-checks.json`. Include those metadata changes in a documentation commit when needed.
 
-Keep the repository private and stage only files belonging to the requested change. Historical local files may be untracked intentionally.
+Preserve the current repository visibility unless explicitly instructed otherwise, and stage only files belonging to the requested change. Historical local files may be untracked intentionally.
