@@ -6,7 +6,6 @@ An exploratory study of MLP neurons involved in recalling an athlete's sport wit
 
 ## Start here
 
-- [English article](docs/ARTICLE.md) / [Original Japanese Zenn draft](articles/neuron-basis-recall.md) / [Japanese PDF](exports/neuron-basis-recall.pdf)
 - [Results, counterexamples, and limitations](docs/RESULTS.md)
 - [Reproduction guide](docs/REPRODUCIBILITY.md) / [Distributed data and omissions](docs/DATA.md)
 - [Publication review](docs/PUBLICATION_REVIEW.md) / [File inventory](docs/publication-file-list.csv)
