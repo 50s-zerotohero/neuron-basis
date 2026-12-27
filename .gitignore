@@ -37,6 +37,7 @@ docs/*
 !docs/publication-file-list.csv
 !docs/publication-checks.json
 !docs/local-lab-guide.md
+!docs/AGENT_GUIDE.md
 images/neuron-basis-recall/image-edit-provenance-v2.json
 core
 core.*

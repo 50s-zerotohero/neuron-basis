@@ -5,6 +5,7 @@ This is a review version of the existing `50s-zerotohero/neuron-basis` repositor
 ## Included
 
 - Source code and CPU tests for experiments, scoring, interventions, lenses, and the local UI.
+- An English shared agent guide for UI startup and CPU/GPU/browser checks, referenced by `AGENTS.md`, `CLAUDE.md`, and README. GPU/browser commands are documented procedures and were not executed for this documentation change.
 - A portable model-experiment entry point that verifies the lightweight distribution, plus model-free reaggregation of saved results.
 - Inputs for 16 athletes, 64 baseline records, 544 intervention records, candidate lists, tables, and figures.
 - 88 interpretation cards containing automated descriptions, readouts, and observations, with activation-context excerpts removed.
@@ -35,6 +36,8 @@ The following checks were completed using a separate directory containing only t
 No additional model experiments or interventions were performed. The full GPU workflow has not been rerun through the portable entry point. The English documentation changes do not alter scientific inputs, recorded scores, or experiment code.
 
 Translation checks confirmed unchanged data in all six result tables, unchanged commands in all 12 README/reproduction-guide Bash blocks, and retention of the article's 13 external research links. Distribution hashes, saved-result reaggregation, and frozen-original hashes were verified again. The export helper now leaves curated English documents untouched when rebuilding the data bundle.
+
+For the shared agent guide, all 133 CPU tests passed again using the existing environment; portable input validation and saved-result reaggregation also succeeded without model loading. The guide's 14 Bash blocks passed syntax checks, referenced test files exist, and all three entry points link to it. GPU and Playwright integration checks were reviewed from source only and were not executed.
 
 ## Language scope
 

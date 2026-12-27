@@ -11,6 +11,10 @@ The full local archive is excluded from the lightweight distribution. See
 The UI currently uses Japanese labels. This English guide quotes the actual
 button names so they can be matched to the interface.
 
+For agent-oriented startup and test procedures, use the
+[shared Codex / Claude Code guide](AGENT_GUIDE.md). It distinguishes model-free
+checks from live GPU/browser tests and documents their state prerequisites.
+
 ## Setup
 
 Install [uv](https://docs.astral.sh/uv/), then run:

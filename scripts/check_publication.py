@@ -8,12 +8,12 @@ import json
 import re
 
 ROOT=Path(__file__).resolve().parents[1]
-DOCS=['REPRODUCIBILITY.md','DATA.md','RESULTS.md','ARTICLE.md','PUBLICATION_REVIEW.md',
+DOCS=['AGENT_GUIDE.md','REPRODUCIBILITY.md','DATA.md','RESULTS.md','ARTICLE.md','PUBLICATION_REVIEW.md',
       'publication-file-list.csv','publication-checks.json','local-lab-guide.md']
 
 
 def files():
-    result={ROOT/x for x in ['.gitattributes','.gitignore','README.md','LICENSE','THIRD_PARTY_NOTICES.md','pyproject.toml','pytest.ini','uv.lock']}
+    result={ROOT/x for x in ['.gitattributes','.gitignore','AGENTS.md','CLAUDE.md','README.md','LICENSE','THIRD_PARTY_NOTICES.md','pyproject.toml','pytest.ini','uv.lock']}
     for folder,pattern in [('neuron_basis','*.py'),('experiments','*.py'),('scripts','*.py'),('scripts','*.sh'),('tests','*.py')]:
         result.update((ROOT/folder).glob(pattern))
     result.update(p for p in (ROOT/'web').rglob('*') if p.is_file())
