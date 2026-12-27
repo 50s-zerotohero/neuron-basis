@@ -105,3 +105,5 @@ Source code for the earlier 10-person pilots, roster collection, and archiving i
 The [existing Japanese PDF](../exports/neuron-basis-recall.pdf) is included. `scripts/export_zenn_neuron_pdf.py` is an article-specific helper. In addition to the base environment, it requires BeautifulSoup, fontTools, MarkdownIt, PyYAML, Pillow, PyMuPDF, and Playwright's Chromium. Its current font configuration assumes Windows Meiryo fonts accessible from WSL. Font files are not distributed.
 
 PDF export is unnecessary for model experiments or saved-result aggregation. The [English article](ARTICLE.md) is provided as Markdown; the original Japanese PDF and illustration labels are retained.
+
+The outdated Japanese Markdown source is retained only in the local workspace and excluded from Git. Regenerating the Japanese PDF with the helper requires that local source; a fresh clone includes the PDF but not its archived Markdown input.

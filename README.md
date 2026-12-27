@@ -11,7 +11,7 @@ Original code is licensed under [MIT](LICENSE). Third-party material retains the
 - [Reproduction guide](docs/REPRODUCIBILITY.md) / [Distributed data and omissions](docs/DATA.md)
 - [Publication review](docs/PUBLICATION_REVIEW.md) / [File inventory](docs/publication-file-list.csv)
 
-The repository documentation is in English. The Japanese draft, PDF, and original illustration labels are retained. English captions explain the illustrations. Saved experimental records and generated token strings are preserved verbatim; the local UI currently uses Japanese labels.
+The repository documentation is in English. The Japanese PDF and original illustration labels are retained. English captions explain the illustrations. The outdated Japanese draft is kept locally and excluded from Git. Saved experimental records and generated token strings are preserved verbatim; the local UI currently uses Japanese labels.
 
 ## Results at a glance
 

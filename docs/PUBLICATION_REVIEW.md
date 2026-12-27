@@ -10,7 +10,7 @@ This page documents the publication review of `50s-zerotohero/neuron-basis`. Pre
 - Inputs for 16 athletes, 64 baseline records, 544 intervention records, candidate lists, tables, and figures.
 - 88 interpretation cards containing automated descriptions, readouts, and observations, with activation-context excerpts removed.
 - Small tables documenting the original 100-person cohort and supplemental samples.
-- English repository documentation and article translation, the original Japanese article and PDF, three article illustrations, reproduction instructions, and differences between the historical and portable runners.
+- English repository documentation and article translation, the Japanese PDF, three article illustrations, reproduction instructions, and differences between the historical and portable runners. The outdated Japanese article source is retained locally and excluded from Git.
 - The owner's chosen MIT license for original code, with separate third-party attribution and terms.
 
 ## Excluded
@@ -41,6 +41,6 @@ For the shared agent guide, all 133 CPU tests passed again using the existing en
 
 ## Language scope
 
-README, reproduction instructions, data documentation, results, and the article preview are in English. The original Japanese Zenn draft, PDF, and illustration labels are retained. English captions explain the figures. Archived records and multilingual token readouts remain verbatim. The local UI still uses Japanese labels, which are quoted in its English guide.
+README, reproduction instructions, data documentation, results, and the article preview are in English. The Japanese PDF and illustration labels are retained. The outdated Japanese Zenn draft is kept only in the local workspace. English captions explain the figures. Archived records and multilingual token readouts remain verbatim. The local UI still uses Japanese labels, which are quoted in its English guide.
 
 [File inventory, sizes, and SHA256 hashes](publication-file-list.csv) / [File-check record](publication-checks.json) / [Reproduction guide](REPRODUCIBILITY.md) / [Results](RESULTS.md)

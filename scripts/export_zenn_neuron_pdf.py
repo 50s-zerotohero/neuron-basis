@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Export the current Zenn draft as a Japanese A4 PDF; no model calls.
 
-Requires MarkdownIt, BeautifulSoup, PyYAML, fontTools, Playwright/Chromium and
-PyMuPDF. PDF verification and page previews are written alongside the output.
+Requires the local archived Japanese draft (excluded from Git), MarkdownIt,
+BeautifulSoup, PyYAML, fontTools, Playwright/Chromium and PyMuPDF. PDF verification
+and page previews are written alongside the output.
 """
 from __future__ import annotations
 

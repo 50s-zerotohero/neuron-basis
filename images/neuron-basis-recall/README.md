@@ -21,4 +21,4 @@ Figures 1 and 2 were edited using the built-in `image_gen.imagegen` tool, with `
 
 The source for Figure 3 and the older diagrams is `scripts/draw_zenn_neuron_diagrams.py`. It uses Matplotlib and a specified Japanese font to generate PNG and SVG files. Font binaries are not bundled.
 
-The original Japanese Zenn Markdown is `articles/neuron-basis-recall.md`. In a Zenn-linked repository, place `articles/` and `images/` under the same root. When using the web editor, upload the PNGs and replace the image URLs.
+The outdated Japanese Zenn Markdown is retained only in the local workspace and excluded from Git. The illustrations remain available for the English article and research documentation.

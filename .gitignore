@@ -6,6 +6,7 @@ __pycache__/
 .env.*
 .cache/
 .publication/
+/articles/
 **/*.pt
 **/*.pth
 **/*.safetensors

@@ -1,6 +1,6 @@
 # Can We Read LLM Neurons? Testing Ideas from Neuron Basis Research
 
-This is the English version of the [original Japanese Zenn draft](../articles/neuron-basis-recall.md). The original Japanese illustrations are retained, with English captions below. The [existing PDF](../exports/neuron-basis-recall.pdf) is in Japanese.
+This is an English rendering of the research article. The outdated Japanese Zenn draft is kept locally and is not distributed in this repository. The original Japanese illustrations are retained, with English captions below. The [existing PDF](../exports/neuron-basis-recall.pdf) is in Japanese.
 
 Ask an LLM, "What sport does this athlete play?" and it may answer, "Baseball."
 

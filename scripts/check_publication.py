@@ -23,7 +23,6 @@ def files():
     result.update(ROOT/'data'/x for x in ['README.md','JLENS.md'])
     result.update(ROOT/'data/factual_recall'/x for x in ['pilot10.json','pilot10-protocol.json',
         'pilot10-protocol-v2.json','pilot10-protocol-v3.json','pilot10-errata.json'])
-    result.add(ROOT/'articles/neuron-basis-recall.md')
     result.add(ROOT/'exports/neuron-basis-recall.pdf')
     result.update(ROOT/'images/neuron-basis-recall'/x for x in ['README.md','residual-workspace-v2.png',
         'swiglu-jlens-v2.png','fixed-output-direction.png','fixed-output-direction.svg',
@@ -71,7 +70,8 @@ def main():
     result=dict(status='passed',payload_files=len(rows),payload_bytes=total,
         maximum_file_bytes=max(r['bytes'] for r in rows),
         excluded=['model weights','all-layer tensors','complete catalog','J-Lens fit binary',
-                  'full frozen archives','API caches','personal local previews','activation-context excerpts'],
+                  'full frozen archives','API caches','personal local previews','activation-context excerpts',
+                  'outdated Japanese article source'],
         local_links_valid=True,credential_patterns_found=0,personal_absolute_paths_found=0,
         repository_visibility_expected='public',license='MIT for original code; third-party terms retained',
         additional_model_experiments=0)

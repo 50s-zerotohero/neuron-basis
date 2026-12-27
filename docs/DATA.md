@@ -26,4 +26,4 @@ Neuron Lens descriptions are automatically generated hypotheses about roles. J-L
 
 ## Translation
 
-English documentation is a presentation layer over the same saved results. Original records, source metadata, multilingual token strings, and the original Japanese article, PDF, and illustration labels are retained unchanged.
+English documentation is a presentation layer over the same saved results. Original records, source metadata, multilingual token strings, and the Japanese PDF and illustration labels are retained unchanged. The outdated Japanese article source is retained locally and excluded from Git.
