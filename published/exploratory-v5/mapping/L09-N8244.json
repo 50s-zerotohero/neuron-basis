@@ -1,0 +1,352 @@
+{
+  "layer": 9,
+  "neuron": 8244,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 9,
+        "neuron": 8244,
+        "pole": 1,
+        "fires": "\"when\" and \"the first/correct/complete\" in narrative time-setting",
+        "fires_conf": 0.5,
+        "writes": "Chinese quality and correctness words (正确的, 首先, 第一个)",
+        "writes_conf": 0.30000001192092896,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 9,
+        "neuron": 8244,
+        "pole": -1,
+        "fires": "Portuguese and Brazilian names/places",
+        "fires_conf": 0.800000011920929,
+        "writes": "Brazilian, Portuguese and Oliveira-related terms",
+        "writes_conf": 0.699999988079071,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 9,
+        "neuron": 8244,
+        "pole": 1,
+        "write_R_str": "正确的 | 首先 | 第一个 | 预言 | 科学家 |  Spokane | 原型 | 命令",
+        "write_S_str": "assing |  nomin |  Dich | 蜒 | 赃 | ña |  Cla | 运气",
+        "read_R_str": "开门 | emsp | 的第一个 |  organisations | 第一个 |  successors |  Dad | ooth",
+        "read_S_str": "突如其 | 专线 | 码 | 人才培养 | 深情 | 琅 | 来电 | 惊喜"
+      },
+      {
+        "layer": 9,
+        "neuron": 8244,
+        "pole": -1,
+        "write_R_str": " Brazilian |  Portuguese |  Brazil |  highlighted |  Portugal |  impactful |  highlighting |  whatsapp",
+        "write_S_str": "abela | 葡萄牙 | ização | igos | apia |  Lisbon |  Oliveira |  Essence",
+        "read_R_str": "vais |  Portugal | indre | [at | 葡萄牙 | 茫 | 干预 | 雷斯",
+        "read_S_str": "辅助 | 葡萄牙 | inho |  Oliveira |  Portuguese |  João | 咖啡 |  Portugal"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L9/mlp8244",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 9,
+    "neuron": 8244,
+    "output_norm": 1.1145938634872437,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 106536,
+        "text": "黄河",
+        "cosine": 0.04936401546001434
+      },
+      {
+        "id": 119047,
+        "text": "潼",
+        "cosine": 0.04765787720680237
+      },
+      {
+        "id": 52513,
+        "text": "-eyed",
+        "cosine": 0.0451059527695179
+      },
+      {
+        "id": 101359,
+        "text": "实际上",
+        "cosine": 0.04343438148498535
+      },
+      {
+        "id": 104839,
+        "text": "郑州",
+        "cosine": 0.04327187314629555
+      },
+      {
+        "id": 92222,
+        "text": "(Packet",
+        "cosine": 0.04303813353180885
+      },
+      {
+        "id": 59272,
+        "text": "XB",
+        "cosine": 0.043023768812417984
+      },
+      {
+        "id": 99897,
+        "text": "汉",
+        "cosine": 0.0428924523293972
+      },
+      {
+        "id": 100167,
+        "text": "雪",
+        "cosine": 0.042759187519550323
+      },
+      {
+        "id": 117221,
+        "text": "民主党",
+        "cosine": 0.042651571333408356
+      },
+      {
+        "id": 102384,
+        "text": "基本上",
+        "cosine": 0.04256019741296768
+      },
+      {
+        "id": 66196,
+        "text": "-thumb",
+        "cosine": 0.04244499281048775
+      },
+      {
+        "id": 104467,
+        "text": "新疆",
+        "cosine": 0.04207998514175415
+      },
+      {
+        "id": 104073,
+        "text": "革命",
+        "cosine": 0.04202491417527199
+      },
+      {
+        "id": 102051,
+        "text": "武汉",
+        "cosine": 0.041400015354156494
+      },
+      {
+        "id": 93079,
+        "text": "whelming",
+        "cosine": 0.04095315560698509
+      },
+      {
+        "id": 104803,
+        "text": "陕西",
+        "cosine": 0.04094241186976433
+      },
+      {
+        "id": 29941,
+        "text": "�数",
+        "cosine": 0.04075805842876434
+      },
+      {
+        "id": 110650,
+        "text": "当选",
+        "cosine": 0.040547583252191544
+      },
+      {
+        "id": 52493,
+        "text": "-Length",
+        "cosine": 0.04041923210024834
+      }
+    ],
+    "negative": [
+      {
+        "id": 95314,
+        "text": " Oliveira",
+        "cosine": 0.0667271837592125
+      },
+      {
+        "id": 112334,
+        "text": "葡萄牙",
+        "cosine": 0.06342808902263641
+      },
+      {
+        "id": 47623,
+        "text": " Santos",
+        "cosine": 0.05849654600024223
+      },
+      {
+        "id": 77702,
+        "text": " Maduro",
+        "cosine": 0.05768993869423866
+      },
+      {
+        "id": 96646,
+        "text": " brazil",
+        "cosine": 0.056927479803562164
+      },
+      {
+        "id": 42188,
+        "text": " Portuguese",
+        "cosine": 0.05502646788954735
+      },
+      {
+        "id": 82649,
+        "text": " Venezuelan",
+        "cosine": 0.054490260779857635
+      },
+      {
+        "id": 33311,
+        "text": " Portugal",
+        "cosine": 0.05229548364877701
+      },
+      {
+        "id": 107576,
+        "text": "安徽省",
+        "cosine": 0.05229081213474274
+      },
+      {
+        "id": 34983,
+        "text": " Brazilian",
+        "cosine": 0.05226459726691246
+      },
+      {
+        "id": 123577,
+        "text": "燊",
+        "cosine": 0.05077256262302399
+      },
+      {
+        "id": 92080,
+        "text": " functionalities",
+        "cosine": 0.050563450902700424
+      },
+      {
+        "id": 139234,
+        "text": "ないです",
+        "cosine": 0.049701377749443054
+      },
+      {
+        "id": 41925,
+        "text": " Brasil",
+        "cosine": 0.04943331331014633
+      },
+      {
+        "id": 135970,
+        "text": " João",
+        "cosine": 0.04941710829734802
+      },
+      {
+        "id": 114119,
+        "text": "重点工作",
+        "cosine": 0.04933296516537666
+      },
+      {
+        "id": 118633,
+        "text": "内马尔",
+        "cosine": 0.04932756349444389
+      },
+      {
+        "id": 114495,
+        "text": "重点领域",
+        "cosine": 0.04918322339653969
+      },
+      {
+        "id": 141910,
+        "text": " proximité",
+        "cosine": 0.04870416596531868
+      },
+      {
+        "id": 85112,
+        "text": " Nunes",
+        "cosine": 0.048603031784296036
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q8073510",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -2.6875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q8073510",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -2.15625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q8073510",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -1.6015625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q8073510",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -2.6875,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "16432a4de6e09045a20846775b885be28658f644701367da803da2e1c772615a"
+}

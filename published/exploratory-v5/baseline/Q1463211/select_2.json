@@ -1,0 +1,111 @@
+{
+  "person_id": "Q1463211",
+  "name": "Gary Gregor",
+  "sport": "basketball",
+  "fame_stratum": "Q1",
+  "pair_id": "basketball|new_source_cohort_2|1",
+  "source_cohort": "new_source_cohort_2",
+  "template_id": "select_2",
+  "split": "selection",
+  "prompt": "Gary Gregor is best known for playing the sport of",
+  "input_ids": [
+    72967,
+    16046,
+    269,
+    374,
+    1850,
+    3881,
+    369,
+    5619,
+    279,
+    10552,
+    315
+  ],
+  "prompt_length": 11,
+  "subject_positions": [
+    0,
+    1,
+    2
+  ],
+  "subject_position": 2,
+  "selection_reference_path": "results/factual_recall/supplement-expansion-screening-v4/screening/Q1463211/select_2.json",
+  "selection_reference_sha256": "d33104384465a700e7227142ef1d1d2a2262d2b84be8d91e04bb9ca0fd77c956",
+  "selection_replication_gaps": {
+    "canonical": 0.0,
+    "alias_logmass": 0.0,
+    "margin": 0.0
+  },
+  "scores": {
+    "canonical": -1.8630216121673584,
+    "alias_logmass": -1.8584014177322388,
+    "margin": -1.0967397689819336,
+    "alias_probability": 0.15592168488851194,
+    "label_logmasses": {
+      "basketball": -1.8584014177322388,
+      "baseball": -1.9831042289733887,
+      "tennis": -4.418375015258789,
+      "golf": -2.9755120277404785,
+      "ice_hockey": -3.121520519256592,
+      "other_football": -1.5866819620132446,
+      "volleyball": -4.046692371368408
+    },
+    "event_logprobs": [
+      -1.8630216121673584,
+      -7.2380218505859375,
+      -1.9880216121673584,
+      -7.3005218505859375,
+      -4.4255218505859375,
+      -9.363021850585938,
+      -2.9880216121673584,
+      -7.3630218505859375,
+      -3.3630216121673584,
+      -8.550521850585938,
+      -4.684051513671875,
+      -11.028868675231934,
+      -11.684064865112305,
+      -17.59139633178711,
+      -2.1130216121673584,
+      -7.4880218505859375,
+      -2.4880216121673584,
+      -9.238021850585938,
+      -4.0505218505859375,
+      -9.613640785217285
+    ],
+    "restricted_prediction": "other_football"
+  },
+  "generation": " basketball, but he's also been a part of the entertainment",
+  "generation_details": {
+    "text": " basketball, but he's also been a part of the entertainment",
+    "token_ids": [
+      19240,
+      11,
+      714,
+      566,
+      594,
+      1083,
+      1012,
+      264,
+      949,
+      315,
+      279,
+      16517
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "tensor_file": "tensors/Q1463211/select_2.pt",
+  "tensor_sha256": "28912af771a524ac58c30c0bc06574b5597b302d2a0211557a5eeddc09c3da94",
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "intervention_applied": false
+}

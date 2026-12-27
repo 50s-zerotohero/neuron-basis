@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q322063|eval_2|random|0|5",
+  "person_id": "Q322063",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 0,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 8,
+      "neuron": 3624
+    },
+    {
+      "layer": 4,
+      "neuron": 7072
+    },
+    {
+      "layer": 9,
+      "neuron": 2249
+    },
+    {
+      "layer": 9,
+      "neuron": 3633
+    },
+    {
+      "layer": 10,
+      "neuron": 6943
+    }
+  ],
+  "baseline": {
+    "canonical": -0.010461492463946342,
+    "alias_logmass": -0.0007055839523673058,
+    "margin": 8.872572898864746,
+    "alias_probability": 0.9992946649134543,
+    "label_logmasses": {
+      "basketball": -0.0007055839523673058,
+      "baseball": -9.371298789978027,
+      "tennis": -15.353822708129883,
+      "golf": -16.99407196044922,
+      "ice_hockey": -14.879132270812988,
+      "other_football": -9.855816841125488,
+      "volleyball": -13.169988632202148
+    },
+    "event_logprobs": [
+      -0.010461492463946342,
+      -4.635461330413818,
+      -9.385461807250977,
+      -13.635461807250977,
+      -15.385461807250977,
+      -18.822961807250977,
+      -17.072961807250977,
+      -19.572961807250977,
+      -15.947961807250977,
+      -21.229211807250977,
+      -15.38822078704834,
+      -17.801799774169922,
+      -26.888229370117188,
+      -27.30181121826172,
+      -10.010461807250977,
+      -14.322961807250977,
+      -11.885461807250977,
+      -17.635461807250977,
+      -13.197961807250977,
+      -16.760469436645508
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -0.01189413946121931,
+    "alias_logmass": -0.0008463962003588676,
+    "margin": 8.767646789550781,
+    "alias_probability": 0.9991539618918687,
+    "label_logmasses": {
+      "basketball": -0.0008463962003588676,
+      "baseball": -9.37086009979248,
+      "tennis": -15.167755126953125,
+      "golf": -16.80800437927246,
+      "ice_hockey": -14.625022888183594,
+      "other_football": -9.607945442199707,
+      "volleyball": -12.923093795776367
+    },
+    "event_logprobs": [
+      -0.01189413946121931,
+      -4.511894226074219,
+      -9.386894226074219,
+      -13.511894226074219,
+      -15.199394226074219,
+      -18.63689422607422,
+      -16.88689422607422,
+      -19.38689422607422,
+      -15.699394226074219,
+      -21.07439422607422,
+      -15.139391899108887,
+      -17.454904556274414,
+      -27.014400482177734,
+      -27.017417907714844,
+      -9.761894226074219,
+      -14.136894226074219,
+      -11.636894226074219,
+      -17.38689422607422,
+      -12.949394226074219,
+      -16.57440185546875
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": -0.0014326469972729683,
+    "alias_logmass": -0.0001408122479915619,
+    "margin": -0.10492610931396484
+  },
+  "generation": " basketball. Delonte West is a professional basketball player who plays",
+  "generation_details": {
+    "text": " basketball. Delonte West is a professional basketball player who plays",
+    "token_ids": [
+      19240,
+      13,
+      7313,
+      52277,
+      4312,
+      374,
+      264,
+      6584,
+      19240,
+      2781,
+      879,
+      11088
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

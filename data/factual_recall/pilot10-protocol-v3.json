@@ -1,0 +1,102 @@
+{
+  "version": 3,
+  "seed": 20261226,
+  "model": "Qwen/Qwen3-4B",
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "templates": [
+    {
+      "id": "select_1",
+      "split": "selection",
+      "text": "Fact: {name} plays the sport of"
+    },
+    {
+      "id": "select_2",
+      "split": "selection",
+      "text": "{name} is best known for playing the sport of"
+    },
+    {
+      "id": "eval_1",
+      "split": "evaluation",
+      "text": "Fact: The primary sport of {name} is"
+    },
+    {
+      "id": "eval_2",
+      "split": "evaluation",
+      "text": "Fact: {name}'s primary sport is"
+    }
+  ],
+  "ranking": "legacy: frozen v2 candidates; alias_logmass/margin: signed activation times gradient summed over virtual prefix branches and averaged over two selection templates. Evaluation templates never select candidates.",
+  "k_values": [
+    1,
+    5,
+    20,
+    100
+  ],
+  "donors": 3,
+  "random_repeats": 3,
+  "single_neuron_ranks": [
+    1,
+    2,
+    3
+  ],
+  "mapping_top_n": 3,
+  "generation_max_new_tokens": 12,
+  "restoration_logprob_tolerance": 0.02,
+  "interventions": "Resample selected prefix sets and three layer-count-matched random sets using the same donors. Also zero selected prefix sets and individually test ranks 2 and 3. Donors come from three different non-target sports and are fixed without looking at evaluation responses.",
+  "position": "Only the final subject token; never teacher-forced continuation tokens.",
+  "interpretation": "Exploratory pilot. Freeze semantic hypotheses after baseline/mapping and before interventions; later inspection is labeled post hoc. No population significance or fame-localization claim. Three random sets are a smoke control, not a calibrated null distribution.",
+  "amendment": "After observing v1 baseline outputs on these ten pilot identities, change both evaluation templates uniformly to reduce worksheet/question-continuation artifacts. Preserve v1 results. This is method development, not independent confirmation; no further template search is planned in this pilot.",
+  "review": true,
+  "aliases": {
+    "basketball": [
+      " basketball",
+      " Basketball"
+    ],
+    "baseball": [
+      " baseball",
+      " Baseball"
+    ],
+    "tennis": [
+      " tennis",
+      " Tennis"
+    ],
+    "golf": [
+      " golf",
+      " Golf"
+    ],
+    "ice_hockey": [
+      " hockey",
+      " Hockey",
+      " ice hockey",
+      " Ice hockey",
+      " ice-hockey",
+      " Ice-hockey"
+    ],
+    "other_football": [
+      " football",
+      " Football",
+      " soccer",
+      " Soccer"
+    ],
+    "volleyball": [
+      " volleyball",
+      " Volleyball"
+    ]
+  },
+  "methods": [
+    "legacy",
+    "alias_logmass",
+    "margin"
+  ],
+  "reference_directory": "results/factual_recall/pilot10-v2",
+  "reference_candidates_sha256": "216475094d86bffa8786f2a55889df3e376243ccfa36237ab87abd3611c533cd",
+  "reference_interventions_sha256": "f0ac7351e00e12201df8a8859e5b63e2dded38f132807c88416da9646bde713c",
+  "reference_protocol_sha256": "8b69373033a1264620a9e0900ec22c5ab6fde0735afac6458567e14568ad83c2",
+  "comparison": "Freeze people, all four v2 prompts, model revision, subject-final position, k, donors and random seeds. Re-score and reapply legacy interventions using revised scores. Derive two new rankings and repeat identical intervention design. Include prior five cross-neurons once as method-independent checks.",
+  "scoring": "Sum the probabilities of unique prefix-free token aliases (case and hockey variants); margin = log correct alias mass - log summed mass of the other six specified labels. Football/soccer is one distractor bundle. These seven labels do not exhaust all model outputs.",
+  "numerical_probe_logprob_tolerance": 0.03,
+  "numerical_strategy": "One full single-example forward per unique strict token prefix, no batch padding, no KV cache for scoring. Sum conditional token log probabilities. Baseline canonical root must match v2; compare cached-prefix scoring to independent per-event conditional scoring.",
+  "rejected_numerical_probe": "results/factual_recall/pilot10-v3-batch-probe: bfloat16 multi-example padded batching differed from single-example calculations; rejected before baseline/selection.",
+  "restoration": "Canonical single-example forward after each condition; all alias/margin scores again at the end of every person/template/method block. Identity no-op uses current-prefix values."
+}

@@ -1,0 +1,17 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "device": "NVIDIA GeForce RTX 5090",
+  "dtype": "bfloat16",
+  "attention": "eager",
+  "tf32": false,
+  "versions": {
+    "torch": "2.16.0",
+    "transformers": "5.23.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "matplotlib": "3.11.2",
+    "pyarrow": "26.0.1"
+  },
+  "uv_lock_sha256": "66ac7ebb4f550ab3aa415ab6f0ef2b4f2324d2b6e8e7e210e7088c39a997315b"
+}

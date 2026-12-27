@@ -1,0 +1,352 @@
+{
+  "layer": 9,
+  "neuron": 2453,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 9,
+        "neuron": 2453,
+        "pole": 1,
+        "fires": "Tkinter/Qt GUI setup code (setupUi, import *) and \"(\" before a closing brace",
+        "fires_conf": 0.4000000059604645,
+        "writes": "travel and tourism: lifestyle, attractions, streets, travel websites",
+        "writes_conf": 0.4000000059604645,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 9,
+        "neuron": 2453,
+        "pole": -1,
+        "fires": "question-mark and blank-line sequences in text, and sys.modules / IPython code",
+        "fires_conf": 0.30000001192092896,
+        "writes": "government, protest, and political unrest: lockdown, reports, officials, pressure",
+        "writes_conf": 0.30000001192092896,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 9,
+        "neuron": 2453,
+        "pole": 1,
+        "write_R_str": " lifestyle | ⏎⏎ |  .⏎⏎ | .’ |  ­ |  overnight |  www |  .",
+        "write_S_str": "izi | isti |  cosy | okin | irut | oky | 你喜欢 | isting",
+        "read_R_str": "灭火 | 你会发现 | stand |  Signs | 符号 | 后者 |  signs | erer",
+        "read_S_str": "围墙 | 乍 | 缺席 | 出局 |  ::= | 完工 | 这辈子 | 瘸"
+      },
+      {
+        "layer": 9,
+        "neuron": 2453,
+        "pole": -1,
+        "write_R_str": "封锁 | 神色 | 紧迫 | 科学技术 | 英特 | 或者其他 | 万户 | 援助",
+        "write_S_str": " morale |  Obl | 触及 | 士 | {_ | [\"_ | 箭 | 引起",
+        "read_R_str": "??⏎⏎ |  %⏎⏎ |  ?⏎⏎ | ?⏎⏎ |  Kart |  numb |  ;⏎⏎ | airy",
+        "read_S_str": " subdiv | 是韩国 | #if | 全民 | 新世纪 | =: | 是不会 | 听话"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L9/mlp2453",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 9,
+    "neuron": 2453,
+    "output_norm": 1.1109693050384521,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 111345,
+        "text": "耶稣",
+        "cosine": 0.029268411919474602
+      },
+      {
+        "id": 112581,
+        "text": "和完善",
+        "cosine": 0.028027694672346115
+      },
+      {
+        "id": 62691,
+        "text": "_fx",
+        "cosine": 0.025974290445446968
+      },
+      {
+        "id": 61039,
+        "text": "_ul",
+        "cosine": 0.025003183633089066
+      },
+      {
+        "id": 91353,
+        "text": "_OPENGL",
+        "cosine": 0.024924051016569138
+      },
+      {
+        "id": 117036,
+        "text": "耶穌",
+        "cosine": 0.024448879063129425
+      },
+      {
+        "id": 67496,
+        "text": "WithDuration",
+        "cosine": 0.024354849010705948
+      },
+      {
+        "id": 38652,
+        "text": "-navigation",
+        "cosine": 0.02420085109770298
+      },
+      {
+        "id": 81582,
+        "text": "_PHP",
+        "cosine": 0.02409878559410572
+      },
+      {
+        "id": 115180,
+        "text": "各行各",
+        "cosine": 0.023943228647112846
+      },
+      {
+        "id": 109326,
+        "text": "教堂",
+        "cosine": 0.023812003433704376
+      },
+      {
+        "id": 116576,
+        "text": "老字号",
+        "cosine": 0.023729367181658745
+      },
+      {
+        "id": 46184,
+        "text": "exe",
+        "cosine": 0.023359743878245354
+      },
+      {
+        "id": 34787,
+        "text": " RouterModule",
+        "cosine": 0.023197179660201073
+      },
+      {
+        "id": 4109,
+        "text": "aign",
+        "cosine": 0.023177294060587883
+      },
+      {
+        "id": 62981,
+        "text": "GetCurrent",
+        "cosine": 0.02296854741871357
+      },
+      {
+        "id": 123763,
+        "text": "鬘",
+        "cosine": 0.02289692498743534
+      },
+      {
+        "id": 79703,
+        "text": " GLsizei",
+        "cosine": 0.022760242223739624
+      },
+      {
+        "id": 33434,
+        "text": "<AM",
+        "cosine": 0.022749891504645348
+      },
+      {
+        "id": 48429,
+        "text": "_Syntax",
+        "cosine": 0.022603178396821022
+      }
+    ],
+    "negative": [
+      {
+        "id": 111831,
+        "text": "冻结",
+        "cosine": 0.03755474463105202
+      },
+      {
+        "id": 85742,
+        "text": "Destroyed",
+        "cosine": 0.03395101800560951
+      },
+      {
+        "id": 105204,
+        "text": "威胁",
+        "cosine": 0.033692438155412674
+      },
+      {
+        "id": 105533,
+        "text": "受灾",
+        "cosine": 0.033638905733823776
+      },
+      {
+        "id": 124856,
+        "text": "สา",
+        "cosine": 0.03359311446547508
+      },
+      {
+        "id": 64655,
+        "text": "ONUS",
+        "cosine": 0.033568210899829865
+      },
+      {
+        "id": 108422,
+        "text": "批次",
+        "cosine": 0.03234027326107025
+      },
+      {
+        "id": 109319,
+        "text": "被迫",
+        "cosine": 0.03198131173849106
+      },
+      {
+        "id": 113333,
+        "text": "被困",
+        "cosine": 0.031226471066474915
+      },
+      {
+        "id": 105361,
+        "text": "一颗",
+        "cosine": 0.031136061996221542
+      },
+      {
+        "id": 96431,
+        "text": "-metadata",
+        "cosine": 0.03113311529159546
+      },
+      {
+        "id": 125198,
+        "text": "руд",
+        "cosine": 0.030600624158978462
+      },
+      {
+        "id": 64730,
+        "text": "shiv",
+        "cosine": 0.0305333249270916
+      },
+      {
+        "id": 109601,
+        "text": "阻碍",
+        "cosine": 0.030401794239878654
+      },
+      {
+        "id": 111721,
+        "text": "遏制",
+        "cosine": 0.030393987894058228
+      },
+      {
+        "id": 110540,
+        "text": "入侵",
+        "cosine": 0.030181365087628365
+      },
+      {
+        "id": 91739,
+        "text": "[${",
+        "cosine": 0.030171142891049385
+      },
+      {
+        "id": 61513,
+        "text": "(Throwable",
+        "cosine": 0.030168328434228897
+      },
+      {
+        "id": 117444,
+        "text": "峰值",
+        "cosine": 0.030123544856905937
+      },
+      {
+        "id": 113732,
+        "text": "要进一步",
+        "cosine": 0.03006812371313572
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q716638",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": -0.09423828125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q716638",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": -0.171875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q716638",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": -0.0888671875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q716638",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": -0.09423828125,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "1ce7d88a9ebaeeddc1801dca0101198b14a951dd550b3375b41afbb9075b8307"
+}

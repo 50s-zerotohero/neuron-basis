@@ -1,0 +1,113 @@
+{
+  "person_id": "Q382303",
+  "name": "Mariano Rivera",
+  "sport": "baseball",
+  "fame_stratum": "Q4",
+  "pair_id": "baseball|original_735|2",
+  "source_cohort": "original_735",
+  "template_id": "select_2",
+  "split": "selection",
+  "prompt": "Mariano Rivera is best known for playing the sport of",
+  "input_ids": [
+    44,
+    8821,
+    78,
+    63110,
+    374,
+    1850,
+    3881,
+    369,
+    5619,
+    279,
+    10552,
+    315
+  ],
+  "prompt_length": 12,
+  "subject_positions": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "subject_position": 3,
+  "selection_reference_path": "results/factual_recall/supplement-screening-v1/screening/Q382303/select_2.json",
+  "selection_reference_sha256": "7e0c675d500eed522eb54a91621589411d89b63363645e90cdd1b8ebc601cbab",
+  "selection_replication_gaps": {
+    "canonical": 0.0,
+    "alias_logmass": 0.0,
+    "margin": 0.0
+  },
+  "scores": {
+    "canonical": -0.0059287878684699535,
+    "alias_logmass": -0.005124329589307308,
+    "margin": 7.764244079589844,
+    "alias_probability": 0.9948887773898452,
+    "label_logmasses": {
+      "basketball": -8.255173683166504,
+      "baseball": -0.005124329589307308,
+      "tennis": -12.0,
+      "golf": -13.058672904968262,
+      "ice_hockey": -13.39361572265625,
+      "other_football": -8.797530174255371,
+      "volleyball": -13.306703567504883
+    },
+    "event_logprobs": [
+      -8.255928993225098,
+      -15.443428993225098,
+      -0.0059287878684699535,
+      -7.130928993225098,
+      -12.005928993225098,
+      -17.13092803955078,
+      -13.068428993225098,
+      -17.69342803955078,
+      -13.880928993225098,
+      -18.66217803955078,
+      -14.363493919372559,
+      -20.2292423248291,
+      -21.301006317138672,
+      -26.541770935058594,
+      -10.068428993225098,
+      -14.818428993225098,
+      -9.130928993225098,
+      -16.38092803955078,
+      -13.318428993225098,
+      -17.758588790893555
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "generation": " baseball, but he also has a unique talent for playing the",
+  "generation_details": {
+    "text": " baseball, but he also has a unique talent for playing the",
+    "token_ids": [
+      19507,
+      11,
+      714,
+      566,
+      1083,
+      702,
+      264,
+      4911,
+      10772,
+      369,
+      5619,
+      279
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "tensor_file": "tensors/Q382303/select_2.pt",
+  "tensor_sha256": "fc1f38e34fc2ad04ad5cc8cf86ff4454a4800c017366c969e3293495d8d97652",
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "intervention_applied": false
+}

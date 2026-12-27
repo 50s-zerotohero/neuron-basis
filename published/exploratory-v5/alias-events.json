@@ -1,0 +1,218 @@
+{
+  "labels": [
+    "basketball",
+    "baseball",
+    "tennis",
+    "golf",
+    "ice_hockey",
+    "other_football",
+    "volleyball"
+  ],
+  "aliases": {
+    "basketball": [
+      " basketball",
+      " Basketball"
+    ],
+    "baseball": [
+      " baseball",
+      " Baseball"
+    ],
+    "tennis": [
+      " tennis",
+      " Tennis"
+    ],
+    "golf": [
+      " golf",
+      " Golf"
+    ],
+    "ice_hockey": [
+      " hockey",
+      " Hockey",
+      " ice hockey",
+      " Ice hockey",
+      " ice-hockey",
+      " Ice-hockey"
+    ],
+    "other_football": [
+      " football",
+      " Football",
+      " soccer",
+      " Soccer"
+    ],
+    "volleyball": [
+      " volleyball",
+      " Volleyball"
+    ]
+  },
+  "events": [
+    {
+      "label": "basketball",
+      "text": " basketball",
+      "ids": [
+        19240
+      ]
+    },
+    {
+      "label": "basketball",
+      "text": " Basketball",
+      "ids": [
+        46489
+      ]
+    },
+    {
+      "label": "baseball",
+      "text": " baseball",
+      "ids": [
+        19507
+      ]
+    },
+    {
+      "label": "baseball",
+      "text": " Baseball",
+      "ids": [
+        37158
+      ]
+    },
+    {
+      "label": "tennis",
+      "text": " tennis",
+      "ids": [
+        31415
+      ]
+    },
+    {
+      "label": "tennis",
+      "text": " Tennis",
+      "ids": [
+        57151
+      ]
+    },
+    {
+      "label": "golf",
+      "text": " golf",
+      "ids": [
+        19120
+      ]
+    },
+    {
+      "label": "golf",
+      "text": " Golf",
+      "ids": [
+        27033
+      ]
+    },
+    {
+      "label": "ice_hockey",
+      "text": " hockey",
+      "ids": [
+        26953
+      ]
+    },
+    {
+      "label": "ice_hockey",
+      "text": " Hockey",
+      "ids": [
+        40242
+      ]
+    },
+    {
+      "label": "ice_hockey",
+      "text": " ice hockey",
+      "ids": [
+        9853,
+        26953
+      ]
+    },
+    {
+      "label": "ice_hockey",
+      "text": " Ice hockey",
+      "ids": [
+        19939,
+        26953
+      ]
+    },
+    {
+      "label": "ice_hockey",
+      "text": " ice-hockey",
+      "ids": [
+        9853,
+        2832,
+        17887
+      ]
+    },
+    {
+      "label": "ice_hockey",
+      "text": " Ice-hockey",
+      "ids": [
+        19939,
+        2832,
+        17887
+      ]
+    },
+    {
+      "label": "other_football",
+      "text": " football",
+      "ids": [
+        8964
+      ]
+    },
+    {
+      "label": "other_football",
+      "text": " Football",
+      "ids": [
+        20761
+      ]
+    },
+    {
+      "label": "other_football",
+      "text": " soccer",
+      "ids": [
+        22174
+      ]
+    },
+    {
+      "label": "other_football",
+      "text": " Soccer",
+      "ids": [
+        37533
+      ]
+    },
+    {
+      "label": "volleyball",
+      "text": " volleyball",
+      "ids": [
+        76067
+      ]
+    },
+    {
+      "label": "volleyball",
+      "text": " Volleyball",
+      "ids": [
+        77179,
+        3959
+      ]
+    }
+  ],
+  "prefixes": [
+    [],
+    [
+      9853
+    ],
+    [
+      19939
+    ],
+    [
+      77179
+    ],
+    [
+      9853,
+      2832
+    ],
+    [
+      19939,
+      2832
+    ]
+  ],
+  "prefix_free": true,
+  "metric": "log sum P(enumerated disjoint alias-prefix events); margin versus sum of other specified labels"
+}

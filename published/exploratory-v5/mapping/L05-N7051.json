@@ -1,0 +1,352 @@
+{
+  "layer": 5,
+  "neuron": 7051,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 5,
+        "neuron": 7051,
+        "pole": 1,
+        "fires": "contracts and agreements (合同, contract, treaty, pact)",
+        "fires_conf": 0.8999999761581421,
+        "writes": "contract/agreement vocabulary (签订, 合约, 协议, treaty)",
+        "writes_conf": 0.8999999761581421,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 5,
+        "neuron": 7051,
+        "pole": -1,
+        "fires": "mid-word fragments inside words (inc⟦ua⟧, Inc⟦ogn⟧ita, 第⟦第⟧)",
+        "fires_conf": 0.20000000298023224,
+        "writes": "bracket/list formatting and citation-style tokens ([, <![, investigations)",
+        "writes_conf": 0.20000000298023224,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 5,
+        "neuron": 7051,
+        "pole": 1,
+        "write_R_str": "签订 | 合约 | 合同 | 契约 |  Contracts |  CONTRACT |  AGRE | 缔",
+        "write_S_str": "合同 | 协议 |  contracts |  agreement |  agreements | 契约 | 谈判 |  contract",
+        "read_R_str": " AGRE |  Agreement | 或多 | toc |  minded |  agreements | omy |  treasury",
+        "read_S_str": " contractual |  renegot |  sophistic | 加盟 |  envis | 契约 |  entrusted |  Bulg"
+      },
+      {
+        "layer": 5,
+        "neuron": 7051,
+        "pole": -1,
+        "write_R_str": "...</ | ...⏎ | [@ |  <![ | ...⏎⏎ | <br | \"># | [",
+        "write_S_str": "zers | asters | ise | /comment | localhost | 有一天 | edImage | 如何去",
+        "read_R_str": "并未 | ‟ |  „ | 并无 | 未必 |  disputes | „ | 激烈",
+        "read_S_str": " unanim | 搀 |  guar |  manoe | 公务 | 第一家 | omencl | eguard"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L5/mlp7051",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 5,
+    "neuron": 7051,
+    "output_norm": 1.100294828414917,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 118820,
+        "text": "履约",
+        "cosine": 0.048933569341897964
+      },
+      {
+        "id": 102369,
+        "text": "签订",
+        "cosine": 0.04728876054286957
+      },
+      {
+        "id": 96865,
+        "text": "´t",
+        "cosine": 0.04660516604781151
+      },
+      {
+        "id": 28111,
+        "text": "´",
+        "cosine": 0.046447042375802994
+      },
+      {
+        "id": 107098,
+        "text": "分手",
+        "cosine": 0.046314068138599396
+      },
+      {
+        "id": 108656,
+        "text": "到期",
+        "cosine": 0.04569647088646889
+      },
+      {
+        "id": 115242,
+        "text": "契约",
+        "cosine": 0.04509059339761734
+      },
+      {
+        "id": 109874,
+        "text": "信赖",
+        "cosine": 0.044711679220199585
+      },
+      {
+        "id": 75005,
+        "text": "¨",
+        "cosine": 0.04272279515862465
+      },
+      {
+        "id": 75490,
+        "text": " AGRE",
+        "cosine": 0.041762083768844604
+      },
+      {
+        "id": 118363,
+        "text": "得天",
+        "cosine": 0.04174818843603134
+      },
+      {
+        "id": 114297,
+        "text": "有效期",
+        "cosine": 0.0414285771548748
+      },
+      {
+        "id": 105616,
+        "text": "约定",
+        "cosine": 0.04100698605179787
+      },
+      {
+        "id": 107534,
+        "text": "保密",
+        "cosine": 0.04043465852737427
+      },
+      {
+        "id": 70559,
+        "text": " Contracts",
+        "cosine": 0.04005938395857811
+      },
+      {
+        "id": 68138,
+        "text": "азвание",
+        "cosine": 0.040029384195804596
+      },
+      {
+        "id": 137474,
+        "text": "рю",
+        "cosine": 0.03998040407896042
+      },
+      {
+        "id": 119205,
+        "text": "缔",
+        "cosine": 0.039897382259368896
+      },
+      {
+        "id": 59959,
+        "text": " secrecy",
+        "cosine": 0.03982718288898468
+      },
+      {
+        "id": 118376,
+        "text": "握手",
+        "cosine": 0.03965268284082413
+      }
+    ],
+    "negative": [
+      {
+        "id": 42836,
+        "text": "/widgets",
+        "cosine": 0.043143130838871
+      },
+      {
+        "id": 104566,
+        "text": "产业发展",
+        "cosine": 0.040088437497615814
+      },
+      {
+        "id": 31827,
+        "text": " [['",
+        "cosine": 0.040025223046541214
+      },
+      {
+        "id": 101007,
+        "text": "畜",
+        "cosine": 0.03989817202091217
+      },
+      {
+        "id": 8617,
+        "text": "ktop",
+        "cosine": 0.03985671326518059
+      },
+      {
+        "id": 116622,
+        "text": "事故发生",
+        "cosine": 0.039419934153556824
+      },
+      {
+        "id": 4318,
+        "text": " [[",
+        "cosine": 0.0394008532166481
+      },
+      {
+        "id": 61146,
+        "text": "-picker",
+        "cosine": 0.0393025279045105
+      },
+      {
+        "id": 123538,
+        "text": "曈",
+        "cosine": 0.03856682777404785
+      },
+      {
+        "id": 111494,
+        "text": "超标",
+        "cosine": 0.03810637816786766
+      },
+      {
+        "id": 109935,
+        "text": "队伍建设",
+        "cosine": 0.03801649808883667
+      },
+      {
+        "id": 33963,
+        "text": "ppy",
+        "cosine": 0.03783376142382622
+      },
+      {
+        "id": 90084,
+        "text": " ['#",
+        "cosine": 0.037435632199048996
+      },
+      {
+        "id": 68221,
+        "text": "={[\n",
+        "cosine": 0.03635463863611221
+      },
+      {
+        "id": 132531,
+        "text": "społ",
+        "cosine": 0.036317095160484314
+      },
+      {
+        "id": 118716,
+        "text": "交通枢纽",
+        "cosine": 0.036261286586523056
+      },
+      {
+        "id": 45937,
+        "text": "=[[",
+        "cosine": 0.03611408919095993
+      },
+      {
+        "id": 58144,
+        "text": " <![",
+        "cosine": 0.0357356071472168
+      },
+      {
+        "id": 98721,
+        "text": "crap",
+        "cosine": 0.03556535765528679
+      },
+      {
+        "id": 66530,
+        "text": "ertiary",
+        "cosine": 0.03551516309380531
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q3930438",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.138671875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q3930438",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.138671875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q3930438",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.13671875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q3930438",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.138671875,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "a7e54923fdbf4ad1d956676d628f7317c28b2515c963040d4a83ca37c3bceec9"
+}

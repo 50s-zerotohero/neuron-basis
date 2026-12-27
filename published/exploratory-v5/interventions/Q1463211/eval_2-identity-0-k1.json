@@ -1,0 +1,131 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q1463211|eval_2|identity|0|1",
+  "person_id": "Q1463211",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "self",
+  "selection": "identity",
+  "repeat": 0,
+  "k": 1,
+  "nodes": [
+    {
+      "layer": 4,
+      "neuron": 7676
+    }
+  ],
+  "baseline": {
+    "canonical": -1.4713555574417114,
+    "alias_logmass": -1.459599494934082,
+    "margin": -0.18421387672424316,
+    "alias_probability": 0.2323293051626143,
+    "label_logmasses": {
+      "basketball": -1.459599494934082,
+      "baseball": -2.4542958736419678,
+      "tennis": -4.687709808349609,
+      "golf": -4.183313846588135,
+      "ice_hockey": -3.36251163482666,
+      "other_football": -2.3623549938201904,
+      "volleyball": -3.216438055038452
+    },
+    "event_logprobs": [
+      -1.4713555574417114,
+      -5.908855438232422,
+      -2.471355438232422,
+      -6.533855438232422,
+      -4.721355438232422,
+      -8.096355438232422,
+      -4.221355438232422,
+      -7.471355438232422,
+      -4.471355438232422,
+      -9.158855438232422,
+      -3.7864999771118164,
+      -7.737551212310791,
+      -16.599037170410156,
+      -18.67509651184082,
+      -2.846355438232422,
+      -7.408855438232422,
+      -3.346355438232422,
+      -8.033855438232422,
+      -3.221355438232422,
+      -8.533858299255371
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -1.4713555574417114,
+    "alias_logmass": -1.459599494934082,
+    "margin": -0.18421387672424316,
+    "alias_probability": 0.2323293051626143,
+    "label_logmasses": {
+      "basketball": -1.459599494934082,
+      "baseball": -2.4542958736419678,
+      "tennis": -4.687709808349609,
+      "golf": -4.183313846588135,
+      "ice_hockey": -3.36251163482666,
+      "other_football": -2.3623549938201904,
+      "volleyball": -3.216438055038452
+    },
+    "event_logprobs": [
+      -1.4713555574417114,
+      -5.908855438232422,
+      -2.471355438232422,
+      -6.533855438232422,
+      -4.721355438232422,
+      -8.096355438232422,
+      -4.221355438232422,
+      -7.471355438232422,
+      -4.471355438232422,
+      -9.158855438232422,
+      -3.7864999771118164,
+      -7.737551212310791,
+      -16.599037170410156,
+      -18.67509651184082,
+      -2.846355438232422,
+      -7.408855438232422,
+      -3.346355438232422,
+      -8.033855438232422,
+      -3.221355438232422,
+      -8.533858299255371
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": 0.0,
+    "alias_logmass": 0.0,
+    "margin": 0.0
+  },
+  "generation": " basketball. Gary Gregor is a professional basketball player. He",
+  "generation_details": {
+    "text": " basketball. Gary Gregor is a professional basketball player. He",
+    "token_ids": [
+      19240,
+      13,
+      23826,
+      16046,
+      269,
+      374,
+      264,
+      6584,
+      19240,
+      2781,
+      13,
+      1260
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

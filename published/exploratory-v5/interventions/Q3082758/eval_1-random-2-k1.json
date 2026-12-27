@@ -1,0 +1,131 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q3082758|eval_1|random|2|1",
+  "person_id": "Q3082758",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 2,
+  "k": 1,
+  "nodes": [
+    {
+      "layer": 6,
+      "neuron": 358
+    }
+  ],
+  "baseline": {
+    "canonical": -1.5213897228240967,
+    "alias_logmass": -1.4934169054031372,
+    "margin": -0.6069475412368774,
+    "alias_probability": 0.22460389263802005,
+    "label_logmasses": {
+      "basketball": -1.624537467956543,
+      "baseball": -1.4934169054031372,
+      "tennis": -4.483348369598389,
+      "golf": -4.682589530944824,
+      "ice_hockey": -2.602356433868408,
+      "other_football": -2.233733654022217,
+      "volleyball": -4.3178558349609375
+    },
+    "event_logprobs": [
+      -1.6463897228240967,
+      -5.458889961242676,
+      -1.5213897228240967,
+      -5.083889961242676,
+      -4.521389961242676,
+      -7.771389961242676,
+      -4.708889961242676,
+      -8.333889961242676,
+      -4.771389961242676,
+      -9.021389961242676,
+      -2.7724156379699707,
+      -5.809714317321777,
+      -15.272436141967773,
+      -17.497230529785156,
+      -2.7713897228240967,
+      -7.021389961242676,
+      -3.1463897228240967,
+      -7.333889961242676,
+      -4.333889961242676,
+      -8.458892822265625
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -1.5189307928085327,
+    "alias_logmass": -1.489180326461792,
+    "margin": -0.6073850393295288,
+    "alias_probability": 0.22555746327207699,
+    "label_logmasses": {
+      "basketball": -1.6192045211791992,
+      "baseball": -1.489180326461792,
+      "tennis": -4.478485107421875,
+      "golf": -4.678457736968994,
+      "ice_hockey": -2.597325563430786,
+      "other_football": -2.230344772338867,
+      "volleyball": -4.314371109008789
+    },
+    "event_logprobs": [
+      -1.6439307928085327,
+      -5.331430912017822,
+      -1.5189307928085327,
+      -5.018930912017822,
+      -4.518930912017822,
+      -7.706430912017822,
+      -4.706430912017822,
+      -8.268930435180664,
+      -4.768930912017822,
+      -8.893930435180664,
+      -2.7702441215515137,
+      -5.744988918304443,
+      -15.020262718200684,
+      -17.370004653930664,
+      -2.7689309120178223,
+      -6.956430912017822,
+      -3.1439309120178223,
+      -7.268930912017822,
+      -4.331430912017822,
+      -8.393933296203613
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": 0.002458930015563965,
+    "alias_logmass": 0.004236578941345215,
+    "margin": -0.0004374980926513672
+  },
+  "generation": " baseball.\nFact: Frank Mancuso is a former professional",
+  "generation_details": {
+    "text": " baseball.\nFact: Frank Mancuso is a former professional",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      9270,
+      386,
+      1129,
+      46435,
+      374,
+      264,
+      4741,
+      6584
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

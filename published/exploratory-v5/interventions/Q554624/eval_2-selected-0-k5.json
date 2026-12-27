@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q554624|eval_2|selected|0|5",
+  "person_id": "Q554624",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "selected",
+  "repeat": 0,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 8,
+      "neuron": 1434
+    },
+    {
+      "layer": 9,
+      "neuron": 1927
+    },
+    {
+      "layer": 4,
+      "neuron": 4496
+    },
+    {
+      "layer": 6,
+      "neuron": 7894
+    },
+    {
+      "layer": 4,
+      "neuron": 8930
+    }
+  ],
+  "baseline": {
+    "canonical": -0.20104631781578064,
+    "alias_logmass": -0.1951177716255188,
+    "margin": 1.7000999450683594,
+    "alias_probability": 0.8227377571870044,
+    "label_logmasses": {
+      "basketball": -0.1951177716255188,
+      "baseball": -2.070117712020874,
+      "tennis": -7.501790523529053,
+      "golf": -6.560976505279541,
+      "ice_hockey": -4.085220813751221,
+      "other_football": -5.910778999328613,
+      "volleyball": -5.945117950439453
+    },
+    "event_logprobs": [
+      -0.20104631781578064,
+      -5.326046466827393,
+      -2.0760462284088135,
+      -7.201046466827393,
+      -7.513546466827393,
+      -11.951045989990234,
+      -6.576046466827393,
+      -10.763545989990234,
+      -6.326046466827393,
+      -12.076045989990234,
+      -4.202255725860596,
+      -9.67609977722168,
+      -16.327268600463867,
+      -20.801115036010742,
+      -6.201046466827393,
+      -10.826045989990234,
+      -7.326046466827393,
+      -12.263545989990234,
+      -5.951046466827393,
+      -11.07604694366455
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -7.632971286773682,
+    "alias_logmass": -7.629985809326172,
+    "margin": -7.6281538009643555,
+    "alias_probability": 0.00048566775024412123,
+    "label_logmasses": {
+      "basketball": -7.629985809326172,
+      "baseball": -0.0020425915718078613,
+      "tennis": -10.119659423828125,
+      "golf": -10.120461463928223,
+      "ice_hockey": -10.50826644897461,
+      "other_football": -9.197430610656738,
+      "volleyball": -13.677321434020996
+    },
+    "event_logprobs": [
+      -7.632971286773682,
+      -13.445470809936523,
+      -0.007971142418682575,
+      -5.132971286773682,
+      -10.132970809936523,
+      -14.445470809936523,
+      -10.132970809936523,
+      -14.507970809936523,
+      -11.007970809936523,
+      -17.070470809936523,
+      -11.447955131530762,
+      -17.297317504882812,
+      -23.697973251342773,
+      -27.984830856323242,
+      -9.632970809936523,
+      -14.320470809936523,
+      -10.257970809936523,
+      -16.257970809936523,
+      -13.695470809936523,
+      -17.695472717285156
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -7.431924968957901,
+    "alias_logmass": -7.434868037700653,
+    "margin": -9.328253746032715
+  },
+  "generation": " baseball.\nGiven \"Wally Szczerbiak is",
+  "generation_details": {
+    "text": " baseball.\nGiven \"Wally Szczerbiak is",
+    "token_ids": [
+      19507,
+      624,
+      22043,
+      330,
+      54,
+      745,
+      328,
+      34968,
+      7070,
+      8221,
+      585,
+      374
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": false,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

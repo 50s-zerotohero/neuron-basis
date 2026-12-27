@@ -1,0 +1,352 @@
+{
+  "layer": 0,
+  "neuron": 4102,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 0,
+        "neuron": 4102,
+        "pole": 1,
+        "fires": "Arabic language, Arab countries and cities, Islam",
+        "fires_conf": 0.8999999761581421,
+        "writes": "Arab/Islamic names and places (Arabic, Muslim, Quran, Abu)",
+        "writes_conf": 0.800000011920929,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 0,
+        "neuron": 4102,
+        "pole": -1,
+        "fires": "\"Customer\", \"FREE\", \"accustomed\", \"Amazing\" in promotional or everyday text",
+        "fires_conf": 0.20000000298023224,
+        "writes": "unclear: no coherent theme",
+        "writes_conf": 0.10000000149011612,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 0,
+        "neuron": 4102,
+        "pole": 1,
+        "write_R_str": "  |  Islam |  Arab | ⏎ |  ​​ |  Arabic |  Islamic |  Allah",
+        "write_S_str": "Iraq | 阿拉伯 |  Baghdad | abic |  Arabian |  Iraqi |  Dhabi |  Abdel",
+        "read_R_str": "阿拉伯 |  Arabia |  Arab |  Arabic |  mosques | 伊斯兰 |  Beirut |  Quran",
+        "read_S_str": " Arabic | 阿拉伯 |  Arabia |  Beirut | abic |  Baghdad |  Damascus | ْ"
+      },
+      {
+        "layer": 0,
+        "neuron": 4102,
+        "pole": -1,
+        "write_R_str": " derp | leanup | ometown |  puck | plode | umerator |  framerate | uffix",
+        "write_S_str": "myp | 之所 | ycles | ava | anky | 博文 | .mit | mys",
+        "read_R_str": "fy | '''⏎ |  '''⏎ | 'il | wave | placements | ţi | ''⏎",
+        "read_S_str": " CONTRIBUTORS |  nu | 昆仑 |  LIABLE |  MERCHANTABILITY | 定律 |  Scientology | Nu"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L0/mlp4102",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 0,
+    "neuron": 4102,
+    "output_norm": 1.2007179260253906,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 109800,
+        "text": "绍兴",
+        "cosine": 0.07163766026496887
+      },
+      {
+        "id": 60528,
+        "text": " Hussein",
+        "cosine": 0.07121432572603226
+      },
+      {
+        "id": 28662,
+        "text": " Gaza",
+        "cosine": 0.06998544186353683
+      },
+      {
+        "id": 21841,
+        "text": " Palestinian",
+        "cosine": 0.06981723755598068
+      },
+      {
+        "id": 105678,
+        "text": "浙江省",
+        "cosine": 0.06879860907793045
+      },
+      {
+        "id": 115598,
+        "text": "伊斯兰",
+        "cosine": 0.06807926297187805
+      },
+      {
+        "id": 68245,
+        "text": " Lebanese",
+        "cosine": 0.06697403639554977
+      },
+      {
+        "id": 94311,
+        "text": " Beirut",
+        "cosine": 0.06666816771030426
+      },
+      {
+        "id": 112534,
+        "text": "叙利亚",
+        "cosine": 0.06559206545352936
+      },
+      {
+        "id": 41640,
+        "text": " Kurdish",
+        "cosine": 0.06477303057909012
+      },
+      {
+        "id": 57609,
+        "text": " Arabs",
+        "cosine": 0.06455367803573608
+      },
+      {
+        "id": 107306,
+        "text": "伊朗",
+        "cosine": 0.0641334280371666
+      },
+      {
+        "id": 81808,
+        "text": " Ramadan",
+        "cosine": 0.06374853104352951
+      },
+      {
+        "id": 33527,
+        "text": "Israel",
+        "cosine": 0.06357214599847794
+      },
+      {
+        "id": 87217,
+        "text": "Saudi",
+        "cosine": 0.06310955435037613
+      },
+      {
+        "id": 41834,
+        "text": " jihad",
+        "cosine": 0.06302635371685028
+      },
+      {
+        "id": 96718,
+        "text": "Iraq",
+        "cosine": 0.06275443732738495
+      },
+      {
+        "id": 94677,
+        "text": " Tunis",
+        "cosine": 0.062207285314798355
+      },
+      {
+        "id": 111946,
+        "text": "阿拉伯",
+        "cosine": 0.06208443269133568
+      },
+      {
+        "id": 34117,
+        "text": " Arabic",
+        "cosine": 0.06190644949674606
+      }
+    ],
+    "negative": [
+      {
+        "id": 44631,
+        "text": " paperwork",
+        "cosine": 0.04072057455778122
+      },
+      {
+        "id": 5020,
+        "text": " pretty",
+        "cosine": 0.03971708193421364
+      },
+      {
+        "id": 6596,
+        "text": "ATUS",
+        "cosine": 0.038027357310056686
+      },
+      {
+        "id": 13902,
+        "text": " '+",
+        "cosine": 0.037864234298467636
+      },
+      {
+        "id": 43628,
+        "text": " FPS",
+        "cosine": 0.03754932060837746
+      },
+      {
+        "id": 113815,
+        "text": "髮",
+        "cosine": 0.03743692860007286
+      },
+      {
+        "id": 87634,
+        "text": "_BLK",
+        "cosine": 0.03717472776770592
+      },
+      {
+        "id": 90924,
+        "text": " '_',",
+        "cosine": 0.0364307202398777
+      },
+      {
+        "id": 63595,
+        "text": " Peach",
+        "cosine": 0.03602585941553116
+      },
+      {
+        "id": 49209,
+        "text": "ELY",
+        "cosine": 0.035337164998054504
+      },
+      {
+        "id": 64145,
+        "text": " cudd",
+        "cosine": 0.03513935208320618
+      },
+      {
+        "id": 89654,
+        "text": " Nationwide",
+        "cosine": 0.03462160378694534
+      },
+      {
+        "id": 44705,
+        "text": " Cherry",
+        "cosine": 0.03460767865180969
+      },
+      {
+        "id": 61280,
+        "text": "isers",
+        "cosine": 0.03441600501537323
+      },
+      {
+        "id": 23677,
+        "text": " NHL",
+        "cosine": 0.033627159893512726
+      },
+      {
+        "id": 94222,
+        "text": " rushes",
+        "cosine": 0.03355461359024048
+      },
+      {
+        "id": 27973,
+        "text": " Monster",
+        "cosine": 0.033530522137880325
+      },
+      {
+        "id": 113576,
+        "text": "大唐",
+        "cosine": 0.03336546942591667
+      },
+      {
+        "id": 76861,
+        "text": "_Pods",
+        "cosine": 0.033295080065727234
+      },
+      {
+        "id": 33532,
+        "text": " outdoors",
+        "cosine": 0.03319366276264191
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q5230338",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.004150390625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q5230338",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.004669189453125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q5230338",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.006072998046875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q5230338",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.004150390625,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "2be1ed458e960ab028028f548d2ebcb8047f87177da75f5f9408343fee94ba27"
+}

@@ -1,0 +1,416 @@
+{
+  "layer": 9,
+  "neuron": 1927,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 9,
+        "neuron": 1927,
+        "pole": 1,
+        "fires": "basketball teams, games and players",
+        "fires_conf": 0.8999999761581421,
+        "writes": "basketball and NBA terms, plus graphics shader terms",
+        "writes_conf": 0.800000011920929,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 9,
+        "neuron": 1927,
+        "pole": -1,
+        "fires": "ordinary workplace and personal-item nouns (staff, floors, customers)",
+        "fires_conf": 0.20000000298023224,
+        "writes": "unclear: no coherent theme",
+        "writes_conf": 0.10000000149011612,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 9,
+        "neuron": 1927,
+        "pole": 1,
+        "write_R_str": "篮球 |  Basketball |  basketball |  NBA | 篮 | 球队 | 打球 |  NCAA",
+        "write_S_str": " Basketball |  basketball |  Knee | rest | 篮球 | xfb | 休息 |  knee",
+        "read_R_str": " basketball | 篮 |  Basketball | 篮球 | 打球 | basket | 球队 | 防守",
+        "read_S_str": "球迷 | 球星 |  halftime | 篮球 | 选秀 | 全明星 |  basketball | 状元"
+      },
+      {
+        "layer": 9,
+        "neuron": 1927,
+        "pole": -1,
+        "write_R_str": "为客户 |  DNA | £ | 报案 | Whilst | 客户提供 |  telephone |  Darwin",
+        "write_S_str": "yre | enor | outu | dup | 轧 | 方向 | ilde | 车道",
+        "read_R_str": " Kinect | 眩 |  theano | oshi | 洗 |  flipping | ordo | soap",
+        "read_S_str": "可观 | 一只手 | 不方便 | 糅 | 不同程度 | 踌 | 什么都不 | 繁华"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L9/mlp1927",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 9,
+    "neuron": 1927,
+    "output_norm": 1.1718263626098633,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 105732,
+        "text": "篮球",
+        "cosine": 0.06158577650785446
+      },
+      {
+        "id": 118385,
+        "text": "姚明",
+        "cosine": 0.051667336374521255
+      },
+      {
+        "id": 46489,
+        "text": " Basketball",
+        "cosine": 0.05014915019273758
+      },
+      {
+        "id": 17390,
+        "text": " NBA",
+        "cosine": 0.04880824685096741
+      },
+      {
+        "id": 61412,
+        "text": " Knicks",
+        "cosine": 0.046614017337560654
+      },
+      {
+        "id": 100926,
+        "text": "篮",
+        "cosine": 0.04331188648939133
+      },
+      {
+        "id": 19240,
+        "text": " basketball",
+        "cosine": 0.041478924453258514
+      },
+      {
+        "id": 117248,
+        "text": "打球",
+        "cosine": 0.03594626486301422
+      },
+      {
+        "id": 46496,
+        "text": " Lakers",
+        "cosine": 0.035536229610443115
+      },
+      {
+        "id": 94675,
+        "text": "-basket",
+        "cosine": 0.034097932279109955
+      },
+      {
+        "id": 112490,
+        "text": "篮板",
+        "cosine": 0.03381982445716858
+      },
+      {
+        "id": 33160,
+        "text": " NCAA",
+        "cosine": 0.033285003155469894
+      },
+      {
+        "id": 73649,
+        "text": "Basket",
+        "cosine": 0.03299441561102867
+      },
+      {
+        "id": 57235,
+        "text": " LeBron",
+        "cosine": 0.03110206313431263
+      },
+      {
+        "id": 115603,
+        "text": "个交易日",
+        "cosine": 0.03074883483350277
+      },
+      {
+        "id": 81170,
+        "text": " Fresno",
+        "cosine": 0.029910050332546234
+      },
+      {
+        "id": 84537,
+        "text": " Pacers",
+        "cosine": 0.029444009065628052
+      },
+      {
+        "id": 85841,
+        "text": " WebGL",
+        "cosine": 0.02922559343278408
+      },
+      {
+        "id": 83201,
+        "text": "/render",
+        "cosine": 0.028929542750120163
+      },
+      {
+        "id": 92392,
+        "text": " Blackhawks",
+        "cosine": 0.028775444254279137
+      }
+    ],
+    "negative": [
+      {
+        "id": 117407,
+        "text": "报案",
+        "cosine": 0.06337873637676239
+      },
+      {
+        "id": 114366,
+        "text": "连载",
+        "cosine": 0.06325770169496536
+      },
+      {
+        "id": 51694,
+        "text": "UART",
+        "cosine": 0.06089166924357414
+      },
+      {
+        "id": 83339,
+        "text": "CRC",
+        "cosine": 0.060327690094709396
+      },
+      {
+        "id": 8106,
+        "text": "RR",
+        "cosine": 0.058771997690200806
+      },
+      {
+        "id": 94276,
+        "text": ".sms",
+        "cosine": 0.05834248661994934
+      },
+      {
+        "id": 115888,
+        "text": "兰花",
+        "cosine": 0.057543933391571045
+      },
+      {
+        "id": 114835,
+        "text": "妾",
+        "cosine": 0.05744985118508339
+      },
+      {
+        "id": 67180,
+        "text": "_tel",
+        "cosine": 0.057133276015520096
+      },
+      {
+        "id": 64574,
+        "text": "andi",
+        "cosine": 0.05710190534591675
+      },
+      {
+        "id": 115463,
+        "text": "小說",
+        "cosine": 0.056919585913419724
+      },
+      {
+        "id": 73564,
+        "text": "RSA",
+        "cosine": 0.0565674714744091
+      },
+      {
+        "id": 23652,
+        "text": "RM",
+        "cosine": 0.05653568357229233
+      },
+      {
+        "id": 29125,
+        "text": "Nib",
+        "cosine": 0.05612397938966751
+      },
+      {
+        "id": 30465,
+        "text": "QR",
+        "cosine": 0.05597517266869545
+      },
+      {
+        "id": 45511,
+        "text": "Bootstrap",
+        "cosine": 0.055920373648405075
+      },
+      {
+        "id": 118961,
+        "text": "检疫",
+        "cosine": 0.055529579520225525
+      },
+      {
+        "id": 65565,
+        "text": "SMS",
+        "cosine": 0.055165961384773254
+      },
+      {
+        "id": 84473,
+        "text": " parasite",
+        "cosine": 0.055152494460344315
+      },
+      {
+        "id": 79458,
+        "text": ">Password",
+        "cosine": 0.054950885474681854
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q554624",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 2,
+      "activation": 5.28125,
+      "pole": 1
+    },
+    {
+      "person_id": "Q554624",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 2,
+      "activation": 6.84375,
+      "pole": 1
+    },
+    {
+      "person_id": "Q554624",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 2,
+      "activation": 2.375,
+      "pole": 1
+    },
+    {
+      "person_id": "Q554624",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 2,
+      "activation": 5.28125,
+      "pole": 1
+    },
+    {
+      "person_id": "Q322063",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 3,
+      "activation": 9.3125,
+      "pole": 1
+    },
+    {
+      "person_id": "Q322063",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 3,
+      "activation": 6.03125,
+      "pole": 1
+    },
+    {
+      "person_id": "Q322063",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 3,
+      "activation": 9.875,
+      "pole": 1
+    },
+    {
+      "person_id": "Q322063",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 3,
+      "activation": 9.3125,
+      "pole": 1
+    },
+    {
+      "person_id": "Q965688",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 10.75,
+      "pole": 1
+    },
+    {
+      "person_id": "Q965688",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 6.6875,
+      "pole": 1
+    },
+    {
+      "person_id": "Q965688",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 9.625,
+      "pole": 1
+    },
+    {
+      "person_id": "Q965688",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 10.75,
+      "pole": 1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "72cbb2f5bdbe7b5ffea335e0ce77f054d12fe9ef59726e8bebc7efae2cc5b7e5"
+}

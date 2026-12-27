@@ -1,0 +1,207 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q3082758|eval_1|random|1|20",
+  "person_id": "Q3082758",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 1,
+  "k": 20,
+  "nodes": [
+    {
+      "layer": 6,
+      "neuron": 7058
+    },
+    {
+      "layer": 10,
+      "neuron": 7363
+    },
+    {
+      "layer": 6,
+      "neuron": 5309
+    },
+    {
+      "layer": 4,
+      "neuron": 3655
+    },
+    {
+      "layer": 9,
+      "neuron": 7802
+    },
+    {
+      "layer": 12,
+      "neuron": 8859
+    },
+    {
+      "layer": 6,
+      "neuron": 4848
+    },
+    {
+      "layer": 4,
+      "neuron": 1503
+    },
+    {
+      "layer": 4,
+      "neuron": 1529
+    },
+    {
+      "layer": 6,
+      "neuron": 2482
+    },
+    {
+      "layer": 4,
+      "neuron": 4504
+    },
+    {
+      "layer": 12,
+      "neuron": 709
+    },
+    {
+      "layer": 0,
+      "neuron": 4788
+    },
+    {
+      "layer": 6,
+      "neuron": 7661
+    },
+    {
+      "layer": 12,
+      "neuron": 3227
+    },
+    {
+      "layer": 1,
+      "neuron": 6434
+    },
+    {
+      "layer": 5,
+      "neuron": 3908
+    },
+    {
+      "layer": 9,
+      "neuron": 3152
+    },
+    {
+      "layer": 6,
+      "neuron": 106
+    },
+    {
+      "layer": 10,
+      "neuron": 8933
+    }
+  ],
+  "baseline": {
+    "canonical": -1.5213897228240967,
+    "alias_logmass": -1.4934169054031372,
+    "margin": -0.6069475412368774,
+    "alias_probability": 0.22460389263802005,
+    "label_logmasses": {
+      "basketball": -1.624537467956543,
+      "baseball": -1.4934169054031372,
+      "tennis": -4.483348369598389,
+      "golf": -4.682589530944824,
+      "ice_hockey": -2.602356433868408,
+      "other_football": -2.233733654022217,
+      "volleyball": -4.3178558349609375
+    },
+    "event_logprobs": [
+      -1.6463897228240967,
+      -5.458889961242676,
+      -1.5213897228240967,
+      -5.083889961242676,
+      -4.521389961242676,
+      -7.771389961242676,
+      -4.708889961242676,
+      -8.333889961242676,
+      -4.771389961242676,
+      -9.021389961242676,
+      -2.7724156379699707,
+      -5.809714317321777,
+      -15.272436141967773,
+      -17.497230529785156,
+      -2.7713897228240967,
+      -7.021389961242676,
+      -3.1463897228240967,
+      -7.333889961242676,
+      -4.333889961242676,
+      -8.458892822265625
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -1.432382345199585,
+    "alias_logmass": -1.4060821533203125,
+    "margin": -0.4889620542526245,
+    "alias_probability": 0.24510167529553883,
+    "label_logmasses": {
+      "basketball": -1.6591368913650513,
+      "baseball": -1.4060821533203125,
+      "tennis": -4.456840991973877,
+      "golf": -4.6560821533203125,
+      "ice_hockey": -2.630934715270996,
+      "other_football": -2.2693331241607666,
+      "volleyball": -4.352822780609131
+    },
+    "event_logprobs": [
+      -1.682382345199585,
+      -5.432382583618164,
+      -1.432382345199585,
+      -5.057382583618164,
+      -4.494882583618164,
+      -7.744882583618164,
+      -4.682382583618164,
+      -8.307382583618164,
+      -4.744882583618164,
+      -8.932382583618164,
+      -2.808581590652466,
+      -5.8457159996032715,
+      -15.183600425720215,
+      -17.533231735229492,
+      -2.807382345199585,
+      -7.057382583618164,
+      -3.182382345199585,
+      -7.307382583618164,
+      -4.369882583618164,
+      -8.432385444641113
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": 0.08900737762451172,
+    "alias_logmass": 0.08733475208282471,
+    "margin": 0.11798548698425293
+  },
+  "generation": " baseball.\nFact: Frank Mancuso is a former professional",
+  "generation_details": {
+    "text": " baseball.\nFact: Frank Mancuso is a former professional",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      9270,
+      386,
+      1129,
+      46435,
+      374,
+      264,
+      4741,
+      6584
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

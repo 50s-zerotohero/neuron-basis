@@ -1,0 +1,33 @@
+[project]
+name = "neuron-basis"
+version = "0.1.0"
+description = "Tools for mechanistic interpretability research"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "torch>=2.7",
+    "transformers",
+    "nnsight",
+    "transformer-lens",
+    "sae-lens",
+    "captum",
+    "accelerate",
+    "datasets",
+    "einops",
+    "numpy",
+    "scipy",
+    "pandas",
+    "matplotlib",
+    "seaborn",
+    "scikit-learn",
+    "jupyterlab",
+    "ipykernel",
+    "ipywidgets",
+    "pytest",
+    "fastapi>=0.168.3",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "playwright>=1.66.1",
+]

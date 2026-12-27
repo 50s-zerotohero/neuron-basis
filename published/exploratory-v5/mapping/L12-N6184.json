@@ -1,0 +1,352 @@
+{
+  "layer": 12,
+  "neuron": 6184,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 12,
+        "neuron": 6184,
+        "pole": 1,
+        "fires": "the medical term periodontal (periodontitis) and gum disease contexts",
+        "fires_conf": 0.699999988079071,
+        "writes": "symmetry and geometry terms: symmetric, tangent, distortion, traffic, student, morning",
+        "writes_conf": 0.20000000298023224,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 12,
+        "neuron": 6184,
+        "pole": -1,
+        "fires": "academic structure contexts: chapters, sections, study guides, periods in mathematics and history",
+        "fires_conf": 0.30000001192092896,
+        "writes": "catalog, syllabus, and planning terms: 大纲, 章节, 年龄段, 阶段, 技能",
+        "writes_conf": 0.4000000059604645,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 12,
+        "neuron": 6184,
+        "pole": 1,
+        "write_R_str": " symmetric |  tangent |  traffic |  Student |  forwarding | 展位 | 扭曲 |  morning",
+        "write_S_str": "打了 | 做了 | coop | django |  doing | 了一下 | 与时 | -sharing",
+        "read_R_str": "数目 | 泮 | 示范 | bers | 记得 |  Cardinals | 坐下 | xffffff",
+        "read_S_str": "全日 | 存在问题 | 主打 | 新品 | 出台了 | 咱 | 无偿 | 决不"
+      },
+      {
+        "layer": 12,
+        "neuron": 6184,
+        "pole": -1,
+        "write_R_str": " '** | 章节 | 年龄段 | (Content |  recognised | 筹备 | 阶段 |  recognise",
+        "write_S_str": "豁 | leston |  RID | ioned | .tf | ppard | RID | antage",
+        "read_R_str": "rift |  Abrams | 指挥部 |  withdrawal |  foundational | 板块 | 的基础 | 大规模",
+        "read_S_str": "多彩 | 月下 | 什么都不 | rovers | 开幕式 | aviest | 限量 | 印花"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L12/mlp6184",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 12,
+    "neuron": 6184,
+    "output_norm": 1.2316814661026,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 107917,
+        "text": "早晨",
+        "cosine": 0.07838921993970871
+      },
+      {
+        "id": 59212,
+        "text": "_exchange",
+        "cosine": 0.07251002639532089
+      },
+      {
+        "id": 102535,
+        "text": "漆",
+        "cosine": 0.07181482017040253
+      },
+      {
+        "id": 37434,
+        "text": "Tokenizer",
+        "cosine": 0.07169990986585617
+      },
+      {
+        "id": 108773,
+        "text": "座位",
+        "cosine": 0.07013915479183197
+      },
+      {
+        "id": 100811,
+        "text": "镜",
+        "cosine": 0.06897296756505966
+      },
+      {
+        "id": 105135,
+        "text": "的学生",
+        "cosine": 0.06892607361078262
+      },
+      {
+        "id": 76851,
+        "text": "Duplicates",
+        "cosine": 0.06796003133058548
+      },
+      {
+        "id": 94180,
+        "text": "_ORIENTATION",
+        "cosine": 0.0673932358622551
+      },
+      {
+        "id": 20597,
+        "text": "_contact",
+        "cosine": 0.06712688505649567
+      },
+      {
+        "id": 101259,
+        "text": "代理",
+        "cosine": 0.06681986898183823
+      },
+      {
+        "id": 88593,
+        "text": "_mirror",
+        "cosine": 0.0666966512799263
+      },
+      {
+        "id": 75206,
+        "text": "_wire",
+        "cosine": 0.0659518837928772
+      },
+      {
+        "id": 115246,
+        "text": "交通大学",
+        "cosine": 0.06575945764780045
+      },
+      {
+        "id": 116545,
+        "text": "病理",
+        "cosine": 0.06574587523937225
+      },
+      {
+        "id": 108497,
+        "text": "伸出",
+        "cosine": 0.06552930921316147
+      },
+      {
+        "id": 110412,
+        "text": "笔记本",
+        "cosine": 0.06546641886234283
+      },
+      {
+        "id": 107387,
+        "text": "出租车",
+        "cosine": 0.06530147045850754
+      },
+      {
+        "id": 108973,
+        "text": "名片",
+        "cosine": 0.0652642771601677
+      },
+      {
+        "id": 124142,
+        "text": "سي",
+        "cosine": 0.06491686403751373
+      }
+    ],
+    "negative": [
+      {
+        "id": 151643,
+        "text": "<|endoftext|>",
+        "cosine": 0.029116705060005188
+      },
+      {
+        "id": 114143,
+        "text": "三大阶段",
+        "cosine": 0.025082852691411972
+      },
+      {
+        "id": 115249,
+        "text": "备战",
+        "cosine": 0.021192429587244987
+      },
+      {
+        "id": 85341,
+        "text": "/Area",
+        "cosine": 0.019014809280633926
+      },
+      {
+        "id": 114344,
+        "text": "收官",
+        "cosine": 0.018570829182863235
+      },
+      {
+        "id": 113675,
+        "text": "决战",
+        "cosine": 0.017436427995562553
+      },
+      {
+        "id": 115872,
+        "text": "给力",
+        "cosine": 0.01638646051287651
+      },
+      {
+        "id": 116244,
+        "text": "开战",
+        "cosine": 0.016099246218800545
+      },
+      {
+        "id": 116308,
+        "text": "建军",
+        "cosine": 0.015765974298119545
+      },
+      {
+        "id": 88648,
+        "text": "/release",
+        "cosine": 0.015300950966775417
+      },
+      {
+        "id": 62869,
+        "text": " whopping",
+        "cosine": 0.015035794116556644
+      },
+      {
+        "id": 116975,
+        "text": "王爷",
+        "cosine": 0.01484147273004055
+      },
+      {
+        "id": 42513,
+        "text": "aurus",
+        "cosine": 0.014633173123002052
+      },
+      {
+        "id": 71470,
+        "text": "-INF",
+        "cosine": 0.01454310491681099
+      },
+      {
+        "id": 50047,
+        "text": ".getAction",
+        "cosine": 0.014284074306488037
+      },
+      {
+        "id": 109537,
+        "text": "就没",
+        "cosine": 0.014065547846257687
+      },
+      {
+        "id": 30945,
+        "text": "*</",
+        "cosine": 0.01400239858776331
+      },
+      {
+        "id": 86302,
+        "text": " badass",
+        "cosine": 0.013895301148295403
+      },
+      {
+        "id": 108393,
+        "text": "這麼",
+        "cosine": 0.013860499486327171
+      },
+      {
+        "id": 102794,
+        "text": "全民",
+        "cosine": 0.013095453381538391
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q1074704",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.006134033203125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q1074704",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.021728515625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q1074704",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.1279296875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q1074704",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.006134033203125,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "f3bb3a7a45d2a90615b49b6351f61952378600ae4129a02a5fdd7c8da7500c99"
+}

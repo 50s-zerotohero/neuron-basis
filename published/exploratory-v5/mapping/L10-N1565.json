@@ -1,0 +1,352 @@
+{
+  "layer": 10,
+  "neuron": 1565,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 10,
+        "neuron": 1565,
+        "pole": 1,
+        "fires": "Slavic and Balkan country and language names (Croatian, Slovenia, Bosnia, Yugoslavia)",
+        "fires_conf": 0.8999999761581421,
+        "writes": "Slavic and Balkan countries and languages (Croatian, Serbian, Slovak, Bulgarian)",
+        "writes_conf": 0.8999999761581421,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 10,
+        "neuron": 1565,
+        "pole": -1,
+        "fires": "Unclear, with scattered tokens and no theme",
+        "fires_conf": 0.10000000149011612,
+        "writes": "Unclear, with no coherent theme",
+        "writes_conf": 0.10000000149011612,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 10,
+        "neuron": 1565,
+        "pole": 1,
+        "write_R_str": " Croatian |  Sloven |  Croatia |  Yugosl |  Serbian |  Slovenia |  Yugoslavia |  Czech",
+        "write_S_str": " Croatian |  Sloven |  Slovenia |  Yugoslavia |  Croatia |  Yugosl | ć | .hr",
+        "read_R_str": " Sloven |  Croatian |  Croatia |  Yugosl |  Serbian |  Slovenia |  Serbia | ć",
+        "read_S_str": " Croatian |  Sloven |  Serbian |  Bulgarian |  Slovenia | št | ć |  Yugosl"
+      },
+      {
+        "layer": 10,
+        "neuron": 1565,
+        "pole": -1,
+        "write_R_str": " louis |  Kindle | ◎ |  Dickens |  (£ | 塾 |  Eb | 稻",
+        "write_S_str": "atories | utory | 万台 | 部副 |  Dix | wik | 邱 | 给宝宝",
+        "read_R_str": " Sloven |  Croatia |  Croatian |  Slovenia |  Baltic |  Yugosl |  Serbian |  Bulgarian",
+        "read_S_str": " Eston |  Croatian |  Bulgarian |  Sloven |  Georgian |  additionally |  Vladimir |  Dmitry"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L10/mlp1565",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 10,
+    "neuron": 1565,
+    "output_norm": 1.1898646354675293,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 99070,
+        "text": " Croatian",
+        "cosine": 0.23079653084278107
+      },
+      {
+        "id": 59395,
+        "text": " Sloven",
+        "cosine": 0.20465028285980225
+      },
+      {
+        "id": 87164,
+        "text": " Serbian",
+        "cosine": 0.19120298326015472
+      },
+      {
+        "id": 78217,
+        "text": " Slovenia",
+        "cosine": 0.1874336153268814
+      },
+      {
+        "id": 74451,
+        "text": " Yugosl",
+        "cosine": 0.18711888790130615
+      },
+      {
+        "id": 57211,
+        "text": " Croatia",
+        "cosine": 0.1789819598197937
+      },
+      {
+        "id": 96777,
+        "text": " Yugoslavia",
+        "cosine": 0.17065881192684174
+      },
+      {
+        "id": 44082,
+        "text": " Croat",
+        "cosine": 0.16218021512031555
+      },
+      {
+        "id": 76328,
+        "text": " Bosnia",
+        "cosine": 0.1614013910293579
+      },
+      {
+        "id": 88624,
+        "text": " Bulgarian",
+        "cosine": 0.1528245061635971
+      },
+      {
+        "id": 58714,
+        "text": " Serbia",
+        "cosine": 0.14467665553092957
+      },
+      {
+        "id": 61264,
+        "text": " Slovak",
+        "cosine": 0.1442829966545105
+      },
+      {
+        "id": 120231,
+        "text": "洮",
+        "cosine": 0.14311973750591278
+      },
+      {
+        "id": 83903,
+        "text": "acija",
+        "cosine": 0.14217163622379303
+      },
+      {
+        "id": 121103,
+        "text": "塬",
+        "cosine": 0.14033719897270203
+      },
+      {
+        "id": 79897,
+        "text": " Kosovo",
+        "cosine": 0.1393636018037796
+      },
+      {
+        "id": 108586,
+        "text": "陕西省",
+        "cosine": 0.13745105266571045
+      },
+      {
+        "id": 111700,
+        "text": "甘肃省",
+        "cosine": 0.13377119600772858
+      },
+      {
+        "id": 56452,
+        "text": " Maced",
+        "cosine": 0.13373726606369019
+      },
+      {
+        "id": 78269,
+        "text": " Pavel",
+        "cosine": 0.12582814693450928
+      }
+    ],
+    "negative": [
+      {
+        "id": 29819,
+        "text": "widgets",
+        "cosine": 0.0911395326256752
+      },
+      {
+        "id": 107074,
+        "text": "伦敦",
+        "cosine": 0.08299876004457474
+      },
+      {
+        "id": 113302,
+        "text": "六合",
+        "cosine": 0.08102919906377792
+      },
+      {
+        "id": 49561,
+        "text": "phinx",
+        "cosine": 0.0777483806014061
+      },
+      {
+        "id": 34690,
+        "text": "(widget",
+        "cosine": 0.07650650292634964
+      },
+      {
+        "id": 112783,
+        "text": "黛",
+        "cosine": 0.07602845877408981
+      },
+      {
+        "id": 42836,
+        "text": "/widgets",
+        "cosine": 0.07525767385959625
+      },
+      {
+        "id": 92899,
+        "text": " Dickens",
+        "cosine": 0.07454418390989304
+      },
+      {
+        "id": 86085,
+        "text": "('^",
+        "cosine": 0.07336510717868805
+      },
+      {
+        "id": 36227,
+        "text": ".widgets",
+        "cosine": 0.07169300317764282
+      },
+      {
+        "id": 121484,
+        "text": "塾",
+        "cosine": 0.071037657558918
+      },
+      {
+        "id": 14518,
+        "text": "jax",
+        "cosine": 0.0706784725189209
+      },
+      {
+        "id": 112455,
+        "text": "英镑",
+        "cosine": 0.07055693119764328
+      },
+      {
+        "id": 114071,
+        "text": "哮喘",
+        "cosine": 0.06995534896850586
+      },
+      {
+        "id": 117188,
+        "text": "曼城",
+        "cosine": 0.06910926103591919
+      },
+      {
+        "id": 97788,
+        "text": ".dup",
+        "cosine": 0.06895484775304794
+      },
+      {
+        "id": 12980,
+        "text": " Widget",
+        "cosine": 0.06824405491352081
+      },
+      {
+        "id": 20028,
+        "text": "uby",
+        "cosine": 0.06811777502298355
+      },
+      {
+        "id": 46553,
+        "text": "京",
+        "cosine": 0.06731753796339035
+      },
+      {
+        "id": 38249,
+        "text": "(zip",
+        "cosine": 0.06663572788238525
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q3930438",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 13.0,
+      "pole": 1
+    },
+    {
+      "person_id": "Q3930438",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 11.0,
+      "pole": 1
+    },
+    {
+      "person_id": "Q3930438",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 13.0,
+      "pole": 1
+    },
+    {
+      "person_id": "Q3930438",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 13.0,
+      "pole": 1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "9d15ea6e033a6223a9a469fd7296f392d3667bb645328555f24c7099b46a9e8f"
+}

@@ -1,0 +1,11 @@
+{
+  "origin": "User-provided previous diagram, edited with built-in image_gen",
+  "original_reference_unmodified": true,
+  "model_experiment": false,
+  "files": {
+    "residual-workspace-v2.png": "1723c1ee2d541ae58b336d11eb6531b8dd428cc058cb67aab7372fb7a0204aba",
+    "swiglu-jlens-v2.png": "0264665c36ad4ce186e81d74ff54c90210224a59f7853e93cae3b26688e91bf8",
+    "original-reference.png": "331f24c051a3b6fd45734b567aa17cd4b2d39085debd1796c55ccf7fe2e7eaf6"
+  },
+  "original_reference": "images/neuron-basis-recall/original-reference.png"
+}

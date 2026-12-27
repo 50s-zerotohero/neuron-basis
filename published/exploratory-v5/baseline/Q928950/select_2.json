@@ -1,0 +1,113 @@
+{
+  "person_id": "Q928950",
+  "name": "Wesley Matthews",
+  "sport": "basketball",
+  "fame_stratum": "Q4",
+  "pair_id": "basketball|original_735|2",
+  "source_cohort": "original_735",
+  "template_id": "select_2",
+  "split": "selection",
+  "prompt": "Wesley Matthews is best known for playing the sport of",
+  "input_ids": [
+    54,
+    288,
+    3179,
+    50684,
+    374,
+    1850,
+    3881,
+    369,
+    5619,
+    279,
+    10552,
+    315
+  ],
+  "prompt_length": 12,
+  "subject_positions": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "subject_position": 3,
+  "selection_reference_path": "results/factual_recall/supplement-screening-v1/screening/Q928950/select_2.json",
+  "selection_reference_sha256": "ade4802bb5aef62b190bfbd7628100fac79be305c14025315cc783bb6bc4a6ba",
+  "selection_replication_gaps": {
+    "canonical": 0.0,
+    "alias_logmass": 0.0,
+    "margin": 0.0
+  },
+  "scores": {
+    "canonical": -0.18317626416683197,
+    "alias_logmass": -0.17999854683876038,
+    "margin": 2.1523520946502686,
+    "alias_probability": 0.8352714251944497,
+    "label_logmasses": {
+      "basketball": -0.17999854683876038,
+      "baseball": -3.679344415664673,
+      "tennis": -7.053258419036865,
+      "golf": -6.036323547363281,
+      "ice_hockey": -3.6685190200805664,
+      "other_football": -3.1769614219665527,
+      "volleyball": -6.610300540924072
+    },
+    "event_logprobs": [
+      -0.18317626416683197,
+      -5.933176040649414,
+      -3.683176279067993,
+      -9.245676040649414,
+      -7.058176040649414,
+      -12.370676040649414,
+      -6.058176040649414,
+      -9.870676040649414,
+      -4.058176040649414,
+      -9.433176040649414,
+      -4.811992168426514,
+      -11.133096694946289,
+      -11.812002182006836,
+      -18.133115768432617,
+      -3.433176279067993,
+      -8.683176040649414,
+      -4.683176040649414,
+      -11.620676040649414,
+      -6.620676040649414,
+      -11.183793067932129
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "generation": " basketball. He was a professional basketball player in the NBA.",
+  "generation_details": {
+    "text": " basketball. He was a professional basketball player in the NBA.",
+    "token_ids": [
+      19240,
+      13,
+      1260,
+      572,
+      264,
+      6584,
+      19240,
+      2781,
+      304,
+      279,
+      17390,
+      13
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "tensor_file": "tensors/Q928950/select_2.pt",
+  "tensor_sha256": "499c8311d12f421cd4adafb5b853215016f367666070d3266ccd9f2da06101d9",
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "intervention_applied": false
+}

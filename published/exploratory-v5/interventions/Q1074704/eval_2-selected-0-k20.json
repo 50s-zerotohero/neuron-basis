@@ -1,0 +1,207 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q1074704|eval_2|selected|0|20",
+  "person_id": "Q1074704",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "selected",
+  "repeat": 0,
+  "k": 20,
+  "nodes": [
+    {
+      "layer": 9,
+      "neuron": 1985
+    },
+    {
+      "layer": 8,
+      "neuron": 6376
+    },
+    {
+      "layer": 12,
+      "neuron": 7612
+    },
+    {
+      "layer": 4,
+      "neuron": 8601
+    },
+    {
+      "layer": 0,
+      "neuron": 6433
+    },
+    {
+      "layer": 10,
+      "neuron": 2860
+    },
+    {
+      "layer": 7,
+      "neuron": 3158
+    },
+    {
+      "layer": 9,
+      "neuron": 1204
+    },
+    {
+      "layer": 1,
+      "neuron": 967
+    },
+    {
+      "layer": 7,
+      "neuron": 8580
+    },
+    {
+      "layer": 10,
+      "neuron": 3170
+    },
+    {
+      "layer": 4,
+      "neuron": 8638
+    },
+    {
+      "layer": 0,
+      "neuron": 8971
+    },
+    {
+      "layer": 9,
+      "neuron": 4796
+    },
+    {
+      "layer": 2,
+      "neuron": 6959
+    },
+    {
+      "layer": 7,
+      "neuron": 5595
+    },
+    {
+      "layer": 11,
+      "neuron": 5324
+    },
+    {
+      "layer": 7,
+      "neuron": 7855
+    },
+    {
+      "layer": 22,
+      "neuron": 6175
+    },
+    {
+      "layer": 14,
+      "neuron": 5975
+    }
+  ],
+  "baseline": {
+    "canonical": -0.28760814666748047,
+    "alias_logmass": -0.2643626928329468,
+    "margin": 2.316685199737549,
+    "alias_probability": 0.7676950516638323,
+    "label_logmasses": {
+      "basketball": -4.026560306549072,
+      "baseball": -0.2643626928329468,
+      "tennis": -6.338325023651123,
+      "golf": -5.78427267074585,
+      "ice_hockey": -6.946505069732666,
+      "other_football": -3.0468716621398926,
+      "volleyball": -5.393299102783203
+    },
+    "event_logprobs": [
+      -4.0376081466674805,
+      -8.53760814666748,
+      -0.28760814666748047,
+      -4.0376081466674805,
+      -6.4126081466674805,
+      -8.97510814666748,
+      -5.8501081466674805,
+      -8.53760814666748,
+      -7.9751081466674805,
+      -11.91260814666748,
+      -7.424674987792969,
+      -11.10897445678711,
+      -17.174732208251953,
+      -20.359054565429688,
+      -3.2876081466674805,
+      -7.6001081466674805,
+      -4.6626081466674805,
+      -8.41260814666748,
+      -5.4126081466674805,
+      -9.350115776062012
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -2.5636565685272217,
+    "alias_logmass": -2.532017469406128,
+    "margin": -1.3432047367095947,
+    "alias_probability": 0.07949847265397177,
+    "label_logmasses": {
+      "basketball": -3.16811466217041,
+      "baseball": -2.532017469406128,
+      "tennis": -4.8766889572143555,
+      "golf": -4.633774757385254,
+      "ice_hockey": -5.576317310333252,
+      "other_football": -1.5479600429534912,
+      "volleyball": -3.551147222518921
+    },
+    "event_logprobs": [
+      -3.1886565685272217,
+      -7.063656806945801,
+      -2.5636565685272217,
+      -6.001156806945801,
+      -4.938656806945801,
+      -7.688656806945801,
+      -4.688656806945801,
+      -7.563656806945801,
+      -6.376156806945801,
+      -10.1886568069458,
+      -6.229974746704102,
+      -9.46393871307373,
+      -15.855050086975098,
+      -18.651554107666016,
+      -1.6886565685272217,
+      -6.188656806945801,
+      -3.6886565685272217,
+      -7.063656806945801,
+      -3.5636565685272217,
+      -7.938665866851807
+    ],
+    "restricted_prediction": "other_football"
+  },
+  "deltas": {
+    "canonical": -2.276048421859741,
+    "alias_logmass": -2.267654776573181,
+    "margin": -3.6598899364471436
+  },
+  "generation": " football (soccer), and he is a former professional football",
+  "generation_details": {
+    "text": " football (soccer), and he is a former professional football",
+    "token_ids": [
+      8964,
+      320,
+      57021,
+      3828,
+      701,
+      323,
+      566,
+      374,
+      264,
+      4741,
+      6584,
+      8964
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "other_football",
+  "correct": false,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

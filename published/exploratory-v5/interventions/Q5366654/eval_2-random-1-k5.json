@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q5366654|eval_2|random|1|5",
+  "person_id": "Q5366654",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 1,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 7,
+      "neuron": 9313
+    },
+    {
+      "layer": 5,
+      "neuron": 2931
+    },
+    {
+      "layer": 6,
+      "neuron": 7568
+    },
+    {
+      "layer": 4,
+      "neuron": 21
+    },
+    {
+      "layer": 8,
+      "neuron": 3141
+    }
+  ],
+  "baseline": {
+    "canonical": -1.2519410848617554,
+    "alias_logmass": -1.237777590751648,
+    "margin": 0.12272751331329346,
+    "alias_probability": 0.2900280632802444,
+    "label_logmasses": {
+      "basketball": -2.5864953994750977,
+      "baseball": -1.237777590751648,
+      "tennis": -4.655795574188232,
+      "golf": -3.4721908569335938,
+      "ice_hockey": -3.24863600730896,
+      "other_football": -2.325432300567627,
+      "volleyball": -5.490894794464111
+    },
+    "event_logprobs": [
+      -2.626941204071045,
+      -5.814441204071045,
+      -1.2519410848617554,
+      -5.501941204071045,
+      -4.689441204071045,
+      -8.064440727233887,
+      -3.501941204071045,
+      -7.001941204071045,
+      -4.814441204071045,
+      -8.814440727233887,
+      -3.507962942123413,
+      -7.405850887298584,
+      -13.632997512817383,
+      -17.030893325805664,
+      -2.501941204071045,
+      -6.689441204071045,
+      -4.251941204071045,
+      -8.001940727233887,
+      -5.501941204071045,
+      -10.002069473266602
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -1.3116670846939087,
+    "alias_logmass": -1.2956328392028809,
+    "margin": 0.014861583709716797,
+    "alias_probability": 0.2737245858597992,
+    "label_logmasses": {
+      "basketball": -2.523625612258911,
+      "baseball": -1.2956328392028809,
+      "tennis": -4.590521335601807,
+      "golf": -3.469416618347168,
+      "ice_hockey": -3.230926990509033,
+      "other_football": -2.2603657245635986,
+      "volleyball": -5.4256205558776855
+    },
+    "event_logprobs": [
+      -2.561666965484619,
+      -5.811666965484619,
+      -1.3116670846939087,
+      -5.436666965484619,
+      -4.624166965484619,
+      -7.999166965484619,
+      -3.499166965484619,
+      -6.999166965484619,
+      -4.749166965484619,
+      -8.686667442321777,
+      -3.5051348209381104,
+      -7.33983850479126,
+      -13.63017463684082,
+      -16.964881896972656,
+      -2.436666965484619,
+      -6.624166965484619,
+      -4.186666965484619,
+      -7.999166965484619,
+      -5.436666965484619,
+      -9.936783790588379
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -0.05972599983215332,
+    "alias_logmass": -0.05785524845123291,
+    "margin": -0.10786592960357666
+  },
+  "generation": " baseball, and he played in the Negro leagues.\nFact:",
+  "generation_details": {
+    "text": " baseball, and he played in the Negro leagues.\nFact:",
+    "token_ids": [
+      19507,
+      11,
+      323,
+      566,
+      6342,
+      304,
+      279,
+      56047,
+      38359,
+      624,
+      17417,
+      25
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

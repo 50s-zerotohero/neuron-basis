@@ -1,0 +1,352 @@
+{
+  "layer": 8,
+  "neuron": 4054,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 8,
+        "neuron": 4054,
+        "pole": 1,
+        "fires": "physical motion, distance, and timing in sport (level, hang time, stoppage-time, movements)",
+        "fires_conf": 0.699999988079071,
+        "writes": "literary and feminist fiction vocabulary (novelist, feminism, literary, tales)",
+        "writes_conf": 0.6000000238418579,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 8,
+        "neuron": 4054,
+        "pole": -1,
+        "fires": "warnings and markings/signage (warnings, markers, 提示, 警示, markings)",
+        "fires_conf": 0.5,
+        "writes": "technical measurement and marine/vehicle equipment (GPS, UAV, 尺寸, 测量)",
+        "writes_conf": 0.30000001192092896,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 8,
+        "neuron": 4054,
+        "pole": 1,
+        "write_R_str": "...\"⏎⏎ | ... |  feminist | ...\" |  novelist | ...⏎⏎ |  novel |  feminism",
+        "write_S_str": "放假 | 不对 | 尤其 | 改编 | atisation | 弁 | 探究 | 流出",
+        "read_R_str": "oplan |  motion |  Motion | 的速度 |  '/../ | plevel | -motion |  forest",
+        "read_S_str": "阵阵 | 暑 |  tread |  treadmill | 全程 | 梭 | 步步 | 景区"
+      },
+      {
+        "layer": 8,
+        "neuron": 4054,
+        "pole": -1,
+        "write_R_str": " ​​ | 驾驶 | 尺寸 |  Precision | 杆 |  colours | autical | 油漆",
+        "write_S_str": " ropes | LETE | vore | 栈 |  Dealers |  judges | indr | leaders",
+        "read_R_str": "警示 | 提示 |  midd |  markings |  conspicuous |  marks |  clues |  circles",
+        "read_S_str": ".annotations | visualization |  markings |  visualization | 护栏 | ikers | yaw | ingroup"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L8/mlp4054",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 8,
+    "neuron": 4054,
+    "output_norm": 1.1442692279815674,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 115977,
+        "text": "都市报",
+        "cosine": 0.04447897896170616
+      },
+      {
+        "id": 77727,
+        "text": " Appalach",
+        "cosine": 0.04256918653845787
+      },
+      {
+        "id": 68303,
+        "text": "----------\n\n",
+        "cosine": 0.041956860572099686
+      },
+      {
+        "id": 119807,
+        "text": "坼",
+        "cosine": 0.040851786732673645
+      },
+      {
+        "id": 115317,
+        "text": "万千瓦",
+        "cosine": 0.04073953628540039
+      },
+      {
+        "id": 93530,
+        "text": "INET",
+        "cosine": 0.0407351553440094
+      },
+      {
+        "id": 110143,
+        "text": "服務或",
+        "cosine": 0.04051458090543747
+      },
+      {
+        "id": 84577,
+        "text": " tumult",
+        "cosine": 0.040483467280864716
+      },
+      {
+        "id": 89394,
+        "text": " filmy",
+        "cosine": 0.04037752002477646
+      },
+      {
+        "id": 69043,
+        "text": "---------\n\n",
+        "cosine": 0.040368080139160156
+      },
+      {
+        "id": 75002,
+        "text": "ProcessEvent",
+        "cosine": 0.04006819799542427
+      },
+      {
+        "id": 94663,
+        "text": "pmat",
+        "cosine": 0.040064867585897446
+      },
+      {
+        "id": 119392,
+        "text": "涕",
+        "cosine": 0.03998713940382004
+      },
+      {
+        "id": 30619,
+        "text": " congressional",
+        "cosine": 0.03986148163676262
+      },
+      {
+        "id": 54210,
+        "text": "-----------\n\n",
+        "cosine": 0.039581913501024246
+      },
+      {
+        "id": 101745,
+        "text": "座谈",
+        "cosine": 0.03952544927597046
+      },
+      {
+        "id": 95283,
+        "text": "ittel",
+        "cosine": 0.03950858488678932
+      },
+      {
+        "id": 83694,
+        "text": "EventManager",
+        "cosine": 0.03942929953336716
+      },
+      {
+        "id": 122360,
+        "text": "祊",
+        "cosine": 0.0389801487326622
+      },
+      {
+        "id": 75440,
+        "text": "_district",
+        "cosine": 0.03887641429901123
+      }
+    ],
+    "negative": [
+      {
+        "id": 83897,
+        "text": "/container",
+        "cosine": 0.032182201743125916
+      },
+      {
+        "id": 101468,
+        "text": "使用者",
+        "cosine": 0.03168802335858345
+      },
+      {
+        "id": 78238,
+        "text": "‎",
+        "cosine": 0.030423486605286598
+      },
+      {
+        "id": 105536,
+        "text": "测量",
+        "cosine": 0.030353689566254616
+      },
+      {
+        "id": 112810,
+        "text": "宽度",
+        "cosine": 0.02959849126636982
+      },
+      {
+        "id": 147789,
+        "text": "⽤",
+        "cosine": 0.028728360310196877
+      },
+      {
+        "id": 105469,
+        "text": "种类",
+        "cosine": 0.028522534295916557
+      },
+      {
+        "id": 70668,
+        "text": "äge",
+        "cosine": 0.02803366258740425
+      },
+      {
+        "id": 53839,
+        "text": "́",
+        "cosine": 0.02802395075559616
+      },
+      {
+        "id": 99858,
+        "text": "旗",
+        "cosine": 0.027487847954034805
+      },
+      {
+        "id": 80796,
+        "text": " DecimalFormat",
+        "cosine": 0.02729787491261959
+      },
+      {
+        "id": 75561,
+        "text": " Diameter",
+        "cosine": 0.027273301035165787
+      },
+      {
+        "id": 40461,
+        "text": " JSONArray",
+        "cosine": 0.026910798624157906
+      },
+      {
+        "id": 105544,
+        "text": "导航",
+        "cosine": 0.026851831004023552
+      },
+      {
+        "id": 106937,
+        "text": "下方",
+        "cosine": 0.026681292802095413
+      },
+      {
+        "id": 80376,
+        "text": " Método",
+        "cosine": 0.02663160301744938
+      },
+      {
+        "id": 38309,
+        "text": " Navbar",
+        "cosine": 0.02641444467008114
+      },
+      {
+        "id": 108410,
+        "text": "合一",
+        "cosine": 0.02633868157863617
+      },
+      {
+        "id": 64881,
+        "text": ")!\n",
+        "cosine": 0.026257360354065895
+      },
+      {
+        "id": 83886,
+        "text": "(import",
+        "cosine": 0.026201261207461357
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q928950",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.005767822265625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q928950",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": 0.04638671875,
+      "pole": 1
+    },
+    {
+      "person_id": "Q928950",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": 0.024658203125,
+      "pole": 1
+    },
+    {
+      "person_id": "Q928950",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.005767822265625,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "90877723461a94afddf0d30a110c572e703f0e0d7408cee6a68efb793c214eea"
+}

@@ -1,0 +1,102 @@
+{
+  "input_ids": [
+    35,
+    60400,
+    65658,
+    374,
+    1850,
+    3881,
+    369,
+    5619,
+    279,
+    10552,
+    315
+  ],
+  "prompt_length": 11,
+  "subject_positions": [
+    0,
+    1,
+    2
+  ],
+  "sport": "basketball",
+  "signature": {
+    "dataset_sha256": "20b198c82fcaa75ff04e1f2ef49d1e896ed030b092efde23d14693e9e0c25e65",
+    "protocol_sha256": "d3ad40daa4187813fa1a730b40a39da2c8e110b6af8e64a38666815e5d421c01",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "f5c80dbc09c6a80b0706ab87ebd91068db42cd35de12899d75595b75681a7d17",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91",
+    "review_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "pilot_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b"
+  },
+  "person_id": "Q716638",
+  "name": "Derrick Zimmerman",
+  "fame_stratum": "Q1",
+  "fame_log1p": 2.236328201325969,
+  "template_id": "select_2",
+  "split": "selection",
+  "prompt": "Derrick Zimmerman is best known for playing the sport of",
+  "generation": " basketball. He is a former professional basketball player who played in",
+  "generation_details": {
+    "text": " basketball. He is a former professional basketball player who played in",
+    "token_ids": [
+      19240,
+      13,
+      1260,
+      374,
+      264,
+      4741,
+      6584,
+      19240,
+      2781,
+      879,
+      6342,
+      304
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "classification_status": "recognized",
+  "scores": {
+    "canonical": -1.664953589439392,
+    "alias_logmass": -1.661775827407837,
+    "margin": -0.8480017185211182,
+    "alias_probability": 0.18980162571959255,
+    "label_logmasses": {
+      "basketball": -1.661775827407837,
+      "baseball": -1.6613534688949585,
+      "tennis": -5.221525192260742,
+      "golf": -3.717697858810425,
+      "ice_hockey": -3.4775633811950684,
+      "other_football": -1.6879948377609253,
+      "volleyball": -4.848622798919678
+    },
+    "event_logprobs": [
+      -1.664953589439392,
+      -7.414953708648682,
+      -1.664953589439392,
+      -7.289953708648682,
+      -5.227453708648682,
+      -10.352453231811523,
+      -3.7274537086486816,
+      -8.352453231811523,
+      -3.9774537086486816,
+      -9.477453231811523,
+      -4.418635845184326,
+      -10.824596405029297,
+      -13.043647766113281,
+      -19.137117385864258,
+      -2.0399537086486816,
+      -7.414953708648682,
+      -2.9149537086486816,
+      -9.977453231811523,
+      -4.852453708648682,
+      -10.415237426757812
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "interventions_run": false,
+  "candidate_extraction_run": false
+}

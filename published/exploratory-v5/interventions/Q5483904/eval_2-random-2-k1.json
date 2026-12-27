@@ -1,0 +1,131 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q5483904|eval_2|random|2|1",
+  "person_id": "Q5483904",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 2,
+  "k": 1,
+  "nodes": [
+    {
+      "layer": 4,
+      "neuron": 9407
+    }
+  ],
+  "baseline": {
+    "canonical": -2.557861089706421,
+    "alias_logmass": -2.5062196254730225,
+    "margin": -1.1585060358047485,
+    "alias_probability": 0.08157604506644442,
+    "label_logmasses": {
+      "basketball": -2.3992154598236084,
+      "baseball": -2.5062196254730225,
+      "tennis": -3.978971481323242,
+      "golf": -3.593921661376953,
+      "ice_hockey": -5.538653373718262,
+      "other_football": -2.5034637451171875,
+      "volleyball": -3.2936980724334717
+    },
+    "event_logprobs": [
+      -2.432861089706421,
+      -5.807861328125,
+      -2.557861089706421,
+      -5.495361328125,
+      -4.057861328125,
+      -6.557861328125,
+      -3.682861089706421,
+      -6.057861328125,
+      -6.182861328125,
+      -9.370361328125,
+      -6.3884477615356445,
+      -9.199177742004395,
+      -16.138492584228516,
+      -18.386735916137695,
+      -2.932861089706421,
+      -6.932861328125,
+      -3.620361089706421,
+      -7.120361328125,
+      -3.307861089706421,
+      -7.557888507843018
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -2.536236047744751,
+    "alias_logmass": -2.4876487255096436,
+    "margin": -1.1295536756515503,
+    "alias_probability": 0.08310514002783953,
+    "label_logmasses": {
+      "basketball": -2.3795969486236572,
+      "baseball": -2.4876487255096436,
+      "tennis": -3.957345962524414,
+      "golf": -3.572296619415283,
+      "ice_hockey": -5.5211381912231445,
+      "other_football": -2.58457350730896,
+      "volleyball": -3.2720730304718018
+    },
+    "event_logprobs": [
+      -2.411236047744751,
+      -5.848735809326172,
+      -2.536236047744751,
+      -5.536235809326172,
+      -4.036235809326172,
+      -6.536235809326172,
+      -3.661236047744751,
+      -6.036235809326172,
+      -6.161235809326172,
+      -9.411235809326172,
+      -6.369675159454346,
+      -9.240583419799805,
+      -16.11971664428711,
+      -18.303131103515625,
+      -3.036236047744751,
+      -6.973735809326172,
+      -3.661236047744751,
+      -7.161235809326172,
+      -3.286236047744751,
+      -7.536269187927246
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": 0.021625041961669922,
+    "alias_logmass": 0.018570899963378906,
+    "margin": 0.028952360153198242
+  },
+  "generation": " boxing, and he is a former world champion.  He",
+  "generation_details": {
+    "text": " boxing, and he is a former world champion.  He",
+    "token_ids": [
+      45229,
+      11,
+      323,
+      566,
+      374,
+      264,
+      4741,
+      1879,
+      18319,
+      13,
+      220,
+      1260
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": null,
+  "correct": false,
+  "baseline_correct": false,
+  "restoration_error": 0.0
+}

@@ -1,0 +1,131 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q5230338|eval_1|random|0|1",
+  "person_id": "Q5230338",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 0,
+  "k": 1,
+  "nodes": [
+    {
+      "layer": 8,
+      "neuron": 7163
+    }
+  ],
+  "baseline": {
+    "canonical": -0.073942631483078,
+    "alias_logmass": -0.06932239979505539,
+    "margin": 2.9587278366088867,
+    "alias_probability": 0.9330258242483599,
+    "label_logmasses": {
+      "basketball": -9.875394821166992,
+      "baseball": -0.06932239979505539,
+      "tennis": -7.047642230987549,
+      "golf": -3.047642469406128,
+      "ice_hockey": -12.903468132019043,
+      "other_football": -11.091557502746582,
+      "volleyball": -14.28590202331543
+    },
+    "event_logprobs": [
+      -9.886442184448242,
+      -14.386442184448242,
+      -0.073942631483078,
+      -5.4489426612854,
+      -7.0739426612854,
+      -10.698942184448242,
+      -3.0739426612854004,
+      -6.6989426612854,
+      -13.698942184448242,
+      -18.573942184448242,
+      -13.521273612976074,
+      -18.010154724121094,
+      -25.39630889892578,
+      -28.572673797607422,
+      -13.073942184448242,
+      -16.261442184448242,
+      -11.261442184448242,
+      -15.448942184448242,
+      -14.323942184448242,
+      -17.57396125793457
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -0.07626545429229736,
+    "alias_logmass": -0.07103170454502106,
+    "margin": 2.958071231842041,
+    "alias_probability": 0.9314323610202354,
+    "label_logmasses": {
+      "basketball": -9.938755989074707,
+      "baseball": -0.07103170454502106,
+      "tennis": -7.171514987945557,
+      "golf": -3.0465149879455566,
+      "ice_hockey": -12.97043514251709,
+      "other_football": -11.08334732055664,
+      "volleyball": -14.288224220275879
+    },
+    "event_logprobs": [
+      -9.951265335083008,
+      -14.326265335083008,
+      -0.07626545429229736,
+      -5.326265335083008,
+      -7.201265335083008,
+      -10.701265335083008,
+      -3.076265335083008,
+      -6.576265335083008,
+      -13.701265335083008,
+      -18.638765335083008,
+      -13.646798133850098,
+      -17.99553871154785,
+      -25.521827697753906,
+      -28.558059692382812,
+      -13.013765335083008,
+      -16.263765335083008,
+      -11.263765335083008,
+      -15.326265335083008,
+      -14.326265335083008,
+      -17.576282501220703
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -0.0023228228092193604,
+    "alias_logmass": -0.0017093047499656677,
+    "margin": -0.0006566047668457031
+  },
+  "generation": " baseball.\nFact: Davey Lopes was born in ",
+  "generation_details": {
+    "text": " baseball.\nFact: Davey Lopes was born in ",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      20238,
+      88,
+      444,
+      18523,
+      572,
+      9223,
+      304,
+      220
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

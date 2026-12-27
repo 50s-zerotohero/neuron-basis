@@ -1,0 +1,207 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q3930438|eval_1|random|2|20",
+  "person_id": "Q3930438",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 2,
+  "k": 20,
+  "nodes": [
+    {
+      "layer": 10,
+      "neuron": 6739
+    },
+    {
+      "layer": 22,
+      "neuron": 6209
+    },
+    {
+      "layer": 5,
+      "neuron": 8481
+    },
+    {
+      "layer": 12,
+      "neuron": 1484
+    },
+    {
+      "layer": 4,
+      "neuron": 8014
+    },
+    {
+      "layer": 21,
+      "neuron": 8204
+    },
+    {
+      "layer": 11,
+      "neuron": 7915
+    },
+    {
+      "layer": 11,
+      "neuron": 6813
+    },
+    {
+      "layer": 7,
+      "neuron": 2281
+    },
+    {
+      "layer": 6,
+      "neuron": 2374
+    },
+    {
+      "layer": 5,
+      "neuron": 4071
+    },
+    {
+      "layer": 7,
+      "neuron": 3676
+    },
+    {
+      "layer": 9,
+      "neuron": 6955
+    },
+    {
+      "layer": 10,
+      "neuron": 3555
+    },
+    {
+      "layer": 4,
+      "neuron": 762
+    },
+    {
+      "layer": 6,
+      "neuron": 511
+    },
+    {
+      "layer": 7,
+      "neuron": 4376
+    },
+    {
+      "layer": 9,
+      "neuron": 6077
+    },
+    {
+      "layer": 7,
+      "neuron": 3947
+    },
+    {
+      "layer": 20,
+      "neuron": 8917
+    }
+  ],
+  "baseline": {
+    "canonical": -2.370594024658203,
+    "alias_logmass": -2.3555240631103516,
+    "margin": -1.0476272106170654,
+    "alias_probability": 0.0948437893770384,
+    "label_logmasses": {
+      "basketball": -2.3555240631103516,
+      "baseball": -6.864665508270264,
+      "tennis": -4.702594757080078,
+      "golf": -10.286824226379395,
+      "ice_hockey": -6.125972747802734,
+      "other_football": -1.6048129796981812,
+      "volleyball": -2.862499475479126
+    },
+    "event_logprobs": [
+      -2.370594024658203,
+      -6.558094024658203,
+      -6.870594024658203,
+      -11.995594024658203,
+      -4.745594024658203,
+      -7.870594024658203,
+      -10.370594024658203,
+      -12.808094024658203,
+      -7.120594024658203,
+      -11.558094024658203,
+      -6.74725866317749,
+      -8.550782203674316,
+      -17.49733543395996,
+      -18.80089569091797,
+      -1.6205940246582031,
+      -5.933094024658203,
+      -7.620594024658203,
+      -12.120594024658203,
+      -2.870594024658203,
+      -7.683099746704102
+    ],
+    "restricted_prediction": "other_football"
+  },
+  "after": {
+    "canonical": -2.366288185119629,
+    "alias_logmass": -2.3512182235717773,
+    "margin": -1.0522605180740356,
+    "alias_probability": 0.09525305199258288,
+    "label_logmasses": {
+      "basketball": -2.3512182235717773,
+      "baseball": -6.7978596687316895,
+      "tennis": -4.578246593475342,
+      "golf": -10.224898338317871,
+      "ice_hockey": -6.064670085906982,
+      "other_football": -1.601147174835205,
+      "volleyball": -2.8576738834381104
+    },
+    "event_logprobs": [
+      -2.366288185119629,
+      -6.553788185119629,
+      -6.803788185119629,
+      -11.928788185119629,
+      -4.616288185119629,
+      -7.866288185119629,
+      -10.303788185119629,
+      -12.803788185119629,
+      -7.053788185119629,
+      -11.491288185119629,
+      -6.680674076080322,
+      -8.546591758728027,
+      -17.30575180053711,
+      -18.67172622680664,
+      -1.6162880659103394,
+      -5.991288185119629,
+      -7.553788185119629,
+      -12.053788185119629,
+      -2.866288185119629,
+      -7.616293430328369
+    ],
+    "restricted_prediction": "other_football"
+  },
+  "deltas": {
+    "canonical": 0.004305839538574219,
+    "alias_logmass": 0.004305839538574219,
+    "margin": -0.004633307456970215
+  },
+  "generation": " handball.\nGiven the fact above, what is the most",
+  "generation_details": {
+    "text": " handball.\nGiven the fact above, what is the most",
+    "token_ids": [
+      1424,
+      3959,
+      624,
+      22043,
+      279,
+      2097,
+      3403,
+      11,
+      1128,
+      374,
+      279,
+      1429
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": null,
+  "correct": false,
+  "baseline_correct": false,
+  "restoration_error": 0.0
+}

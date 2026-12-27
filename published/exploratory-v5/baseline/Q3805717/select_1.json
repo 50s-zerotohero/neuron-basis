@@ -1,0 +1,109 @@
+{
+  "person_id": "Q3805717",
+  "name": "Jackie Moreland",
+  "sport": "basketball",
+  "fame_stratum": "Q1",
+  "pair_id": "basketball|original_735|3",
+  "source_cohort": "original_735",
+  "template_id": "select_1",
+  "split": "selection",
+  "prompt": "Fact: Jackie Moreland plays the sport of",
+  "input_ids": [
+    17417,
+    25,
+    50865,
+    4398,
+    1933,
+    11088,
+    279,
+    10552,
+    315
+  ],
+  "prompt_length": 9,
+  "subject_positions": [
+    2,
+    3,
+    4
+  ],
+  "subject_position": 4,
+  "selection_reference_path": "results/factual_recall/supplement-screening-v1/screening/Q3805717/select_1.json",
+  "selection_reference_sha256": "4f081b73392739590a93865b2f5de1cfe43b864eb7f8cdfcb859665d16be0612",
+  "selection_replication_gaps": {
+    "canonical": 0.0,
+    "alias_logmass": 0.0,
+    "margin": 0.0
+  },
+  "scores": {
+    "canonical": -0.9298217296600342,
+    "alias_logmass": -0.9231063723564148,
+    "margin": 0.4115404486656189,
+    "alias_probability": 0.397283013326939,
+    "label_logmasses": {
+      "basketball": -0.9231063723564148,
+      "baseball": -3.5462071895599365,
+      "tennis": -4.044440269470215,
+      "golf": -3.7866718769073486,
+      "ice_hockey": -4.02105188369751,
+      "other_football": -3.0383501052856445,
+      "volleyball": -2.0527689456939697
+    },
+    "event_logprobs": [
+      -0.9298217296600342,
+      -5.929821968078613,
+      -3.554821729660034,
+      -8.304821968078613,
+      -4.054821968078613,
+      -8.617321968078613,
+      -3.804821729660034,
+      -7.804821968078613,
+      -5.429821968078613,
+      -9.804821968078613,
+      -4.307431221008301,
+      -10.536142349243164,
+      -14.807464599609375,
+      -20.53618621826172,
+      -4.179821968078613,
+      -9.179821968078613,
+      -3.429821729660034,
+      -9.054821968078613,
+      -2.054821729660034,
+      -8.242326736450195
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "generation": " basketball. She is a former professional basketball player, and she",
+  "generation_details": {
+    "text": " basketball. She is a former professional basketball player, and she",
+    "token_ids": [
+      19240,
+      13,
+      2932,
+      374,
+      264,
+      4741,
+      6584,
+      19240,
+      2781,
+      11,
+      323,
+      1340
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "tensor_file": "tensors/Q3805717/select_1.pt",
+  "tensor_sha256": "24f1910d87d1c9fe304c1c27107b1b6e0a34427044e5b1b876227485fe5ac5fd",
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "intervention_applied": false
+}

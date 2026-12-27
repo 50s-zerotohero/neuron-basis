@@ -1,0 +1,207 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q6267668|eval_1|selected|0|20",
+  "person_id": "Q6267668",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "selected",
+  "repeat": 0,
+  "k": 20,
+  "nodes": [
+    {
+      "layer": 5,
+      "neuron": 6373
+    },
+    {
+      "layer": 6,
+      "neuron": 8331
+    },
+    {
+      "layer": 6,
+      "neuron": 1905
+    },
+    {
+      "layer": 4,
+      "neuron": 9016
+    },
+    {
+      "layer": 7,
+      "neuron": 7252
+    },
+    {
+      "layer": 4,
+      "neuron": 9286
+    },
+    {
+      "layer": 3,
+      "neuron": 2228
+    },
+    {
+      "layer": 5,
+      "neuron": 7747
+    },
+    {
+      "layer": 6,
+      "neuron": 9084
+    },
+    {
+      "layer": 1,
+      "neuron": 968
+    },
+    {
+      "layer": 7,
+      "neuron": 2426
+    },
+    {
+      "layer": 5,
+      "neuron": 7
+    },
+    {
+      "layer": 8,
+      "neuron": 6376
+    },
+    {
+      "layer": 21,
+      "neuron": 6040
+    },
+    {
+      "layer": 6,
+      "neuron": 7484
+    },
+    {
+      "layer": 0,
+      "neuron": 3920
+    },
+    {
+      "layer": 7,
+      "neuron": 6367
+    },
+    {
+      "layer": 6,
+      "neuron": 8885
+    },
+    {
+      "layer": 5,
+      "neuron": 9578
+    },
+    {
+      "layer": 6,
+      "neuron": 4710
+    }
+  ],
+  "baseline": {
+    "canonical": -1.3118327856063843,
+    "alias_logmass": -1.2899805307388306,
+    "margin": -0.3056117296218872,
+    "alias_probability": 0.27527614246069193,
+    "label_logmasses": {
+      "basketball": -2.16498064994812,
+      "baseball": -1.2899805307388306,
+      "tennis": -4.271387100219727,
+      "golf": -3.9031872749328613,
+      "ice_hockey": -2.521853446960449,
+      "other_football": -1.9677717685699463,
+      "volleyball": -5.359262943267822
+    },
+    "event_logprobs": [
+      -2.186832904815674,
+      -5.999332904815674,
+      -1.3118327856063843,
+      -5.124332904815674,
+      -4.311832904815674,
+      -7.499332904815674,
+      -3.936832904815674,
+      -7.311832904815674,
+      -4.686832904815674,
+      -8.811832427978516,
+      -2.6882309913635254,
+      -5.827996253967285,
+      -14.188250541687012,
+      -16.890514373779297,
+      -2.561832904815674,
+      -6.374332904815674,
+      -2.811832904815674,
+      -7.124332904815674,
+      -5.374332904815674,
+      -9.561835289001465
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -1.7590103149414062,
+    "alias_logmass": -1.7292598485946655,
+    "margin": -0.8348537087440491,
+    "alias_probability": 0.17741567584738022,
+    "label_logmasses": {
+      "basketball": -2.1060373783111572,
+      "baseball": -1.7292598485946655,
+      "tennis": -4.272922992706299,
+      "golf": -4.283468723297119,
+      "ice_hockey": -2.4675891399383545,
+      "other_football": -1.7875609397888184,
+      "volleyball": -4.928360462188721
+    },
+    "event_logprobs": [
+      -2.1340103149414062,
+      -5.696510314941406,
+      -1.7590103149414062,
+      -5.259010314941406,
+      -4.321510314941406,
+      -7.321510314941406,
+      -4.321510314941406,
+      -7.571510314941406,
+      -4.696510314941406,
+      -8.509010314941406,
+      -2.63533353805542,
+      -5.582210540771484,
+      -13.88534927368164,
+      -16.20722770690918,
+      -2.3840103149414062,
+      -6.071510314941406,
+      -2.6340103149414062,
+      -6.821510314941406,
+      -4.946510314941406,
+      -8.946513175964355
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -0.447177529335022,
+    "alias_logmass": -0.43927931785583496,
+    "margin": -0.5292419791221619
+  },
+  "generation": " baseball. \n\nQuestion: What is the primary sport of Johnny",
+  "generation_details": {
+    "text": " baseball. \n\nQuestion: What is the primary sport of Johnny",
+    "token_ids": [
+      19507,
+      13,
+      4710,
+      14582,
+      25,
+      3555,
+      374,
+      279,
+      6028,
+      10552,
+      315,
+      31880
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

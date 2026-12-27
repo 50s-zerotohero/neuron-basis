@@ -1,0 +1,352 @@
+{
+  "layer": 9,
+  "neuron": 9040,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 9,
+        "neuron": 9040,
+        "pole": 1,
+        "fires": "verbs/particles completing a physical motion or contact, e.g. \"rolled around\", \"hit my\", \"turns into\"",
+        "fires_conf": 0.6000000238418579,
+        "writes": "frequency and time adverbs (nowadays, sometimes, frequently, rarely)",
+        "writes_conf": 0.4000000059604645,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 9,
+        "neuron": 9040,
+        "pole": -1,
+        "fires": "directional motion toward a target: \"straight at\", \"coming towards\", \"bearing down\"",
+        "fires_conf": 0.800000011920929,
+        "writes": "speed/approach and destination words (速度, 逼近, 抵达, 目的地)",
+        "writes_conf": 0.699999988079071,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 9,
+        "neuron": 9040,
+        "pole": 1,
+        "write_R_str": " cases |  redis |  nowadays |  sometimes |   | 也有很多 |  different |  Nowadays",
+        "write_S_str": "tap | 挂钩 | crate |  gymn | /kubernetes | uart | Tap | 中新",
+        "read_R_str": "单纯的 | Nothing | athing |  Nothing | s |  Pure |  nothing | 发声",
+        "read_S_str": "分校 | 月末 | 持股 | 尚未 | 握 | 值守 | eterminate | 交汇"
+      },
+      {
+        "layer": 9,
+        "neuron": 9040,
+        "pole": -1,
+        "write_R_str": "速度 | 途 | 方向 | 行驶 | 沿途 | 逼近 | 驶 | 抵达",
+        "write_S_str": " speeding | arend | speed |  Speed | Straight | .gif |  speed | .speed",
+        "read_R_str": "方向 | (speed |  direction | 的方向 | 速度 | destination |  directional |  approaching",
+        "read_S_str": " speeds |  slowed |  slowing |  slows | ugal |  sourced | 向东 |  gaze"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L9/mlp9040",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 9,
+    "neuron": 9040,
+    "output_norm": 1.0811543464660645,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 112682,
+        "text": "都喜欢",
+        "cosine": 0.06976094096899033
+      },
+      {
+        "id": 57680,
+        "text": " Tanz",
+        "cosine": 0.06890692561864853
+      },
+      {
+        "id": 114389,
+        "text": "垢",
+        "cosine": 0.06861264258623123
+      },
+      {
+        "id": 105474,
+        "text": "的作品",
+        "cosine": 0.06855243444442749
+      },
+      {
+        "id": 23319,
+        "text": "repository",
+        "cosine": 0.06805399060249329
+      },
+      {
+        "id": 80320,
+        "text": " Gst",
+        "cosine": 0.06792823225259781
+      },
+      {
+        "id": 112729,
+        "text": "不影响",
+        "cosine": 0.06719624251127243
+      },
+      {
+        "id": 74805,
+        "text": " Nadu",
+        "cosine": 0.06681106239557266
+      },
+      {
+        "id": 143390,
+        "text": " данного",
+        "cosine": 0.06654688715934753
+      },
+      {
+        "id": 23675,
+        "text": " performances",
+        "cosine": 0.06649880111217499
+      },
+      {
+        "id": 109488,
+        "text": "的认可",
+        "cosine": 0.0664827823638916
+      },
+      {
+        "id": 45473,
+        "text": " IPT",
+        "cosine": 0.06641585379838943
+      },
+      {
+        "id": 111259,
+        "text": "也有很多",
+        "cosine": 0.0663440078496933
+      },
+      {
+        "id": 7539,
+        "text": "ONG",
+        "cosine": 0.0663391575217247
+      },
+      {
+        "id": 115492,
+        "text": "充分体现",
+        "cosine": 0.06603670865297318
+      },
+      {
+        "id": 89883,
+        "text": " Ruiz",
+        "cosine": 0.0657387375831604
+      },
+      {
+        "id": 138171,
+        "text": "よかった",
+        "cosine": 0.06550303101539612
+      },
+      {
+        "id": 68849,
+        "text": "administr",
+        "cosine": 0.0651354193687439
+      },
+      {
+        "id": 61244,
+        "text": "performance",
+        "cosine": 0.0649053230881691
+      },
+      {
+        "id": 110393,
+        "text": "服务体系",
+        "cosine": 0.06473249942064285
+      }
+    ],
+    "negative": [
+      {
+        "id": 151643,
+        "text": "<|endoftext|>",
+        "cosine": 0.021175486966967583
+      },
+      {
+        "id": 117550,
+        "text": "拦截",
+        "cosine": 0.020910335704684258
+      },
+      {
+        "id": 118201,
+        "text": "逼近",
+        "cosine": 0.020497864112257957
+      },
+      {
+        "id": 70744,
+        "text": "plode",
+        "cosine": 0.02038438618183136
+      },
+      {
+        "id": 93484,
+        "text": "[vertex",
+        "cosine": 0.01826879009604454
+      },
+      {
+        "id": 101149,
+        "text": "速度",
+        "cosine": 0.016915393993258476
+      },
+      {
+        "id": 43146,
+        "text": " \"\\(",
+        "cosine": 0.01655423454940319
+      },
+      {
+        "id": 115706,
+        "text": "步步",
+        "cosine": 0.01566532626748085
+      },
+      {
+        "id": 39834,
+        "text": "��",
+        "cosine": 0.01551769208163023
+      },
+      {
+        "id": 105475,
+        "text": "下一步",
+        "cosine": 0.014465082436800003
+      },
+      {
+        "id": 68941,
+        "text": "��索",
+        "cosine": 0.014239744283258915
+      },
+      {
+        "id": 250,
+        "text": "�",
+        "cosine": 0.0139921260997653
+      },
+      {
+        "id": 22957,
+        "text": "|\\",
+        "cosine": 0.01390434242784977
+      },
+      {
+        "id": 82148,
+        "text": " kickoff",
+        "cosine": 0.01361644733697176
+      },
+      {
+        "id": 118293,
+        "text": "试探",
+        "cosine": 0.013458922505378723
+      },
+      {
+        "id": 69324,
+        "text": "[channel",
+        "cosine": 0.013092140667140484
+      },
+      {
+        "id": 95806,
+        "text": "[axis",
+        "cosine": 0.012891711667180061
+      },
+      {
+        "id": 106236,
+        "text": "查看更多",
+        "cosine": 0.012858498841524124
+      },
+      {
+        "id": 85120,
+        "text": "(targets",
+        "cosine": 0.012773164547979832
+      },
+      {
+        "id": 75150,
+        "text": "[url",
+        "cosine": 0.01274064090102911
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q965688",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 1,
+      "activation": 0.00933837890625,
+      "pole": 1
+    },
+    {
+      "person_id": "Q965688",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 1,
+      "activation": 0.031982421875,
+      "pole": 1
+    },
+    {
+      "person_id": "Q965688",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 1,
+      "activation": -0.021240234375,
+      "pole": -1
+    },
+    {
+      "person_id": "Q965688",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 1,
+      "activation": 0.00933837890625,
+      "pole": 1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "a40dab895cca6f5a7999d611ffee92f33b62e3458891edd83260b2857087fe3e"
+}

@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q382303|eval_1|selected|0|5",
+  "person_id": "Q382303",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "selected",
+  "repeat": 0,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 8,
+      "neuron": 6376
+    },
+    {
+      "layer": 3,
+      "neuron": 5389
+    },
+    {
+      "layer": 5,
+      "neuron": 7
+    },
+    {
+      "layer": 10,
+      "neuron": 7101
+    },
+    {
+      "layer": 6,
+      "neuron": 782
+    }
+  ],
+  "baseline": {
+    "canonical": -0.025332393124699593,
+    "alias_logmass": -0.004790492355823517,
+    "margin": 10.867488861083984,
+    "alias_probability": 0.995220963751916,
+    "label_logmasses": {
+      "basketball": -11.517725944519043,
+      "baseball": -0.004790492355823517,
+      "tennis": -14.172386169433594,
+      "golf": -16.210031509399414,
+      "ice_hockey": -17.185291290283203,
+      "other_football": -11.732221603393555,
+      "volleyball": -15.595451354980469
+    },
+    "event_logprobs": [
+      -11.5253324508667,
+      -16.400331497192383,
+      -0.025332393124699593,
+      -3.900332450866699,
+      -14.2128324508667,
+      -17.400331497192383,
+      -16.400331497192383,
+      -17.962831497192383,
+      -18.900331497192383,
+      -21.025331497192383,
+      -17.52897071838379,
+      -19.60042953491211,
+      -27.52901840209961,
+      -29.100448608398438,
+      -12.9003324508667,
+      -14.7128324508667,
+      -12.2128324508667,
+      -15.6503324508667,
+      -15.6503324508667,
+      -18.525344848632812
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -0.8618555068969727,
+    "alias_logmass": -0.7616488933563232,
+    "margin": 0.58177649974823,
+    "alias_probability": 0.46689593035341814,
+    "label_logmasses": {
+      "basketball": -3.5688564777374268,
+      "baseball": -0.7616488933563232,
+      "tennis": -7.109927654266357,
+      "golf": -7.458882808685303,
+      "ice_hockey": -9.095142364501953,
+      "other_football": -1.4658344984054565,
+      "volleyball": -7.897916316986084
+    },
+    "event_logprobs": [
+      -3.6118555068969727,
+      -6.736855506896973,
+      -0.8618555068969727,
+      -3.1118555068969727,
+      -7.236855506896973,
+      -9.236855506896973,
+      -7.486855506896973,
+      -11.049355506896973,
+      -13.674355506896973,
+      -16.049354553222656,
+      -9.303314208984375,
+      -10.828474998474121,
+      -20.1783447265625,
+      -21.26599884033203,
+      -1.6118555068969727,
+      -4.361855506896973,
+      -3.9868555068969727,
+      -9.799355506896973,
+      -7.986855506896973,
+      -10.361860275268555
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -0.8365231137722731,
+    "alias_logmass": -0.7568584010004997,
+    "margin": -10.285712361335754
+  },
+  "generation": " baseball.\nFact: Mariano Rivera was born in the United",
+  "generation_details": {
+    "text": " baseball.\nFact: Mariano Rivera was born in the United",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      2876,
+      13088,
+      63110,
+      572,
+      9223,
+      304,
+      279,
+      3639
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

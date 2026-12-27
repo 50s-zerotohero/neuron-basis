@@ -1,0 +1,207 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q5366654|eval_1|random|1|20",
+  "person_id": "Q5366654",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 1,
+  "k": 20,
+  "nodes": [
+    {
+      "layer": 7,
+      "neuron": 9313
+    },
+    {
+      "layer": 5,
+      "neuron": 2931
+    },
+    {
+      "layer": 6,
+      "neuron": 7568
+    },
+    {
+      "layer": 4,
+      "neuron": 21
+    },
+    {
+      "layer": 8,
+      "neuron": 3141
+    },
+    {
+      "layer": 7,
+      "neuron": 5836
+    },
+    {
+      "layer": 7,
+      "neuron": 2560
+    },
+    {
+      "layer": 5,
+      "neuron": 7890
+    },
+    {
+      "layer": 1,
+      "neuron": 9484
+    },
+    {
+      "layer": 5,
+      "neuron": 5957
+    },
+    {
+      "layer": 6,
+      "neuron": 3422
+    },
+    {
+      "layer": 7,
+      "neuron": 4492
+    },
+    {
+      "layer": 4,
+      "neuron": 3055
+    },
+    {
+      "layer": 0,
+      "neuron": 3236
+    },
+    {
+      "layer": 10,
+      "neuron": 8325
+    },
+    {
+      "layer": 8,
+      "neuron": 6694
+    },
+    {
+      "layer": 4,
+      "neuron": 2248
+    },
+    {
+      "layer": 7,
+      "neuron": 2274
+    },
+    {
+      "layer": 6,
+      "neuron": 8585
+    },
+    {
+      "layer": 13,
+      "neuron": 9118
+    }
+  ],
+  "baseline": {
+    "canonical": -0.6904586553573608,
+    "alias_logmass": -0.6771476864814758,
+    "margin": 0.7735374569892883,
+    "alias_probability": 0.5080640856624226,
+    "label_logmasses": {
+      "basketball": -2.6474597454071045,
+      "baseball": -0.6771476864814758,
+      "tennis": -4.641871452331543,
+      "golf": -4.410708427429199,
+      "ice_hockey": -3.777027130126953,
+      "other_football": -2.148254156112671,
+      "volleyball": -6.112888813018799
+    },
+    "event_logprobs": [
+      -2.6904587745666504,
+      -5.81545877456665,
+      -0.6904586553573608,
+      -5.00295877456665,
+      -4.69045877456665,
+      -7.69045877456665,
+      -4.44045877456665,
+      -7.94045877456665,
+      -5.94045877456665,
+      -9.440458297729492,
+      -3.9420337677001953,
+      -7.167263031005859,
+      -15.317071914672852,
+      -17.792287826538086,
+      -2.3154587745666504,
+      -6.00295877456665,
+      -4.19045877456665,
+      -7.94045877456665,
+      -6.12795877456665,
+      -10.315462112426758
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -0.7066776156425476,
+    "alias_logmass": -0.6933666467666626,
+    "margin": 0.730101466178894,
+    "alias_probability": 0.49989027893711446,
+    "label_logmasses": {
+      "basketball": -2.5436363220214844,
+      "baseball": -0.6933666467666626,
+      "tennis": -4.598467826843262,
+      "golf": -4.366204738616943,
+      "ice_hockey": -3.7914562225341797,
+      "other_football": -2.1646578311920166,
+      "volleyball": -6.129107475280762
+    },
+    "event_logprobs": [
+      -2.5816776752471924,
+      -5.831677436828613,
+      -0.7066776156425476,
+      -5.019177436828613,
+      -4.644177436828613,
+      -7.706677436828613,
+      -4.394177436828613,
+      -7.956677436828613,
+      -5.956677436828613,
+      -9.456677436828613,
+      -3.958698034286499,
+      -7.121146202087402,
+      -15.20873737335205,
+      -17.871170043945312,
+      -2.3316776752471924,
+      -6.019177436828613,
+      -4.206677436828613,
+      -8.019177436828613,
+      -6.144177436828613,
+      -10.331680297851562
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -0.016218960285186768,
+    "alias_logmass": -0.016218960285186768,
+    "margin": -0.04343599081039429
+  },
+  "generation": " baseball.\nFact: Elmer Riddle was born in ",
+  "generation_details": {
+    "text": " baseball.\nFact: Elmer Riddle was born in ",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      3984,
+      1174,
+      431,
+      3310,
+      572,
+      9223,
+      304,
+      220
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

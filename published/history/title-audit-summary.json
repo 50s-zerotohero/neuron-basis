@@ -1,0 +1,173 @@
+{
+  "people": 320,
+  "reused_answers": 640,
+  "audit_status": {
+    "resolved": 317,
+    "unresolved": 3
+  },
+  "transitions": {
+    "Q1->Q1": 155,
+    "Q4->Q4": 160,
+    "Q1->unresolved": 3,
+    "Q1->Q4": 2
+  },
+  "changed_strata": 2,
+  "historical_title_differs": 6,
+  "original_title_counts_changed": 0,
+  "people_with_moves": 6,
+  "people_with_in_window_moves": 3,
+  "by_sport": [
+    {
+      "sport": "basketball",
+      "q1_passed": 3,
+      "q4_passed": 24,
+      "balanced_per_group": 3,
+      "balanced_pairs": 3,
+      "q1_candidates": 32,
+      "old_q1_candidates": 33,
+      "old_q1_passed": 4,
+      "q4_candidates": 34,
+      "old_q4_candidates": 33,
+      "old_q4_passed": 23,
+      "old_balanced_per_group": 4,
+      "unresolved_people": 0,
+      "unresolved_passed": 0,
+      "optimistic_balanced_per_group": 3
+    },
+    {
+      "sport": "baseball",
+      "q1_passed": 7,
+      "q4_passed": 24,
+      "balanced_per_group": 4,
+      "balanced_pairs": 4,
+      "q1_candidates": 33,
+      "old_q1_candidates": 33,
+      "old_q1_passed": 7,
+      "q4_candidates": 33,
+      "old_q4_candidates": 33,
+      "old_q4_passed": 24,
+      "old_balanced_per_group": 4,
+      "unresolved_people": 0,
+      "unresolved_passed": 0,
+      "optimistic_balanced_per_group": 4
+    },
+    {
+      "sport": "tennis",
+      "q1_passed": 0,
+      "q4_passed": 13,
+      "balanced_per_group": 0,
+      "balanced_pairs": 0,
+      "q1_candidates": 31,
+      "old_q1_candidates": 35,
+      "old_q1_passed": 0,
+      "q4_candidates": 36,
+      "old_q4_candidates": 35,
+      "old_q4_passed": 13,
+      "old_balanced_per_group": 0,
+      "unresolved_people": 3,
+      "unresolved_passed": 0,
+      "optimistic_balanced_per_group": 0
+    },
+    {
+      "sport": "golf",
+      "q1_passed": 0,
+      "q4_passed": 20,
+      "balanced_per_group": 0,
+      "balanced_pairs": 0,
+      "q1_candidates": 33,
+      "old_q1_candidates": 33,
+      "old_q1_passed": 0,
+      "q4_candidates": 33,
+      "old_q4_candidates": 33,
+      "old_q4_passed": 20,
+      "old_balanced_per_group": 0,
+      "unresolved_people": 0,
+      "unresolved_passed": 0,
+      "optimistic_balanced_per_group": 0
+    },
+    {
+      "sport": "ice_hockey",
+      "q1_passed": 0,
+      "q4_passed": 5,
+      "balanced_per_group": 0,
+      "balanced_pairs": 0,
+      "q1_candidates": 26,
+      "old_q1_candidates": 26,
+      "old_q1_passed": 0,
+      "q4_candidates": 26,
+      "old_q4_candidates": 26,
+      "old_q4_passed": 5,
+      "old_balanced_per_group": 0,
+      "unresolved_people": 0,
+      "unresolved_passed": 0,
+      "optimistic_balanced_per_group": 0
+    }
+  ],
+  "by_stratum": [
+    {
+      "fame_stratum": "Q1",
+      "candidates": 155,
+      "passed": 10,
+      "correct_0_of_2": 108,
+      "correct_1_of_2": 37,
+      "correct_2_of_2": 10
+    },
+    {
+      "fame_stratum": "Q2",
+      "candidates": 0,
+      "passed": 0,
+      "correct_0_of_2": 0,
+      "correct_1_of_2": 0,
+      "correct_2_of_2": 0
+    },
+    {
+      "fame_stratum": "Q3",
+      "candidates": 0,
+      "passed": 0,
+      "correct_0_of_2": 0,
+      "correct_1_of_2": 0,
+      "correct_2_of_2": 0
+    },
+    {
+      "fame_stratum": "Q4",
+      "candidates": 162,
+      "passed": 86,
+      "correct_0_of_2": 48,
+      "correct_1_of_2": 28,
+      "correct_2_of_2": 86
+    },
+    {
+      "fame_stratum": "unresolved",
+      "candidates": 3,
+      "passed": 0,
+      "correct_0_of_2": 3,
+      "correct_1_of_2": 0,
+      "correct_2_of_2": 0
+    }
+  ],
+  "original_feasibility": {
+    "q1_passed": 11,
+    "q4_passed": 85,
+    "unbalanced_twenty_each_available": false,
+    "sport_balanced_twenty_each_available": false,
+    "balanced_per_group": 8,
+    "paired_sports": 2,
+    "meets_operational_minimum": false,
+    "is_power_guarantee": false
+  },
+  "revised_feasibility": {
+    "q1_passed": 10,
+    "q4_passed": 86,
+    "unbalanced_twenty_each_available": false,
+    "sport_balanced_twenty_each_available": false,
+    "balanced_per_group": 7,
+    "paired_sports": 2,
+    "meets_operational_minimum": false,
+    "is_power_guarantee": false,
+    "optimistic_balanced_per_group_if_all_unresolved_favorably_assigned": 7,
+    "unresolved_passed": 0,
+    "unbalanced_twenty_each_possible_even_with_unresolved": false
+  },
+  "interventions_run": false,
+  "new_model_answers": 0
+}

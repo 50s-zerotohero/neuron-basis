@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q3805717|eval_1|random|2|5",
+  "person_id": "Q3805717",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 2,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 6,
+      "neuron": 544
+    },
+    {
+      "layer": 6,
+      "neuron": 3272
+    },
+    {
+      "layer": 7,
+      "neuron": 4849
+    },
+    {
+      "layer": 0,
+      "neuron": 4634
+    },
+    {
+      "layer": 0,
+      "neuron": 4989
+    }
+  ],
+  "baseline": {
+    "canonical": -1.573411226272583,
+    "alias_logmass": -1.535369873046875,
+    "margin": -0.36298203468322754,
+    "alias_probability": 0.21537601465278894,
+    "label_logmasses": {
+      "basketball": -1.535369873046875,
+      "baseball": -2.5417721271514893,
+      "tennis": -3.9991278648376465,
+      "golf": -4.0217695236206055,
+      "ice_hockey": -3.6293985843658447,
+      "other_football": -2.1637275218963623,
+      "volleyball": -2.9333412647247314
+    },
+    "event_logprobs": [
+      -1.573411226272583,
+      -4.823410987854004,
+      -2.573411226272583,
+      -6.010910987854004,
+      -4.073410987854004,
+      -6.635910987854004,
+      -4.073410987854004,
+      -7.010910987854004,
+      -5.135910987854004,
+      -8.448410987854004,
+      -3.9518604278564453,
+      -6.711187362670898,
+      -16.57688331604004,
+      -18.336204528808594,
+      -2.823411226272583,
+      -6.448410987854004,
+      -2.948411226272583,
+      -6.510910987854004,
+      -2.948411226272583,
+      -7.135913372039795
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -1.6612764596939087,
+    "alias_logmass": -1.6208306550979614,
+    "margin": -0.4422546625137329,
+    "alias_probability": 0.19773438177529393,
+    "label_logmasses": {
+      "basketball": -1.6208306550979614,
+      "baseball": -2.5026307106018066,
+      "tennis": -3.9573864936828613,
+      "golf": -4.043894290924072,
+      "ice_hockey": -3.5916316509246826,
+      "other_football": -2.1815853118896484,
+      "volleyball": -3.020242214202881
+    },
+    "event_logprobs": [
+      -1.6612764596939087,
+      -4.848776340484619,
+      -2.536276340484619,
+      -5.911276340484619,
+      -4.036276340484619,
+      -6.536276340484619,
+      -4.098776340484619,
+      -6.973776340484619,
+      -5.098776340484619,
+      -8.348776817321777,
+      -3.9146039485931396,
+      -6.673543453216553,
+      -16.53962516784668,
+      -18.236059188842773,
+      -2.786276340484619,
+      -6.348776340484619,
+      -3.036276340484619,
+      -6.536276340484619,
+      -3.036276340484619,
+      -7.16127872467041
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": -0.08786523342132568,
+    "alias_logmass": -0.08546078205108643,
+    "margin": -0.07927262783050537
+  },
+  "generation": " basketball.\nFact: Jackie Moreland is a former player of",
+  "generation_details": {
+    "text": " basketball.\nFact: Jackie Moreland is a former player of",
+    "token_ids": [
+      19240,
+      624,
+      17417,
+      25,
+      50865,
+      4398,
+      1933,
+      374,
+      264,
+      4741,
+      2781,
+      315
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

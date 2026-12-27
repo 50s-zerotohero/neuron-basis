@@ -1,0 +1,527 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q5230338|eval_2|random|0|100",
+  "person_id": "Q5230338",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 0,
+  "k": 100,
+  "nodes": [
+    {
+      "layer": 8,
+      "neuron": 7163
+    },
+    {
+      "layer": 9,
+      "neuron": 6527
+    },
+    {
+      "layer": 0,
+      "neuron": 4102
+    },
+    {
+      "layer": 4,
+      "neuron": 5981
+    },
+    {
+      "layer": 6,
+      "neuron": 3745
+    },
+    {
+      "layer": 1,
+      "neuron": 5636
+    },
+    {
+      "layer": 5,
+      "neuron": 3244
+    },
+    {
+      "layer": 5,
+      "neuron": 1403
+    },
+    {
+      "layer": 6,
+      "neuron": 5686
+    },
+    {
+      "layer": 22,
+      "neuron": 1473
+    },
+    {
+      "layer": 10,
+      "neuron": 5305
+    },
+    {
+      "layer": 12,
+      "neuron": 5541
+    },
+    {
+      "layer": 6,
+      "neuron": 5324
+    },
+    {
+      "layer": 5,
+      "neuron": 5911
+    },
+    {
+      "layer": 6,
+      "neuron": 4711
+    },
+    {
+      "layer": 7,
+      "neuron": 3015
+    },
+    {
+      "layer": 7,
+      "neuron": 3262
+    },
+    {
+      "layer": 7,
+      "neuron": 3947
+    },
+    {
+      "layer": 9,
+      "neuron": 1275
+    },
+    {
+      "layer": 6,
+      "neuron": 1038
+    },
+    {
+      "layer": 0,
+      "neuron": 5786
+    },
+    {
+      "layer": 5,
+      "neuron": 749
+    },
+    {
+      "layer": 8,
+      "neuron": 3523
+    },
+    {
+      "layer": 6,
+      "neuron": 4375
+    },
+    {
+      "layer": 7,
+      "neuron": 6408
+    },
+    {
+      "layer": 6,
+      "neuron": 6052
+    },
+    {
+      "layer": 6,
+      "neuron": 8765
+    },
+    {
+      "layer": 5,
+      "neuron": 257
+    },
+    {
+      "layer": 10,
+      "neuron": 4877
+    },
+    {
+      "layer": 7,
+      "neuron": 3802
+    },
+    {
+      "layer": 9,
+      "neuron": 4499
+    },
+    {
+      "layer": 7,
+      "neuron": 9250
+    },
+    {
+      "layer": 7,
+      "neuron": 7744
+    },
+    {
+      "layer": 0,
+      "neuron": 549
+    },
+    {
+      "layer": 7,
+      "neuron": 7181
+    },
+    {
+      "layer": 4,
+      "neuron": 9677
+    },
+    {
+      "layer": 6,
+      "neuron": 4957
+    },
+    {
+      "layer": 1,
+      "neuron": 7488
+    },
+    {
+      "layer": 0,
+      "neuron": 8262
+    },
+    {
+      "layer": 8,
+      "neuron": 6026
+    },
+    {
+      "layer": 7,
+      "neuron": 4312
+    },
+    {
+      "layer": 7,
+      "neuron": 4873
+    },
+    {
+      "layer": 2,
+      "neuron": 4414
+    },
+    {
+      "layer": 5,
+      "neuron": 3461
+    },
+    {
+      "layer": 5,
+      "neuron": 4716
+    },
+    {
+      "layer": 6,
+      "neuron": 2627
+    },
+    {
+      "layer": 0,
+      "neuron": 7205
+    },
+    {
+      "layer": 12,
+      "neuron": 4900
+    },
+    {
+      "layer": 10,
+      "neuron": 4860
+    },
+    {
+      "layer": 6,
+      "neuron": 7332
+    },
+    {
+      "layer": 6,
+      "neuron": 246
+    },
+    {
+      "layer": 8,
+      "neuron": 4449
+    },
+    {
+      "layer": 8,
+      "neuron": 3907
+    },
+    {
+      "layer": 5,
+      "neuron": 8966
+    },
+    {
+      "layer": 3,
+      "neuron": 2463
+    },
+    {
+      "layer": 6,
+      "neuron": 1421
+    },
+    {
+      "layer": 8,
+      "neuron": 8008
+    },
+    {
+      "layer": 6,
+      "neuron": 7215
+    },
+    {
+      "layer": 3,
+      "neuron": 6072
+    },
+    {
+      "layer": 6,
+      "neuron": 5988
+    },
+    {
+      "layer": 7,
+      "neuron": 4165
+    },
+    {
+      "layer": 5,
+      "neuron": 3255
+    },
+    {
+      "layer": 7,
+      "neuron": 5554
+    },
+    {
+      "layer": 3,
+      "neuron": 2776
+    },
+    {
+      "layer": 0,
+      "neuron": 9289
+    },
+    {
+      "layer": 7,
+      "neuron": 5885
+    },
+    {
+      "layer": 7,
+      "neuron": 502
+    },
+    {
+      "layer": 7,
+      "neuron": 9281
+    },
+    {
+      "layer": 10,
+      "neuron": 1897
+    },
+    {
+      "layer": 5,
+      "neuron": 3515
+    },
+    {
+      "layer": 9,
+      "neuron": 4292
+    },
+    {
+      "layer": 6,
+      "neuron": 841
+    },
+    {
+      "layer": 13,
+      "neuron": 3023
+    },
+    {
+      "layer": 8,
+      "neuron": 6120
+    },
+    {
+      "layer": 6,
+      "neuron": 4554
+    },
+    {
+      "layer": 2,
+      "neuron": 7951
+    },
+    {
+      "layer": 2,
+      "neuron": 117
+    },
+    {
+      "layer": 6,
+      "neuron": 1759
+    },
+    {
+      "layer": 8,
+      "neuron": 8812
+    },
+    {
+      "layer": 6,
+      "neuron": 6788
+    },
+    {
+      "layer": 7,
+      "neuron": 8009
+    },
+    {
+      "layer": 7,
+      "neuron": 3132
+    },
+    {
+      "layer": 6,
+      "neuron": 3022
+    },
+    {
+      "layer": 11,
+      "neuron": 3
+    },
+    {
+      "layer": 3,
+      "neuron": 4266
+    },
+    {
+      "layer": 5,
+      "neuron": 5076
+    },
+    {
+      "layer": 5,
+      "neuron": 7968
+    },
+    {
+      "layer": 7,
+      "neuron": 1405
+    },
+    {
+      "layer": 4,
+      "neuron": 3881
+    },
+    {
+      "layer": 8,
+      "neuron": 9554
+    },
+    {
+      "layer": 9,
+      "neuron": 3692
+    },
+    {
+      "layer": 6,
+      "neuron": 75
+    },
+    {
+      "layer": 7,
+      "neuron": 5859
+    },
+    {
+      "layer": 6,
+      "neuron": 4353
+    },
+    {
+      "layer": 6,
+      "neuron": 7604
+    },
+    {
+      "layer": 6,
+      "neuron": 6661
+    },
+    {
+      "layer": 4,
+      "neuron": 520
+    },
+    {
+      "layer": 10,
+      "neuron": 265
+    },
+    {
+      "layer": 6,
+      "neuron": 6975
+    },
+    {
+      "layer": 12,
+      "neuron": 2970
+    }
+  ],
+  "baseline": {
+    "canonical": -0.042778126895427704,
+    "alias_logmass": -0.03302221745252609,
+    "margin": 3.4724550247192383,
+    "alias_probability": 0.9675170635858112,
+    "label_logmasses": {
+      "basketball": -9.777708053588867,
+      "baseball": -0.03302221745252609,
+      "tennis": -7.773468494415283,
+      "golf": -3.5222361087799072,
+      "ice_hockey": -12.844590187072754,
+      "other_football": -10.88575553894043,
+      "volleyball": -15.035344123840332
+    },
+    "event_logprobs": [
+      -9.792778015136719,
+      -13.980278015136719,
+      -0.042778126895427704,
+      -4.667778015136719,
+      -7.792778015136719,
+      -11.730278015136719,
+      -3.5427780151367188,
+      -7.417778015136719,
+      -13.480278015136719,
+      -18.41777801513672,
+      -13.616278648376465,
+      -18.2745361328125,
+      -23.99129867553711,
+      -27.337060928344727,
+      -11.917778015136719,
+      -15.542778015136719,
+      -11.355278015136719,
+      -15.605278015136719,
+      -15.105278015136719,
+      -17.730318069458008
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -0.051881030201911926,
+    "alias_logmass": -0.04326650872826576,
+    "margin": 3.214204788208008,
+    "alias_probability": 0.95765613233639,
+    "label_logmasses": {
+      "basketball": -9.289371490478516,
+      "baseball": -0.04326650872826576,
+      "tennis": -7.159821033477783,
+      "golf": -3.281339168548584,
+      "ice_hockey": -12.104304313659668,
+      "other_football": -10.350091934204102,
+      "volleyball": -14.368562698364258
+    },
+    "event_logprobs": [
+      -9.301880836486816,
+      -13.676880836486816,
+      -0.051881030201911926,
+      -4.801880836486816,
+      -7.176880836486816,
+      -11.239380836486816,
+      -3.3018810749053955,
+      -7.176880836486816,
+      -12.739380836486816,
+      -17.801881790161133,
+      -12.875138282775879,
+      -17.599349975585938,
+      -23.125160217285156,
+      -26.349376678466797,
+      -11.301880836486816,
+      -15.176880836486816,
+      -10.864380836486816,
+      -15.176880836486816,
+      -14.426880836486816,
+      -17.239423751831055
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -0.009102903306484222,
+    "alias_logmass": -0.01024429127573967,
+    "margin": -0.25825023651123047
+  },
+  "generation": " baseball, and he is a former professional baseball player. He",
+  "generation_details": {
+    "text": " baseball, and he is a former professional baseball player. He",
+    "token_ids": [
+      19507,
+      11,
+      323,
+      566,
+      374,
+      264,
+      4741,
+      6584,
+      19507,
+      2781,
+      13,
+      1260
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

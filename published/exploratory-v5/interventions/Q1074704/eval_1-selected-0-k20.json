@@ -1,0 +1,207 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q1074704|eval_1|selected|0|20",
+  "person_id": "Q1074704",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "selected",
+  "repeat": 0,
+  "k": 20,
+  "nodes": [
+    {
+      "layer": 9,
+      "neuron": 1985
+    },
+    {
+      "layer": 8,
+      "neuron": 6376
+    },
+    {
+      "layer": 12,
+      "neuron": 7612
+    },
+    {
+      "layer": 4,
+      "neuron": 8601
+    },
+    {
+      "layer": 0,
+      "neuron": 6433
+    },
+    {
+      "layer": 10,
+      "neuron": 2860
+    },
+    {
+      "layer": 7,
+      "neuron": 3158
+    },
+    {
+      "layer": 9,
+      "neuron": 1204
+    },
+    {
+      "layer": 1,
+      "neuron": 967
+    },
+    {
+      "layer": 7,
+      "neuron": 8580
+    },
+    {
+      "layer": 10,
+      "neuron": 3170
+    },
+    {
+      "layer": 4,
+      "neuron": 8638
+    },
+    {
+      "layer": 0,
+      "neuron": 8971
+    },
+    {
+      "layer": 9,
+      "neuron": 4796
+    },
+    {
+      "layer": 2,
+      "neuron": 6959
+    },
+    {
+      "layer": 7,
+      "neuron": 5595
+    },
+    {
+      "layer": 11,
+      "neuron": 5324
+    },
+    {
+      "layer": 7,
+      "neuron": 7855
+    },
+    {
+      "layer": 22,
+      "neuron": 6175
+    },
+    {
+      "layer": 14,
+      "neuron": 5975
+    }
+  ],
+  "baseline": {
+    "canonical": -0.030698135495185852,
+    "alias_logmass": -0.014663904905319214,
+    "margin": 5.441747188568115,
+    "alias_probability": 0.9854430865389879,
+    "label_logmasses": {
+      "basketball": -6.276357650756836,
+      "baseball": -0.014663904905319214,
+      "tennis": -8.441758155822754,
+      "golf": -8.156229972839355,
+      "ice_hockey": -9.03836727142334,
+      "other_football": -6.486660480499268,
+      "volleyball": -8.319952964782715
+    },
+    "event_logprobs": [
+      -6.280698299407959,
+      -11.7181978225708,
+      -0.030698135495185852,
+      -4.155698299407959,
+      -8.5306978225708,
+      -10.9056978225708,
+      -8.2181978225708,
+      -10.9681978225708,
+      -9.7181978225708,
+      -14.2181978225708,
+      -9.782475471496582,
+      -13.420948028564453,
+      -20.032508850097656,
+      -23.67099380493164,
+      -7.405698299407959,
+      -10.9681978225708,
+      -7.030698299407959,
+      -11.1556978225708,
+      -8.3431978225708,
+      -12.093205451965332
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -1.55564546585083,
+    "alias_logmass": -1.5293452739715576,
+    "margin": -0.596601128578186,
+    "alias_probability": 0.21667748527437328,
+    "label_logmasses": {
+      "basketball": -3.039611339569092,
+      "baseball": -1.5293452739715576,
+      "tennis": -4.699308395385742,
+      "golf": -4.452699661254883,
+      "ice_hockey": -5.469322204589844,
+      "other_football": -1.2101640701293945,
+      "volleyball": -3.7938895225524902
+    },
+    "event_logprobs": [
+      -3.05564546585083,
+      -7.18064546585083,
+      -1.55564546585083,
+      -5.18064546585083,
+      -4.80564546585083,
+      -6.99314546585083,
+      -4.49314546585083,
+      -7.68064546585083,
+      -6.11814546585083,
+      -9.555644989013672,
+      -6.310144424438477,
+      -9.003767967224121,
+      -17.310203552246094,
+      -19.691329956054688,
+      -1.30564546585083,
+      -5.55564546585083,
+      -3.80564546585083,
+      -6.86814546585083,
+      -3.80564546585083,
+      -8.243152618408203
+    ],
+    "restricted_prediction": "other_football"
+  },
+  "deltas": {
+    "canonical": -1.5249473303556442,
+    "alias_logmass": -1.5146813690662384,
+    "margin": -6.038348317146301
+  },
+  "generation": " football (soccer). Asdrúbal Cabrera is",
+  "generation_details": {
+    "text": " football (soccer). Asdrúbal Cabrera is",
+    "token_ids": [
+      8964,
+      320,
+      57021,
+      3828,
+      568,
+      1634,
+      3612,
+      6654,
+      13313,
+      98794,
+      2416,
+      374
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "other_football",
+  "correct": false,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

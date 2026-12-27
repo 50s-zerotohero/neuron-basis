@@ -1,0 +1,131 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q965688|eval_1|random|0|1",
+  "person_id": "Q965688",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 0,
+  "k": 1,
+  "nodes": [
+    {
+      "layer": 9,
+      "neuron": 9040
+    }
+  ],
+  "baseline": {
+    "canonical": -0.059371042996644974,
+    "alias_logmass": -0.004488851875066757,
+    "margin": 6.929278373718262,
+    "alias_probability": 0.9955212079625089,
+    "label_logmasses": {
+      "basketball": -0.004488851875066757,
+      "baseball": -7.531398296356201,
+      "tennis": -11.422588348388672,
+      "golf": -12.754626274108887,
+      "ice_hockey": -8.49590015411377,
+      "other_football": -9.492605209350586,
+      "volleyball": -8.840231895446777
+    },
+    "event_logprobs": [
+      -0.059371042996644974,
+      -2.934370994567871,
+      -7.559370994567871,
+      -11.121870994567871,
+      -11.496870994567871,
+      -14.059370994567871,
+      -12.934370994567871,
+      -14.559370994567871,
+      -11.996870994567871,
+      -15.059370994567871,
+      -8.622325897216797,
+      -10.935724258422852,
+      -20.872333526611328,
+      -21.99822998046875,
+      -9.746870994567871,
+      -12.559370994567871,
+      -11.246870994567871,
+      -14.809370994567871,
+      -8.871870994567871,
+      -12.309374809265137
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -0.06680548191070557,
+    "alias_logmass": -0.004837866872549057,
+    "margin": 6.807845115661621,
+    "alias_probability": 0.9951738167565151,
+    "label_logmasses": {
+      "basketball": -0.004837866872549057,
+      "baseball": -7.4155049324035645,
+      "tennis": -11.362915992736816,
+      "golf": -12.69956111907959,
+      "ice_hockey": -8.317086219787598,
+      "other_football": -9.488295555114746,
+      "volleyball": -8.720660209655762
+    },
+    "event_logprobs": [
+      -0.06680548191070557,
+      -2.816805362701416,
+      -7.441805362701416,
+      -11.066805839538574,
+      -11.441805839538574,
+      -13.941805839538574,
+      -12.879305839538574,
+      -14.504305839538574,
+      -11.941805839538574,
+      -14.941805839538574,
+      -8.442300796508789,
+      -10.7283353805542,
+      -20.692310333251953,
+      -21.85334014892578,
+      -9.754305839538574,
+      -12.566805839538574,
+      -11.191805839538574,
+      -14.691805839538574,
+      -8.754305839538574,
+      -12.12930965423584
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": -0.007434438914060593,
+    "alias_logmass": -0.0003490149974822998,
+    "margin": -0.12143325805664062
+  },
+  "generation": " basketball.\nFact: Artis Gilmore was born in ",
+  "generation_details": {
+    "text": " basketball.\nFact: Artis Gilmore was born in ",
+    "token_ids": [
+      19240,
+      624,
+      17417,
+      25,
+      5166,
+      285,
+      20793,
+      6384,
+      572,
+      9223,
+      304,
+      220
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

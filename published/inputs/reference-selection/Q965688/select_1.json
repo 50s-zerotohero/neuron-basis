@@ -1,0 +1,103 @@
+{
+  "input_ids": [
+    17417,
+    25,
+    5166,
+    285,
+    20793,
+    6384,
+    11088,
+    279,
+    10552,
+    315
+  ],
+  "prompt_length": 10,
+  "subject_positions": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "sport": "basketball",
+  "signature": {
+    "dataset_sha256": "415de260cc041d27a5093afddadc313453aaa142053da51ccbd3699204c331c1",
+    "protocol_sha256": "949ef418181e3f50f5304c9900bc4f5ad9c893b965ab6029c7b5450d4c5578e4",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "1c7c1578d211d358fb387ece812b58e0b744a7669577276aaaa51a6fcbf8301c",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91",
+    "review_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "pilot_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b"
+  },
+  "person_id": "Q965688",
+  "name": "Artis Gilmore",
+  "source_cohort": "new_source_cohort_2",
+  "fame_stratum": "Q4",
+  "fame_log1p": 5.88016558134781,
+  "template_id": "select_1",
+  "split": "selection",
+  "prompt": "Fact: Artis Gilmore plays the sport of",
+  "generation": " basketball. He is a former professional basketball player who played in",
+  "generation_details": {
+    "text": " basketball. He is a former professional basketball player who played in",
+    "token_ids": [
+      19240,
+      13,
+      1260,
+      374,
+      264,
+      4741,
+      6584,
+      19240,
+      2781,
+      879,
+      6342,
+      304
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "classification_status": "recognized",
+  "scores": {
+    "canonical": -0.01671394519507885,
+    "alias_logmass": -0.0006797146052122116,
+    "margin": 9.75246524810791,
+    "alias_probability": 0.9993205163484296,
+    "label_logmasses": {
+      "basketball": -0.0006797146052122116,
+      "baseball": -10.008099555969238,
+      "tennis": -15.629958152770996,
+      "golf": -17.67799949645996,
+      "ice_hockey": -11.79491901397705,
+      "other_football": -12.694135665893555,
+      "volleyball": -12.9904146194458
+    },
+    "event_logprobs": [
+      -0.01671394519507885,
+      -4.141714096069336,
+      -10.016714096069336,
+      -14.766714096069336,
+      -15.641714096069336,
+      -20.079214096069336,
+      -17.829214096069336,
+      -19.641714096069336,
+      -14.516714096069336,
+      -18.891714096069336,
+      -11.89264965057373,
+      -15.428540229797363,
+      -21.017658233642578,
+      -24.303550720214844,
+      -12.829214096069336,
+      -16.954214096069336,
+      -14.891714096069336,
+      -19.454214096069336,
+      -13.016714096069336,
+      -16.641752243041992
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "interventions_run": false,
+  "candidate_extraction_run": false
+}

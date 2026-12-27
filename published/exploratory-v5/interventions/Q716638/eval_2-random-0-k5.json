@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q716638|eval_2|random|0|5",
+  "person_id": "Q716638",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 0,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 4,
+      "neuron": 904
+    },
+    {
+      "layer": 9,
+      "neuron": 2453
+    },
+    {
+      "layer": 0,
+      "neuron": 8873
+    },
+    {
+      "layer": 0,
+      "neuron": 5980
+    },
+    {
+      "layer": 0,
+      "neuron": 64
+    }
+  ],
+  "baseline": {
+    "canonical": -1.3504427671432495,
+    "alias_logmass": -1.3353726863861084,
+    "margin": -0.5212347507476807,
+    "alias_probability": 0.2630601182600691,
+    "label_logmasses": {
+      "basketball": -1.3353726863861084,
+      "baseball": -1.7094085216522217,
+      "tennis": -4.691797256469727,
+      "golf": -4.434997081756592,
+      "ice_hockey": -3.510043144226074,
+      "other_football": -1.6150078773498535,
+      "volleyball": -4.403186798095703
+    },
+    "event_logprobs": [
+      -1.3504427671432495,
+      -5.537942886352539,
+      -1.7254427671432495,
+      -5.850442886352539,
+      -4.725442886352539,
+      -8.100442886352539,
+      -4.475442886352539,
+      -7.662942886352539,
+      -4.850442886352539,
+      -9.225442886352539,
+      -3.852358341217041,
+      -7.20550537109375,
+      -16.227388381958008,
+      -17.70553970336914,
+      -2.100442886352539,
+      -6.350442886352539,
+      -2.600442886352539,
+      -7.600442886352539,
+      -4.412942886352539,
+      -9.037947654724121
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -1.3798705339431763,
+    "alias_logmass": -1.3638362884521484,
+    "margin": -0.5351200103759766,
+    "alias_probability": 0.25567803841831216,
+    "label_logmasses": {
+      "basketball": -1.3638362884521484,
+      "baseball": -1.7378109693527222,
+      "tennis": -4.656593322753906,
+      "golf": -4.3394246101379395,
+      "ice_hockey": -3.434020757675171,
+      "other_football": -1.643707275390625,
+      "volleyball": -4.370702743530273
+    },
+    "event_logprobs": [
+      -1.3798705339431763,
+      -5.504870414733887,
+      -1.7548705339431763,
+      -5.817370414733887,
+      -4.692370414733887,
+      -8.004870414733887,
+      -4.379870414733887,
+      -7.567370414733887,
+      -4.817370414733887,
+      -9.129870414733887,
+      -3.757070302963257,
+      -7.252514839172363,
+      -16.007099151611328,
+      -17.752544403076172,
+      -2.1298704147338867,
+      -6.317370414733887,
+      -2.6298704147338867,
+      -7.567370414733887,
+      -4.379870414733887,
+      -9.067376136779785
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": -0.029427766799926758,
+    "alias_logmass": -0.02846360206604004,
+    "margin": -0.013885259628295898
+  },
+  "generation": " basketball. He is a former professional basketball player. He was",
+  "generation_details": {
+    "text": " basketball. He is a former professional basketball player. He was",
+    "token_ids": [
+      19240,
+      13,
+      1260,
+      374,
+      264,
+      4741,
+      6584,
+      19240,
+      2781,
+      13,
+      1260,
+      572
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

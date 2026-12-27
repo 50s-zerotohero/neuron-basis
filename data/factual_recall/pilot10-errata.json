@@ -1,0 +1,7 @@
+{
+  "scope": "Selection-description metadata only; no names, targets, prompts, model inputs or results are changed.",
+  "field": "pilot10.json:selection",
+  "incorrect_word": "retired",
+  "correction": "Two male athletes per sport with established careers. Active/retired status was not matched; do not describe all ten as retired.",
+  "provenance": "The original input JSON remains unchanged so the dataset checksums recorded before inference stay valid. Apply this correction when describing the sample."
+}

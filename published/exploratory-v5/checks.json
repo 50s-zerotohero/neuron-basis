@@ -1,0 +1,14 @@
+{
+  "protected_inputs_unchanged": true,
+  "all_baseline_and_tensor_hashes_valid": true,
+  "tensor_shapes_all_layers_and_prompt_positions_valid": true,
+  "candidates_recomputed_from_S1_S2_only": true,
+  "random_layer_counts_and_disjointness_valid": true,
+  "all_conditions_accounted_for": true,
+  "identity_scores_within_tolerance_and_tokens_exact": true,
+  "restoration_all_passed": true,
+  "all_16_retained": true,
+  "evaluation_not_used_for_selection": true,
+  "catalog_hashes_and_coordinates_valid": true,
+  "selection_reference_generation_replication_passed": true
+}

@@ -1,0 +1,252 @@
+{
+  "status": "complete_exploratory_results",
+  "people": 16,
+  "pairs": 8,
+  "sports": 2,
+  "baseline_inputs": 64,
+  "selection_replays": 32,
+  "new_evaluation_inputs": 32,
+  "baseline_evaluation_correct": 28,
+  "evaluation_by_fame": [
+    {
+      "fame_stratum": "Q1",
+      "inputs": 16,
+      "correct": 13
+    },
+    {
+      "fame_stratum": "Q4",
+      "inputs": 16,
+      "correct": 15
+    }
+  ],
+  "retained_all_16": true,
+  "excluded_or_replaced_after_evaluation": 0,
+  "intervention_conditions": 544,
+  "condition_counts": {
+    "identity": 32,
+    "selected": 128,
+    "random": 384
+  },
+  "max_restoration_error": 0.0,
+  "identity_all_passed": true,
+  "mapped_unique_neurons": 88,
+  "mapping_rows": 96,
+  "catalog_weight_revision_unknown": true,
+  "group_stats": [
+    {
+      "k": 1,
+      "fame_stratum": "Q1",
+      "people": 8,
+      "mean_selected_drop": 0.14893516898155212,
+      "mean_random_drop": 0.019287947565317154,
+      "mean_excess": 0.12964722141623497,
+      "median_excess": 0.15499464670817056
+    },
+    {
+      "k": 1,
+      "fame_stratum": "Q4",
+      "people": 8,
+      "mean_selected_drop": 0.8519041926483624,
+      "mean_random_drop": -0.0045321113235938055,
+      "mean_excess": 0.8564363039719562,
+      "median_excess": 0.20596396426359814
+    },
+    {
+      "k": 5,
+      "fame_stratum": "Q1",
+      "people": 8,
+      "mean_selected_drop": 0.39952292293310165,
+      "mean_random_drop": 0.022369280457496643,
+      "mean_excess": 0.377153642475605,
+      "median_excess": 0.3601455489794413
+    },
+    {
+      "k": 5,
+      "fame_stratum": "Q4",
+      "people": 8,
+      "mean_selected_drop": 1.251756604819093,
+      "mean_random_drop": -0.0024859543967371187,
+      "mean_excess": 1.2542425592158302,
+      "median_excess": 0.8835067708666126
+    },
+    {
+      "k": 20,
+      "fame_stratum": "Q1",
+      "people": 8,
+      "mean_selected_drop": 0.5277859158813953,
+      "mean_random_drop": 0.0041519080599149065,
+      "mean_excess": 0.5236340078214804,
+      "median_excess": 0.43618064622084296
+    },
+    {
+      "k": 20,
+      "fame_stratum": "Q4",
+      "people": 8,
+      "mean_selected_drop": 1.361574241251219,
+      "mean_random_drop": -0.004746262546783934,
+      "mean_excess": 1.366320503798003,
+      "median_excess": 1.3865080458732941
+    },
+    {
+      "k": 100,
+      "fame_stratum": "Q1",
+      "people": 8,
+      "mean_selected_drop": 0.887110460549593,
+      "mean_random_drop": 0.002521780629952748,
+      "mean_excess": 0.8845886799196402,
+      "median_excess": 0.9594634970029196
+    },
+    {
+      "k": 100,
+      "fame_stratum": "Q4",
+      "people": 8,
+      "mean_selected_drop": 1.2175606378004886,
+      "mean_random_drop": 0.00730694873103251,
+      "mean_excess": 1.2102536890694562,
+      "median_excess": 1.363959634055694
+    }
+  ],
+  "answer_effects": [
+    {
+      "k": 1,
+      "inputs": 32,
+      "selected_correct": 21,
+      "selected_label_changed": 8,
+      "selected_correct_to_wrong": 7,
+      "selected_wrong_to_correct": 0,
+      "random_correct_mean_per_32": 28,
+      "random_label_changes_mean": 0
+    },
+    {
+      "k": 5,
+      "inputs": 32,
+      "selected_correct": 22,
+      "selected_label_changed": 7,
+      "selected_correct_to_wrong": 6,
+      "selected_wrong_to_correct": 0,
+      "random_correct_mean_per_32": 28,
+      "random_label_changes_mean": 0
+    },
+    {
+      "k": 20,
+      "inputs": 32,
+      "selected_correct": 18,
+      "selected_label_changed": 11,
+      "selected_correct_to_wrong": 10,
+      "selected_wrong_to_correct": 0,
+      "random_correct_mean_per_32": 28,
+      "random_label_changes_mean": 0
+    },
+    {
+      "k": 100,
+      "inputs": 32,
+      "selected_correct": 12,
+      "selected_label_changed": 18,
+      "selected_correct_to_wrong": 16,
+      "selected_wrong_to_correct": 0,
+      "random_correct_mean_per_32": 28,
+      "random_label_changes_mean": 0
+    }
+  ],
+  "baseline_confidence": [
+    {
+      "fame_stratum": "Q1",
+      "mean_alias_probability": 0.24908842067172576,
+      "median_alias_probability": 0.23986476048295338
+    },
+    {
+      "fame_stratum": "Q4",
+      "mean_alias_probability": 0.8377705530771433,
+      "median_alias_probability": 0.9502714439170856
+    }
+  ],
+  "paired_directions": [
+    {
+      "k": 1,
+      "high_greater": 5,
+      "low_greater": 3
+    },
+    {
+      "k": 5,
+      "high_greater": 5,
+      "low_greater": 3
+    },
+    {
+      "k": 20,
+      "high_greater": 6,
+      "low_greater": 2
+    },
+    {
+      "k": 100,
+      "high_greater": 5,
+      "low_greater": 3
+    }
+  ],
+  "posthoc_largest_two_top1": {
+    "names": [
+      "Davey Lopes",
+      "Wally Szczerbiak"
+    ],
+    "share_of_high_group_top1_excess_sum": 0.8600187485425763
+  },
+  "secondary_margin_stats": [
+    {
+      "k": 1,
+      "fame_stratum": "Q1",
+      "selected_margin_drop": 0.23850656300783157,
+      "random_margin_drop": 0.02300579473376274,
+      "excess_margin_drop": 0.21550076827406883
+    },
+    {
+      "k": 1,
+      "fame_stratum": "Q4",
+      "selected_margin_drop": 2.7799948565661907,
+      "random_margin_drop": -0.0011314613123734791,
+      "excess_margin_drop": 2.7811263178785643
+    },
+    {
+      "k": 5,
+      "fame_stratum": "Q1",
+      "selected_margin_drop": 0.4825628288090229,
+      "random_margin_drop": 0.022357975443204243,
+      "excess_margin_drop": 0.4602048533658187
+    },
+    {
+      "k": 5,
+      "fame_stratum": "Q4",
+      "selected_margin_drop": 4.743255592882633,
+      "random_margin_drop": 0.011379127701123556,
+      "excess_margin_drop": 4.73187646518151
+    },
+    {
+      "k": 20,
+      "fame_stratum": "Q1",
+      "selected_margin_drop": 0.6876416802406311,
+      "random_margin_drop": -0.0013317180176575978,
+      "excess_margin_drop": 0.6889733982582887
+    },
+    {
+      "k": 20,
+      "fame_stratum": "Q4",
+      "selected_margin_drop": 4.980243261903524,
+      "random_margin_drop": -0.058805644512176514,
+      "excess_margin_drop": 5.039048906415701
+    },
+    {
+      "k": 100,
+      "fame_stratum": "Q1",
+      "selected_margin_drop": 1.0428562387824059,
+      "random_margin_drop": -0.003359271834294001,
+      "excess_margin_drop": 1.0462155106167
+    },
+    {
+      "k": 100,
+      "fame_stratum": "Q4",
+      "selected_margin_drop": 5.001967929303646,
+      "random_margin_drop": 0.01936901609102885,
+      "excess_margin_drop": 4.982598913212617
+    }
+  ],
+  "root_activation_replication_max_gap": 0.0,
+  "protected_inputs_unchanged": true
+}

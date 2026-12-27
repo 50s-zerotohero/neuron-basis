@@ -1,0 +1,131 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q3930438|eval_2|random|0|1",
+  "person_id": "Q3930438",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 0,
+  "k": 1,
+  "nodes": [
+    {
+      "layer": 10,
+      "neuron": 2627
+    }
+  ],
+  "baseline": {
+    "canonical": -2.083794116973877,
+    "alias_logmass": -2.0687241554260254,
+    "margin": -0.42551732063293457,
+    "alias_probability": 0.12634687789493734,
+    "label_logmasses": {
+      "basketball": -2.0687241554260254,
+      "baseball": -6.197746276855469,
+      "tennis": -3.809067726135254,
+      "golf": -8.58911418914795,
+      "ice_hockey": -5.724603176116943,
+      "other_football": -2.31449556350708,
+      "volleyball": -2.7047157287597656
+    },
+    "event_logprobs": [
+      -2.083794116973877,
+      -6.271294116973877,
+      -6.208794116973877,
+      -10.708793640136719,
+      -3.833794116973877,
+      -7.521294116973877,
+      -8.708793640136719,
+      -10.771293640136719,
+      -6.458794116973877,
+      -10.958793640136719,
+      -6.461377143859863,
+      -9.045761108398438,
+      -17.461463928222656,
+      -19.670948028564453,
+      -2.333794116973877,
+      -7.458794116973877,
+      -6.646294116973877,
+      -11.208793640136719,
+      -2.708794116973877,
+      -8.2087984085083
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -2.1349825859069824,
+    "alias_logmass": -2.1179230213165283,
+    "margin": -0.4261469841003418,
+    "alias_probability": 0.12028119072320012,
+    "label_logmasses": {
+      "basketball": -2.1179230213165283,
+      "baseball": -6.185726642608643,
+      "tennis": -3.8602561950683594,
+      "golf": -8.570554733276367,
+      "ice_hockey": -5.710115909576416,
+      "other_football": -2.3644521236419678,
+      "volleyball": -2.7556416988372803
+    },
+    "event_logprobs": [
+      -2.1349825859069824,
+      -6.197482585906982,
+      -6.197482585906982,
+      -10.63498306274414,
+      -3.8849825859069824,
+      -7.572482585906982,
+      -8.69748306274414,
+      -10.69748306274414,
+      -6.447482585906982,
+      -10.88498306274414,
+      -6.449793338775635,
+      -8.962183952331543,
+      -17.44989013671875,
+      -19.58733367919922,
+      -2.3849825859069824,
+      -7.447482585906982,
+      -6.634982585906982,
+      -11.19748306274414,
+      -2.7599825859069824,
+      -8.197487831115723
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": -0.05118846893310547,
+    "alias_logmass": -0.04919886589050293,
+    "margin": -0.0006296634674072266
+  },
+  "generation": " handball.\nFact: Rastko Cvetkovi",
+  "generation_details": {
+    "text": " handball.\nFact: Rastko Cvetkovi",
+    "token_ids": [
+      1424,
+      3959,
+      624,
+      17417,
+      25,
+      431,
+      559,
+      9325,
+      356,
+      17115,
+      74,
+      45088
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": null,
+  "correct": false,
+  "baseline_correct": false,
+  "restoration_error": 0.0
+}

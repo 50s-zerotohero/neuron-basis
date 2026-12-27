@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "payload_files": 914,
+  "payload_bytes": 14125759,
+  "maximum_file_bytes": 2886043,
+  "excluded": [
+    "model weights",
+    "all-layer tensors",
+    "complete catalog",
+    "J-Lens fit binary",
+    "full frozen archives",
+    "API caches",
+    "personal local previews",
+    "activation-context excerpts"
+  ],
+  "local_links_valid": true,
+  "credential_patterns_found": 0,
+  "personal_absolute_paths_found": 0,
+  "repository_visibility_expected": "private",
+  "license": "MIT for original code; third-party terms retained",
+  "additional_model_experiments": 0
+}

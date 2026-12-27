@@ -1,0 +1,131 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q5483904|eval_2|selected|0|1",
+  "person_id": "Q5483904",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "selected",
+  "repeat": 0,
+  "k": 1,
+  "nodes": [
+    {
+      "layer": 4,
+      "neuron": 8448
+    }
+  ],
+  "baseline": {
+    "canonical": -2.557861089706421,
+    "alias_logmass": -2.5062196254730225,
+    "margin": -1.1585060358047485,
+    "alias_probability": 0.08157604506644442,
+    "label_logmasses": {
+      "basketball": -2.3992154598236084,
+      "baseball": -2.5062196254730225,
+      "tennis": -3.978971481323242,
+      "golf": -3.593921661376953,
+      "ice_hockey": -5.538653373718262,
+      "other_football": -2.5034637451171875,
+      "volleyball": -3.2936980724334717
+    },
+    "event_logprobs": [
+      -2.432861089706421,
+      -5.807861328125,
+      -2.557861089706421,
+      -5.495361328125,
+      -4.057861328125,
+      -6.557861328125,
+      -3.682861089706421,
+      -6.057861328125,
+      -6.182861328125,
+      -9.370361328125,
+      -6.3884477615356445,
+      -9.199177742004395,
+      -16.138492584228516,
+      -18.386735916137695,
+      -2.932861089706421,
+      -6.932861328125,
+      -3.620361089706421,
+      -7.120361328125,
+      -3.307861089706421,
+      -7.557888507843018
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -2.2196125984191895,
+    "alias_logmass": -2.1815712451934814,
+    "margin": -1.0492537021636963,
+    "alias_probability": 0.11286405414482562,
+    "label_logmasses": {
+      "basketball": -1.9416396617889404,
+      "baseball": -2.1815712451934814,
+      "tennis": -4.532644748687744,
+      "golf": -4.453222751617432,
+      "ice_hockey": -5.213345527648926,
+      "other_football": -2.081393241882324,
+      "volleyball": -3.6410791873931885
+    },
+    "event_logprobs": [
+      -1.9696124792099,
+      -5.5321125984191895,
+      -2.2196125984191895,
+      -5.4696125984191895,
+      -4.5946125984191895,
+      -7.3446125984191895,
+      -4.5321125984191895,
+      -7.0321125984191895,
+      -5.9071125984191895,
+      -9.407112121582031,
+      -5.988315582275391,
+      -8.924820899963379,
+      -14.988357543945312,
+      -17.487377166748047,
+      -2.4696125984191895,
+      -6.5321125984191895,
+      -3.2821125984191895,
+      -6.7821125984191895,
+      -3.6571125984191895,
+      -7.78216028213501
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": 0.33824849128723145,
+    "alias_logmass": 0.324648380279541,
+    "margin": 0.10925233364105225
+  },
+  "generation": " basketball. Francisco Rosario is a professional basketball player. Francisco",
+  "generation_details": {
+    "text": " basketball. Francisco Rosario is a professional basketball player. Francisco",
+    "token_ids": [
+      19240,
+      13,
+      12879,
+      16465,
+      3290,
+      374,
+      264,
+      6584,
+      19240,
+      2781,
+      13,
+      12879
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": false,
+  "baseline_correct": false,
+  "restoration_error": 0.0
+}

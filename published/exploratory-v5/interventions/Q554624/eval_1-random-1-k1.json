@@ -1,0 +1,131 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q554624|eval_1|random|1|1",
+  "person_id": "Q554624",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 1,
+  "k": 1,
+  "nodes": [
+    {
+      "layer": 8,
+      "neuron": 7623
+    }
+  ],
+  "baseline": {
+    "canonical": -1.4916212558746338,
+    "alias_logmass": -1.4774577617645264,
+    "margin": -0.7915084958076477,
+    "alias_probability": 0.22821713385118972,
+    "label_logmasses": {
+      "basketball": -1.4774577617645264,
+      "baseball": -1.228310227394104,
+      "tennis": -5.3993706703186035,
+      "golf": -4.838648319244385,
+      "ice_hockey": -1.9601848125457764,
+      "other_football": -3.0895886421203613,
+      "volleyball": -4.419953346252441
+    },
+    "event_logprobs": [
+      -1.4916212558746338,
+      -5.741621017456055,
+      -1.2416212558746338,
+      -5.554121017456055,
+      -5.429121017456055,
+      -8.929121017456055,
+      -4.866621017456055,
+      -8.429121017456055,
+      -3.991621255874634,
+      -8.616621017456055,
+      -2.117908000946045,
+      -6.266965866088867,
+      -14.367925643920898,
+      -17.516979217529297,
+      -3.491621255874634,
+      -7.616621017456055,
+      -4.241621017456055,
+      -8.554121017456055,
+      -4.429121017456055,
+      -9.116622924804688
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -1.4539721012115479,
+    "alias_logmass": -1.441462516784668,
+    "margin": -0.7498036026954651,
+    "alias_probability": 0.23658150112375997,
+    "label_logmasses": {
+      "basketball": -1.441462516784668,
+      "baseball": -1.1922160387039185,
+      "tennis": -5.425999164581299,
+      "golf": -4.865171432495117,
+      "ice_hockey": -2.0468690395355225,
+      "other_football": -3.135972738265991,
+      "volleyball": -4.382857322692871
+    },
+    "event_logprobs": [
+      -1.4539721012115479,
+      -5.828971862792969,
+      -1.2039721012115479,
+      -5.641471862792969,
+      -5.453971862792969,
+      -9.016471862792969,
+      -4.891471862792969,
+      -8.516471862792969,
+      -4.078971862792969,
+      -8.703971862792969,
+      -2.205273151397705,
+      -6.305207252502441,
+      -14.330291748046875,
+      -17.742719650268555,
+      -3.578972101211548,
+      -7.703971862792969,
+      -4.203971862792969,
+      -8.703971862792969,
+      -4.391471862792969,
+      -9.141473770141602
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": 0.03764915466308594,
+    "alias_logmass": 0.0359952449798584,
+    "margin": 0.04170489311218262
+  },
+  "generation": " baseball.\nFact: Wally Szczerbiak was",
+  "generation_details": {
+    "text": " baseball.\nFact: Wally Szczerbiak was",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      467,
+      745,
+      328,
+      34968,
+      7070,
+      8221,
+      585,
+      572
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": false,
+  "baseline_correct": false,
+  "restoration_error": 0.0
+}

@@ -1,0 +1,102 @@
+{
+  "version": 5,
+  "purpose": "Exploratory intervention in the fixed 8 pairs, not the 20-pair group study",
+  "seed": 20261226,
+  "model": "Qwen/Qwen3-4B",
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "aliases": {
+    "basketball": [
+      " basketball",
+      " Basketball"
+    ],
+    "baseball": [
+      " baseball",
+      " Baseball"
+    ],
+    "tennis": [
+      " tennis",
+      " Tennis"
+    ],
+    "golf": [
+      " golf",
+      " Golf"
+    ],
+    "ice_hockey": [
+      " hockey",
+      " Hockey",
+      " ice hockey",
+      " Ice hockey",
+      " ice-hockey",
+      " Ice-hockey"
+    ],
+    "other_football": [
+      " football",
+      " Football",
+      " soccer",
+      " Soccer"
+    ],
+    "volleyball": [
+      " volleyball",
+      " Volleyball"
+    ]
+  },
+  "scorer_path": "neuron_basis/answer_scoring.py",
+  "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+  "generation_max_new_tokens": 12,
+  "dtype": "bfloat16",
+  "attention": "eager",
+  "tf32": false,
+  "templates": [
+    {
+      "id": "select_1",
+      "split": "selection",
+      "text": "Fact: {name} plays the sport of"
+    },
+    {
+      "id": "select_2",
+      "split": "selection",
+      "text": "{name} is best known for playing the sport of"
+    },
+    {
+      "id": "eval_1",
+      "split": "evaluation",
+      "text": "Fact: The primary sport of {name} is"
+    },
+    {
+      "id": "eval_2",
+      "split": "evaluation",
+      "text": "Fact: {name}'s primary sport is"
+    }
+  ],
+  "k_values": [
+    1,
+    5,
+    20,
+    100
+  ],
+  "random_repeats": 3,
+  "mapping_top_n": 3,
+  "candidate_objective": "margin: signed activation times gradient summed over virtual alias prefixes and averaged across S1/S2",
+  "candidate_position": "final subject token only",
+  "intervention_position": "final subject token only, never answer tokens",
+  "random_control": "3 disjoint-from-top100, nested, same-layer-count sets; seed=20261226+100*person_index+repeat",
+  "ablation": "zero selected or random MLP post-gate pre-down-projection coordinates",
+  "sham": "identity clone of current-prefix values on selected top1 layer",
+  "primary_effect": "correct-alias logprob drop minus mean of same-layer random drops, averaged over E1/E2 per person",
+  "no_exclusion_or_replacement_after_evaluation": true,
+  "unsupported_k": "Keep person; report unavailable k if fewer than k positive M2 candidates",
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "jlens_sha256": "9c94a43ac2db2debbab36acb74480f49a3ac411fb3d7fa8e5461377028e74606",
+  "lens_caveat": "Model ID and dimensions match; exact catalog/J-Lens weight revision is unknown",
+  "restoration_tolerance": 1e-05,
+  "selection_replication_tolerance": 1e-05,
+  "authorization": {
+    "heldout_baseline": true,
+    "candidate_extraction": true,
+    "local_lens_mapping": true,
+    "zero_ablation": true,
+    "same_layer_random_controls": true,
+    "resample_patching": false
+  },
+  "interpretation": "8 pairs, 2 sports, response-selected sample; exploratory individual mechanisms, no population or causal fame claim"
+}

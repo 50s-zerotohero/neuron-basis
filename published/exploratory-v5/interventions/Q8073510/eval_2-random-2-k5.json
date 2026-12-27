@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q8073510|eval_2|random|2|5",
+  "person_id": "Q8073510",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 2,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 9,
+      "neuron": 7743
+    },
+    {
+      "layer": 0,
+      "neuron": 3201
+    },
+    {
+      "layer": 0,
+      "neuron": 3122
+    },
+    {
+      "layer": 2,
+      "neuron": 1845
+    },
+    {
+      "layer": 1,
+      "neuron": 3545
+    }
+  ],
+  "baseline": {
+    "canonical": -0.7190418243408203,
+    "alias_logmass": -0.6957963705062866,
+    "margin": 0.8475598096847534,
+    "alias_probability": 0.49867715803031754,
+    "label_logmasses": {
+      "basketball": -2.317741632461548,
+      "baseball": -0.6957963705062866,
+      "tennis": -4.476659774780273,
+      "golf": -4.479900360107422,
+      "ice_hockey": -4.855309009552002,
+      "other_football": -2.598607063293457,
+      "volleyball": -4.575891971588135
+    },
+    "event_logprobs": [
+      -2.3440418243408203,
+      -5.96904182434082,
+      -0.7190418243408203,
+      -4.46904182434082,
+      -4.53154182434082,
+      -7.40654182434082,
+      -4.53154182434082,
+      -7.46904182434082,
+      -6.28154182434082,
+      -10.03154182434082,
+      -5.161993026733398,
+      -8.861065864562988,
+      -14.91203498840332,
+      -17.98610496520996,
+      -3.0940418243408203,
+      -7.03154182434082,
+      -3.5940418243408203,
+      -7.28154182434082,
+      -4.59404182434082,
+      -8.594054222106934
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -0.7685329914093018,
+    "alias_logmass": -0.7452875375747681,
+    "margin": 0.7275805473327637,
+    "alias_probability": 0.4745978156137749,
+    "label_logmasses": {
+      "basketball": -2.2438066005706787,
+      "baseball": -0.7452875375747681,
+      "tennis": -4.404391288757324,
+      "golf": -4.410323143005371,
+      "ice_hockey": -4.782566547393799,
+      "other_football": -2.5250563621520996,
+      "volleyball": -4.564998626708984
+    },
+    "event_logprobs": [
+      -2.2685329914093018,
+      -5.956032752990723,
+      -0.7685329914093018,
+      -4.518532752990723,
+      -4.456032752990723,
+      -7.393532752990723,
+      -4.456032752990723,
+      -7.518532752990723,
+      -6.206032752990723,
+      -10.081032752990723,
+      -5.086429119110107,
+      -8.910205841064453,
+      -14.961469650268555,
+      -17.91024398803711,
+      -3.0185329914093018,
+      -7.081032752990723,
+      -3.5185329914093018,
+      -7.268532752990723,
+      -4.581032752990723,
+      -8.706046104431152
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -0.049491167068481445,
+    "alias_logmass": -0.049491167068481445,
+    "margin": -0.11997926235198975
+  },
+  "generation": " baseball.\nFact: Zoilo Versalles was born in ",
+  "generation_details": {
+    "text": " baseball.\nFact: Zoilo Versalles was born in ",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      44803,
+      18045,
+      24209,
+      95929,
+      572,
+      9223,
+      304,
+      220
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

@@ -1,0 +1,352 @@
+{
+  "layer": 6,
+  "neuron": 9297,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 6,
+        "neuron": 9297,
+        "pole": 1,
+        "fires": "'Science'/'学科' fragments in museum and materials-science names",
+        "fires_conf": 0.4000000059604645,
+        "writes": "'typically', 'primarily', 'generally' hedging adverbs",
+        "writes_conf": 0.20000000298023224,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 6,
+        "neuron": 9297,
+        "pole": -1,
+        "fires": "'Artemis' and 'Artemisia' name fragments",
+        "fires_conf": 0.30000001192092896,
+        "writes": "female/family pronouns and possessives (herself, her, daughter)",
+        "writes_conf": 0.4000000059604645,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 6,
+        "neuron": 9297,
+        "pole": 1,
+        "write_R_str": "... | .... | ...] |  ... | Ã | , | ..., | ..",
+        "write_S_str": "是一家 | 棒 | olid | adero | 可以看到 | 品位 | adf |  rod",
+        "read_R_str": "镜 | 鼻 | 花瓣 | 领域 | 笔 | 泪 | 籁 | .....",
+        "read_S_str": "奄 |  condol | 面色 | 五官 | 什么都不 |  strugg | 高速发展 | 悲哀"
+      },
+      {
+        "layer": 6,
+        "neuron": 9297,
+        "pole": -1,
+        "write_R_str": "ewriter | 她们 |  (** |  herself |  analysed | 一笔 | 她的 | 笔",
+        "write_S_str": "tent |  built | estone | laden | 越高 | 执 |  \\⏎⏎ |  verge",
+        "read_R_str": "追踪 | 未婚 | bris | ris | .runners | allas | 流动 | 爱人",
+        "read_S_str": "掰 | 爱美 | 酐 | 片子 | 特价 |  discriminate | 版权归 | 熠"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L6/mlp9297",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 6,
+    "neuron": 9297,
+    "output_norm": 1.19544517993927,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 89869,
+        "text": "(serv",
+        "cosine": 0.0357244648039341
+      },
+      {
+        "id": 65685,
+        "text": "AssignableFrom",
+        "cosine": 0.03543972223997116
+      },
+      {
+        "id": 66038,
+        "text": " Nicar",
+        "cosine": 0.03469543159008026
+      },
+      {
+        "id": 110547,
+        "text": "巧克",
+        "cosine": 0.034094732254743576
+      },
+      {
+        "id": 75150,
+        "text": "[url",
+        "cosine": 0.034039873629808426
+      },
+      {
+        "id": 47695,
+        "text": " Nombre",
+        "cosine": 0.03396337851881981
+      },
+      {
+        "id": 151643,
+        "text": "<|endoftext|>",
+        "cosine": 0.03390003740787506
+      },
+      {
+        "id": 83442,
+        "text": " assorted",
+        "cosine": 0.03387797251343727
+      },
+      {
+        "id": 56295,
+        "text": " cuer",
+        "cosine": 0.03365235775709152
+      },
+      {
+        "id": 131938,
+        "text": "ですか",
+        "cosine": 0.03340540826320648
+      },
+      {
+        "id": 109422,
+        "text": "天津市",
+        "cosine": 0.03275764361023903
+      },
+      {
+        "id": 41275,
+        "text": ".Pointer",
+        "cosine": 0.03262997046113014
+      },
+      {
+        "id": 59179,
+        "text": "_prec",
+        "cosine": 0.03247575834393501
+      },
+      {
+        "id": 57489,
+        "text": "/Card",
+        "cosine": 0.03245795518159866
+      },
+      {
+        "id": 46059,
+        "text": "OrFail",
+        "cosine": 0.03239718824625015
+      },
+      {
+        "id": 76172,
+        "text": "(predicate",
+        "cosine": 0.03216207027435303
+      },
+      {
+        "id": 37913,
+        "text": "�",
+        "cosine": 0.0320482961833477
+      },
+      {
+        "id": 92165,
+        "text": "(TM",
+        "cosine": 0.03187268227338791
+      },
+      {
+        "id": 19967,
+        "text": "omitempty",
+        "cosine": 0.03185641020536423
+      },
+      {
+        "id": 104765,
+        "text": "时时彩",
+        "cosine": 0.031785544008016586
+      }
+    ],
+    "negative": [
+      {
+        "id": 106623,
+        "text": "一笔",
+        "cosine": 0.036478325724601746
+      },
+      {
+        "id": 107928,
+        "text": "悄悄",
+        "cosine": 0.03167108818888664
+      },
+      {
+        "id": 77165,
+        "text": " '**",
+        "cosine": 0.03160946071147919
+      },
+      {
+        "id": 145904,
+        "text": "ŋ",
+        "cosine": 0.03128859028220177
+      },
+      {
+        "id": 137712,
+        "text": "schütz",
+        "cosine": 0.031077807769179344
+      },
+      {
+        "id": 88961,
+        "text": "_dicts",
+        "cosine": 0.030329661443829536
+      },
+      {
+        "id": 94105,
+        "text": ".setOutput",
+        "cosine": 0.02993473783135414
+      },
+      {
+        "id": 62968,
+        "text": "änn",
+        "cosine": 0.029920179396867752
+      },
+      {
+        "id": 112088,
+        "text": "全产业链",
+        "cosine": 0.029897384345531464
+      },
+      {
+        "id": 83608,
+        "text": "AVED",
+        "cosine": 0.029461445286870003
+      },
+      {
+        "id": 82854,
+        "text": "<\\/",
+        "cosine": 0.028888912871479988
+      },
+      {
+        "id": 17767,
+        "text": " \\(",
+        "cosine": 0.028465446084737778
+      },
+      {
+        "id": 75353,
+        "text": "ány",
+        "cosine": 0.028439292684197426
+      },
+      {
+        "id": 120976,
+        "text": "犍",
+        "cosine": 0.02836553379893303
+      },
+      {
+        "id": 117316,
+        "text": "清远",
+        "cosine": 0.0282725989818573
+      },
+      {
+        "id": 147482,
+        "text": "⼿",
+        "cosine": 0.028114620596170425
+      },
+      {
+        "id": 108600,
+        "text": "偷偷",
+        "cosine": 0.02808687649667263
+      },
+      {
+        "id": 94953,
+        "text": "\\Php",
+        "cosine": 0.028081143274903297
+      },
+      {
+        "id": 122239,
+        "text": "汧",
+        "cosine": 0.028079738840460777
+      },
+      {
+        "id": 144965,
+        "text": "ㅤ",
+        "cosine": 0.027965333312749863
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q965688",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 3,
+      "activation": 6.75,
+      "pole": 1
+    },
+    {
+      "person_id": "Q965688",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 3,
+      "activation": 5.9375,
+      "pole": 1
+    },
+    {
+      "person_id": "Q965688",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 3,
+      "activation": 6.65625,
+      "pole": 1
+    },
+    {
+      "person_id": "Q965688",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 3,
+      "activation": 6.75,
+      "pole": 1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "03ea61ac871d727c39f6549d796ddd83d210f6e18da3cdd31f4d15fdfc777d0a"
+}

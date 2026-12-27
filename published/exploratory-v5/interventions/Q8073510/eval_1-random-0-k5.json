@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q8073510|eval_1|random|0|5",
+  "person_id": "Q8073510",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 0,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 9,
+      "neuron": 5776
+    },
+    {
+      "layer": 0,
+      "neuron": 8227
+    },
+    {
+      "layer": 0,
+      "neuron": 5718
+    },
+    {
+      "layer": 2,
+      "neuron": 2009
+    },
+    {
+      "layer": 1,
+      "neuron": 1412
+    }
+  ],
+  "baseline": {
+    "canonical": -0.10067062824964523,
+    "alias_logmass": -0.0801287293434143,
+    "margin": 3.2623517513275146,
+    "alias_probability": 0.9229975218737353,
+    "label_logmasses": {
+      "basketball": -3.8243703842163086,
+      "baseball": -0.0801287293434143,
+      "tennis": -6.819520950317383,
+      "golf": -7.543491363525391,
+      "ice_hockey": -7.991484642028809,
+      "other_football": -4.537877082824707,
+      "volleyball": -7.057672023773193
+    },
+    "event_logprobs": [
+      -3.850670576095581,
+      -7.47567081451416,
+      -0.10067062824964523,
+      -3.975670576095581,
+      -7.10067081451416,
+      -8.22567081451416,
+      -7.66317081451416,
+      -9.72567081451416,
+      -9.91317081451416,
+      -13.03817081451416,
+      -8.229019165039062,
+      -10.828309059143066,
+      -18.604053497314453,
+      -20.578327178955078,
+      -5.22567081451416,
+      -8.03817081451416,
+      -5.35067081451416,
+      -8.28817081451416,
+      -7.10067081451416,
+      -10.225676536560059
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -0.10604536533355713,
+    "alias_logmass": -0.0855034664273262,
+    "margin": 3.2328970432281494,
+    "alias_probability": 0.9180499606951726,
+    "label_logmasses": {
+      "basketball": -3.8280723094940186,
+      "baseball": -0.0855034664273262,
+      "tennis": -6.7467122077941895,
+      "golf": -7.479117393493652,
+      "ice_hockey": -7.972867488861084,
+      "other_football": -4.473716735839844,
+      "volleyball": -6.938046455383301
+    },
+    "event_logprobs": [
+      -3.8560452461242676,
+      -7.418545246124268,
+      -0.10604536533355713,
+      -3.9810452461242676,
+      -7.043545246124268,
+      -8.106045722961426,
+      -7.606045246124268,
+      -9.606045722961426,
+      -9.793545722961426,
+      -12.918545722961426,
+      -8.234161376953125,
+      -10.771589279174805,
+      -18.609195709228516,
+      -20.459110260009766,
+      -5.106045246124268,
+      -7.981045246124268,
+      -5.356045246124268,
+      -8.168545722961426,
+      -6.981045246124268,
+      -10.106051445007324
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -0.005374737083911896,
+    "alias_logmass": -0.005374737083911896,
+    "margin": -0.029454708099365234
+  },
+  "generation": " baseball.\nFact: Zoilo Versalles was born in ",
+  "generation_details": {
+    "text": " baseball.\nFact: Zoilo Versalles was born in ",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      44803,
+      18045,
+      24209,
+      95929,
+      572,
+      9223,
+      304,
+      220
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

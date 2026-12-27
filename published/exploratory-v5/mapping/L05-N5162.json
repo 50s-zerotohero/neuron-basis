@@ -1,0 +1,352 @@
+{
+  "layer": 5,
+  "neuron": 5162,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 5,
+        "neuron": 5162,
+        "pole": 1,
+        "fires": "adverbs/nouns before a qualifier: easily, close, big news, brief",
+        "fires_conf": 0.30000001192092896,
+        "writes": "unclear: no coherent theme",
+        "writes_conf": 0.10000000149011612,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 5,
+        "neuron": 5162,
+        "pole": -1,
+        "fires": "\"theory\" and \"teach\" in discussion of ideas and hypotheses",
+        "fires_conf": 0.699999988079071,
+        "writes": "question marks closing hypothetical questions",
+        "writes_conf": 0.5,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 5,
+        "neuron": 5162,
+        "pole": 1,
+        "write_R_str": "愈发 |  initialise |  Honour |  armour |  ⏎        ⏎ | cript | (...)⏎ | 鏖",
+        "write_S_str": " visible |  respectively | atab | Edited | 分别是 |  ubiqu | apon |  Registry",
+        "read_R_str": " ...␍⏎ | ...␍⏎ |  ​​ | .\"␍⏎ | illon |  ­ | 朋友们 |  ​",
+        "read_S_str": "来说 |  tight |  dime | 紧 | 年以来 | EDGE |  ease | -dollar"
+      },
+      {
+        "layer": 5,
+        "neuron": 5162,
+        "pole": -1,
+        "write_R_str": "?\" | \"? | ?) | ? | 有一天 |  someday |  about | ？",
+        "write_S_str": " theories |  theory | 理论 |  Theory | Theory | theory | 理論 |  THEORY",
+        "read_R_str": "abouts |  about |  Teach | 執 | 有一天 | 谣言 | ylene | ्",
+        "read_S_str": " theory |  rumor |  legend |  teach |  theories |  lore | 管理条例 | 算法"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L5/mlp5162",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 5,
+    "neuron": 5162,
+    "output_norm": 1.087978482246399,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 44963,
+        "text": "contentType",
+        "cosine": 0.04473087191581726
+      },
+      {
+        "id": 97251,
+        "text": " framerate",
+        "cosine": 0.04448137432336807
+      },
+      {
+        "id": 112857,
+        "text": "平整",
+        "cosine": 0.04292500019073486
+      },
+      {
+        "id": 51275,
+        "text": "��",
+        "cosine": 0.042187757790088654
+      },
+      {
+        "id": 55235,
+        "text": "cleanup",
+        "cosine": 0.04184732958674431
+      },
+      {
+        "id": 8956,
+        "text": "([\n",
+        "cosine": 0.041349854320287704
+      },
+      {
+        "id": 91050,
+        "text": "�新",
+        "cosine": 0.04081299901008606
+      },
+      {
+        "id": 136855,
+        "text": " cận",
+        "cosine": 0.0403592474758625
+      },
+      {
+        "id": 76089,
+        "text": "queues",
+        "cosine": 0.03976401686668396
+      },
+      {
+        "id": 47616,
+        "text": "=============\n",
+        "cosine": 0.03925205022096634
+      },
+      {
+        "id": 95859,
+        "text": "codegen",
+        "cosine": 0.038711413741111755
+      },
+      {
+        "id": 15675,
+        "text": "��",
+        "cosine": 0.03870498016476631
+      },
+      {
+        "id": 114140,
+        "text": "舆情",
+        "cosine": 0.03846268728375435
+      },
+      {
+        "id": 33199,
+        "text": "=[\n",
+        "cosine": 0.038418907672166824
+      },
+      {
+        "id": 88419,
+        "text": "ChildIndex",
+        "cosine": 0.0383332297205925
+      },
+      {
+        "id": 39298,
+        "text": "/runtime",
+        "cosine": 0.037970151752233505
+      },
+      {
+        "id": 70848,
+        "text": "clipboard",
+        "cosine": 0.03762228786945343
+      },
+      {
+        "id": 79417,
+        "text": " Decompiled",
+        "cosine": 0.03750193864107132
+      },
+      {
+        "id": 65548,
+        "text": "angler",
+        "cosine": 0.0368698388338089
+      },
+      {
+        "id": 18832,
+        "text": "illance",
+        "cosine": 0.03659624606370926
+      }
+    ],
+    "negative": [
+      {
+        "id": 69277,
+        "text": " Teach",
+        "cosine": 0.06481260061264038
+      },
+      {
+        "id": 28632,
+        "text": " Doctrine",
+        "cosine": 0.06388924270868301
+      },
+      {
+        "id": 98112,
+        "text": " Polic",
+        "cosine": 0.06207676976919174
+      },
+      {
+        "id": 23389,
+        "text": " wisdom",
+        "cosine": 0.061062395572662354
+      },
+      {
+        "id": 46963,
+        "text": " Chancellor",
+        "cosine": 0.060470566153526306
+      },
+      {
+        "id": 113145,
+        "text": "传授",
+        "cosine": 0.05977414920926094
+      },
+      {
+        "id": 82610,
+        "text": " Suppose",
+        "cosine": 0.05910983309149742
+      },
+      {
+        "id": 77901,
+        "text": " Aristotle",
+        "cosine": 0.05888441205024719
+      },
+      {
+        "id": 64815,
+        "text": " Personality",
+        "cosine": 0.05835369601845741
+      },
+      {
+        "id": 128640,
+        "text": " rằng",
+        "cosine": 0.05835094302892685
+      },
+      {
+        "id": 117076,
+        "text": "但实际上",
+        "cosine": 0.058253511786460876
+      },
+      {
+        "id": 20700,
+        "text": " Iowa",
+        "cosine": 0.05820417031645775
+      },
+      {
+        "id": 114014,
+        "text": "这只是",
+        "cosine": 0.058076970279216766
+      },
+      {
+        "id": 106997,
+        "text": "天堂",
+        "cosine": 0.05786079540848732
+      },
+      {
+        "id": 19723,
+        "text": " Parliament",
+        "cosine": 0.05785122141242027
+      },
+      {
+        "id": 113575,
+        "text": "初衷",
+        "cosine": 0.05779270455241203
+      },
+      {
+        "id": 107763,
+        "text": "有人说",
+        "cosine": 0.05731763690710068
+      },
+      {
+        "id": 105139,
+        "text": "那就是",
+        "cosine": 0.0571158193051815
+      },
+      {
+        "id": 16642,
+        "text": " Professor",
+        "cosine": 0.056870218366384506
+      },
+      {
+        "id": 121895,
+        "text": "镢",
+        "cosine": 0.0566057525575161
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q6267668",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 1,
+      "activation": -0.06982421875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q6267668",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 1,
+      "activation": -0.0947265625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q6267668",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 1,
+      "activation": -0.043701171875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q6267668",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 1,
+      "activation": -0.06982421875,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "6779134ce6bb602b7fcddba180293edcb8721532cf7fdb48bd394e29ec40d3d0"
+}

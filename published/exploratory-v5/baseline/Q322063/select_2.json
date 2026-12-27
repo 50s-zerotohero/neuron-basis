@@ -1,0 +1,111 @@
+{
+  "person_id": "Q322063",
+  "name": "Delonte West",
+  "sport": "basketball",
+  "fame_stratum": "Q4",
+  "pair_id": "basketball|original_735|3",
+  "source_cohort": "original_735",
+  "template_id": "select_2",
+  "split": "selection",
+  "prompt": "Delonte West is best known for playing the sport of",
+  "input_ids": [
+    16532,
+    52277,
+    4312,
+    374,
+    1850,
+    3881,
+    369,
+    5619,
+    279,
+    10552,
+    315
+  ],
+  "prompt_length": 11,
+  "subject_positions": [
+    0,
+    1,
+    2
+  ],
+  "subject_position": 2,
+  "selection_reference_path": "results/factual_recall/supplement-screening-v1/screening/Q322063/select_2.json",
+  "selection_reference_sha256": "906e929d30673984fa7ba4f544fb7c3f4d5fcaf9e24965001444991f50d9e2dc",
+  "selection_replication_gaps": {
+    "canonical": 0.0,
+    "alias_logmass": 0.0,
+    "margin": 0.0
+  },
+  "scores": {
+    "canonical": -0.06768956035375595,
+    "alias_logmass": -0.06306932866573334,
+    "margin": 4.477010250091553,
+    "alias_probability": 0.9388783802473502,
+    "label_logmasses": {
+      "basketball": -0.06306932866573334,
+      "baseball": -6.185083389282227,
+      "tennis": -10.926655769348145,
+      "golf": -10.959480285644531,
+      "ice_hockey": -8.66913890838623,
+      "other_football": -4.791295528411865,
+      "volleyball": -9.173420906066895
+    },
+    "event_logprobs": [
+      -0.06768956035375595,
+      -5.442689418792725,
+      -6.192689418792725,
+      -11.067689895629883,
+      -10.942689895629883,
+      -15.067689895629883,
+      -11.005189895629883,
+      -14.067689895629883,
+      -8.880189895629883,
+      -13.630189895629883,
+      -10.3868408203125,
+      -14.277851104736328,
+      -17.761852264404297,
+      -20.90289878845215,
+      -4.942689418792725,
+      -9.567689895629883,
+      -6.817689418792725,
+      -13.067689895629883,
+      -9.192689895629883,
+      -13.132274627685547
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "generation": " basketball. He is a former professional basketball player who played in",
+  "generation_details": {
+    "text": " basketball. He is a former professional basketball player who played in",
+    "token_ids": [
+      19240,
+      13,
+      1260,
+      374,
+      264,
+      4741,
+      6584,
+      19240,
+      2781,
+      879,
+      6342,
+      304
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "tensor_file": "tensors/Q322063/select_2.pt",
+  "tensor_sha256": "c23a2b2466f1d4cb0bbc16a3c5fcabfdcf9e24d9582beb54ef1f39dbd589bb65",
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "intervention_applied": false
+}

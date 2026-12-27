@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q1074704|eval_1|random|0|5",
+  "person_id": "Q1074704",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 0,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 9,
+      "neuron": 6357
+    },
+    {
+      "layer": 8,
+      "neuron": 4204
+    },
+    {
+      "layer": 12,
+      "neuron": 6184
+    },
+    {
+      "layer": 4,
+      "neuron": 2297
+    },
+    {
+      "layer": 0,
+      "neuron": 9522
+    }
+  ],
+  "baseline": {
+    "canonical": -0.030698135495185852,
+    "alias_logmass": -0.014663904905319214,
+    "margin": 5.441747188568115,
+    "alias_probability": 0.9854430865389879,
+    "label_logmasses": {
+      "basketball": -6.276357650756836,
+      "baseball": -0.014663904905319214,
+      "tennis": -8.441758155822754,
+      "golf": -8.156229972839355,
+      "ice_hockey": -9.03836727142334,
+      "other_football": -6.486660480499268,
+      "volleyball": -8.319952964782715
+    },
+    "event_logprobs": [
+      -6.280698299407959,
+      -11.7181978225708,
+      -0.030698135495185852,
+      -4.155698299407959,
+      -8.5306978225708,
+      -10.9056978225708,
+      -8.2181978225708,
+      -10.9681978225708,
+      -9.7181978225708,
+      -14.2181978225708,
+      -9.782475471496582,
+      -13.420948028564453,
+      -20.032508850097656,
+      -23.67099380493164,
+      -7.405698299407959,
+      -10.9681978225708,
+      -7.030698299407959,
+      -11.1556978225708,
+      -8.3431978225708,
+      -12.093205451965332
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -0.029813479632139206,
+    "alias_logmass": -0.013779249042272568,
+    "margin": 5.533294677734375,
+    "alias_probability": 0.9863152502686912,
+    "label_logmasses": {
+      "basketball": -6.400193214416504,
+      "baseball": -0.013779249042272568,
+      "tennis": -8.508543968200684,
+      "golf": -8.280345916748047,
+      "ice_hockey": -9.192607879638672,
+      "other_football": -6.535098552703857,
+      "volleyball": -8.381568908691406
+    },
+    "event_logprobs": [
+      -6.404813289642334,
+      -11.779813766479492,
+      -0.029813479632139206,
+      -4.154813289642334,
+      -8.592313766479492,
+      -11.029813766479492,
+      -8.342313766479492,
+      -11.092313766479492,
+      -9.842313766479492,
+      -14.342313766479492,
+      -9.969123840332031,
+      -13.617206573486328,
+      -20.344161987304688,
+      -23.74224853515625,
+      -7.529813289642334,
+      -11.029813766479492,
+      -7.029813289642334,
+      -11.217313766479492,
+      -8.404813766479492,
+      -12.154823303222656
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": 0.0008846558630466461,
+    "alias_logmass": 0.0008846558630466461,
+    "margin": 0.09154748916625977
+  },
+  "generation": " baseball.\nFact: Asdrúbal Cabrera is a",
+  "generation_details": {
+    "text": " baseball.\nFact: Asdrúbal Cabrera is a",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      1634,
+      3612,
+      6654,
+      13313,
+      98794,
+      2416,
+      374,
+      264
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

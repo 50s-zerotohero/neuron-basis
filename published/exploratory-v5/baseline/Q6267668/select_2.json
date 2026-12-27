@@ -1,0 +1,113 @@
+{
+  "person_id": "Q6267668",
+  "name": "Johnny Schmitz",
+  "sport": "baseball",
+  "fame_stratum": "Q1",
+  "pair_id": "baseball|original_735|4",
+  "source_cohort": "original_735",
+  "template_id": "select_2",
+  "split": "selection",
+  "prompt": "Johnny Schmitz is best known for playing the sport of",
+  "input_ids": [
+    87860,
+    5016,
+    1763,
+    89,
+    374,
+    1850,
+    3881,
+    369,
+    5619,
+    279,
+    10552,
+    315
+  ],
+  "prompt_length": 12,
+  "subject_positions": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "subject_position": 3,
+  "selection_reference_path": "results/factual_recall/supplement-screening-v1/screening/Q6267668/select_2.json",
+  "selection_reference_sha256": "35000b5bbfcdb770d60ff003c168ea4a34411bcbaba34786b9d46dae408cdd62",
+  "selection_replication_gaps": {
+    "canonical": 0.0,
+    "alias_logmass": 0.0,
+    "margin": 0.0
+  },
+  "scores": {
+    "canonical": -1.0446577072143555,
+    "alias_logmass": -1.0416722297668457,
+    "margin": -0.19495415687561035,
+    "alias_probability": 0.3528641184349482,
+    "label_logmasses": {
+      "basketball": -2.0418529510498047,
+      "baseball": -1.0416722297668457,
+      "tennis": -5.039740085601807,
+      "golf": -3.7836098670959473,
+      "ice_hockey": -3.587141275405884,
+      "other_football": -1.4436380863189697,
+      "volleyball": -5.104173183441162
+    },
+    "event_logprobs": [
+      -2.0446577072143555,
+      -7.9196577072143555,
+      -1.0446577072143555,
+      -6.8571577072143555,
+      -5.0446577072143555,
+      -10.357157707214355,
+      -3.7946577072143555,
+      -8.294657707214355,
+      -3.9196577072143555,
+      -9.232157707214355,
+      -4.865114212036133,
+      -11.362195014953613,
+      -11.615132331848145,
+      -18.799732208251953,
+      -1.9196577072143555,
+      -7.7946577072143555,
+      -2.4196577072143555,
+      -9.982157707214355,
+      -5.1071577072143555,
+      -10.920037269592285
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "generation": " baseball, but he also has a passion for the game of",
+  "generation_details": {
+    "text": " baseball, but he also has a passion for the game of",
+    "token_ids": [
+      19507,
+      11,
+      714,
+      566,
+      1083,
+      702,
+      264,
+      11677,
+      369,
+      279,
+      1809,
+      315
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "tensor_file": "tensors/Q6267668/select_2.pt",
+  "tensor_sha256": "05fc3cf054de86134baf440100fc05663c9eac3266d14616fc2beda052f62991",
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "intervention_applied": false
+}

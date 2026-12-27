@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q6267668|eval_1|random|1|5",
+  "person_id": "Q6267668",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 1,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 5,
+      "neuron": 4247
+    },
+    {
+      "layer": 6,
+      "neuron": 9131
+    },
+    {
+      "layer": 6,
+      "neuron": 7943
+    },
+    {
+      "layer": 4,
+      "neuron": 8282
+    },
+    {
+      "layer": 7,
+      "neuron": 2456
+    }
+  ],
+  "baseline": {
+    "canonical": -1.3118327856063843,
+    "alias_logmass": -1.2899805307388306,
+    "margin": -0.3056117296218872,
+    "alias_probability": 0.27527614246069193,
+    "label_logmasses": {
+      "basketball": -2.16498064994812,
+      "baseball": -1.2899805307388306,
+      "tennis": -4.271387100219727,
+      "golf": -3.9031872749328613,
+      "ice_hockey": -2.521853446960449,
+      "other_football": -1.9677717685699463,
+      "volleyball": -5.359262943267822
+    },
+    "event_logprobs": [
+      -2.186832904815674,
+      -5.999332904815674,
+      -1.3118327856063843,
+      -5.124332904815674,
+      -4.311832904815674,
+      -7.499332904815674,
+      -3.936832904815674,
+      -7.311832904815674,
+      -4.686832904815674,
+      -8.811832427978516,
+      -2.6882309913635254,
+      -5.827996253967285,
+      -14.188250541687012,
+      -16.890514373779297,
+      -2.561832904815674,
+      -6.374332904815674,
+      -2.811832904815674,
+      -7.124332904815674,
+      -5.374332904815674,
+      -9.561835289001465
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -1.3437639474868774,
+    "alias_logmass": -1.3219116926193237,
+    "margin": -0.3300670385360718,
+    "alias_probability": 0.26662510920196986,
+    "label_logmasses": {
+      "basketball": -2.1982219219207764,
+      "baseball": -1.3219116926193237,
+      "tennis": -4.305722236633301,
+      "golf": -3.9390134811401367,
+      "ice_hockey": -2.445168972015381,
+      "other_football": -1.9997026920318604,
+      "volleyball": -5.3296003341674805
+    },
+    "event_logprobs": [
+      -2.218763828277588,
+      -6.093763828277588,
+      -1.3437639474868774,
+      -5.156263828277588,
+      -4.343763828277588,
+      -7.593763828277588,
+      -3.968763828277588,
+      -7.468763828277588,
+      -4.718763828277588,
+      -8.843764305114746,
+      -2.5951526165008545,
+      -5.8072099685668945,
+      -14.220170974731445,
+      -16.932228088378906,
+      -2.593763828277588,
+      -6.406263828277588,
+      -2.843763828277588,
+      -7.156263828277588,
+      -5.343763828277588,
+      -9.593767166137695
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -0.031931161880493164,
+    "alias_logmass": -0.031931161880493164,
+    "margin": -0.02445530891418457
+  },
+  "generation": " baseball.\nFact: Johnny Schmitz is a former professional",
+  "generation_details": {
+    "text": " baseball.\nFact: Johnny Schmitz is a former professional",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      31880,
+      5016,
+      1763,
+      89,
+      374,
+      264,
+      4741,
+      6584
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

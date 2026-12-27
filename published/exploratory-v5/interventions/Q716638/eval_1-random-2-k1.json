@@ -1,0 +1,131 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q716638|eval_1|random|2|1",
+  "person_id": "Q716638",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 2,
+  "k": 1,
+  "nodes": [
+    {
+      "layer": 4,
+      "neuron": 1015
+    }
+  ],
+  "baseline": {
+    "canonical": -0.9972500205039978,
+    "alias_logmass": -0.9847404360771179,
+    "margin": -0.06766945123672485,
+    "alias_probability": 0.37353617086839197,
+    "label_logmasses": {
+      "basketball": -0.9847404360771179,
+      "baseball": -1.7330865859985352,
+      "tennis": -5.0217084884643555,
+      "golf": -5.653110980987549,
+      "ice_hockey": -3.242147922515869,
+      "other_football": -1.792771339416504,
+      "volleyball": -4.923702239990234
+    },
+    "event_logprobs": [
+      -0.9972500205039978,
+      -5.372250080108643,
+      -1.7472500801086426,
+      -5.997250080108643,
+      -5.059750080108643,
+      -8.309749603271484,
+      -5.684750080108643,
+      -9.122249603271484,
+      -5.934750080108643,
+      -10.122249603271484,
+      -3.3730883598327637,
+      -6.1610846519470215,
+      -15.373099327087402,
+      -17.161094665527344,
+      -2.4972500801086426,
+      -6.559750080108643,
+      -2.4972500801086426,
+      -7.684750080108643,
+      -4.934750080108643,
+      -9.434752464294434
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -0.941705584526062,
+    "alias_logmass": -0.9299495220184326,
+    "margin": 0.04006838798522949,
+    "alias_probability": 0.39457362714919575,
+    "label_logmasses": {
+      "basketball": -0.9299495220184326,
+      "baseball": -1.8006713390350342,
+      "tennis": -5.026259899139404,
+      "golf": -5.597566604614258,
+      "ice_hockey": -3.1959476470947266,
+      "other_football": -1.8613111972808838,
+      "volleyball": -4.930657863616943
+    },
+    "event_logprobs": [
+      -0.941705584526062,
+      -5.379205703735352,
+      -1.816705584526062,
+      -5.941705703735352,
+      -5.066705703735352,
+      -8.254205703735352,
+      -5.629205703735352,
+      -9.066705703735352,
+      -5.941705703735352,
+      -10.066705703735352,
+      -3.3175015449523926,
+      -6.207546234130859,
+      -15.317512512207031,
+      -17.020057678222656,
+      -2.5667057037353516,
+      -6.566705703735352,
+      -2.5667057037353516,
+      -7.629205703735352,
+      -4.941705703735352,
+      -9.4417085647583
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": 0.05554443597793579,
+    "alias_logmass": 0.0547909140586853,
+    "margin": 0.10773783922195435
+  },
+  "generation": " basketball.\nFact: Derrick Zimmerman is a professional basketball player.\n",
+  "generation_details": {
+    "text": " basketball.\nFact: Derrick Zimmerman is a professional basketball player.\n",
+    "token_ids": [
+      19240,
+      624,
+      17417,
+      25,
+      72089,
+      65658,
+      374,
+      264,
+      6584,
+      19240,
+      2781,
+      624
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

@@ -1,0 +1,352 @@
+{
+  "layer": 6,
+  "neuron": 1618,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 6,
+        "neuron": 1618,
+        "pole": 1,
+        "fires": "\"to/for\" introducing a term's meaning (the word for, term used to describe)",
+        "fires_conf": 0.5,
+        "writes": "word-meaning and language-translation phrasing (Russian word for, Palabra del día)",
+        "writes_conf": 0.4000000059604645,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 6,
+        "neuron": 1618,
+        "pole": -1,
+        "fires": "quotation-punctuation after a quoted term (”, ,”, ”.⏎⏎) and search verbs (searched, googled)",
+        "fires_conf": 0.699999988079071,
+        "writes": "quoted-term punctuation (”, ,’, \".⏎) and synonym/meaning words",
+        "writes_conf": 0.5,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 6,
+        "neuron": 1618,
+        "pole": 1,
+        "write_R_str": "vie | 老爷子 |  matchups | zion | !-- | timeline |  NOTICE | alternate",
+        "write_S_str": "eras | 一日 | 燃 | pieces | odable | ableObject | 烛 | explode",
+        "read_R_str": "觉醒 |  words | ?), | plevel | pace | ?): |  destiny | launch",
+        "read_S_str": " words | 形容 | 词语 | 语音 | 发音 |  Words | /terms | 词条"
+      },
+      {
+        "layer": 6,
+        "neuron": 1618,
+        "pole": -1,
+        "write_R_str": " ‘ |  organisation |  organisations |  colour | ”, |  programme |  organised | ”",
+        "write_S_str": " lor | 要有 | ogy | 城市群 | 管局 | 相互 |  naam | 恶化",
+        "read_R_str": "?” | ,” | ?’ | ？” | ”, | ,’ | 搜索 | ”",
+        "read_S_str": "搜 | 搜索 |  gettext |  Searches | 词条 | 查看更多 |  synonymous | .Search"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L6/mlp1618",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 6,
+    "neuron": 1618,
+    "output_norm": 1.1022905111312866,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 115200,
+        "text": "年年底",
+        "cosine": 0.05423584580421448
+      },
+      {
+        "id": 23766,
+        "text": " shutdown",
+        "cosine": 0.053241051733493805
+      },
+      {
+        "id": 4867,
+        "text": " prior",
+        "cosine": 0.053111448884010315
+      },
+      {
+        "id": 117701,
+        "text": "鬧",
+        "cosine": 0.052986785769462585
+      },
+      {
+        "id": 96637,
+        "text": " setbacks",
+        "cosine": 0.05291688069701195
+      },
+      {
+        "id": 91444,
+        "text": " timeouts",
+        "cosine": 0.052720144391059875
+      },
+      {
+        "id": 137424,
+        "text": " sırasında",
+        "cosine": 0.050975847989320755
+      },
+      {
+        "id": 58084,
+        "text": "_METADATA",
+        "cosine": 0.05055874213576317
+      },
+      {
+        "id": 113468,
+        "text": "的时间里",
+        "cosine": 0.05044671148061752
+      },
+      {
+        "id": 131586,
+        "text": "руч",
+        "cosine": 0.050094276666641235
+      },
+      {
+        "id": 49471,
+        "text": "Prior",
+        "cosine": 0.05008014291524887
+      },
+      {
+        "id": 139436,
+        "text": " 이용자",
+        "cosine": 0.04991428554058075
+      },
+      {
+        "id": 139005,
+        "text": " olacağı",
+        "cosine": 0.049476463347673416
+      },
+      {
+        "id": 32307,
+        "text": " rankings",
+        "cosine": 0.049344684928655624
+      },
+      {
+        "id": 136250,
+        "text": "กก",
+        "cosine": 0.04896286875009537
+      },
+      {
+        "id": 50167,
+        "text": " PRI",
+        "cosine": 0.04888390004634857
+      },
+      {
+        "id": 24132,
+        "text": " targeting",
+        "cosine": 0.04885417968034744
+      },
+      {
+        "id": 59666,
+        "text": " backups",
+        "cosine": 0.048829104751348495
+      },
+      {
+        "id": 104470,
+        "text": "此前",
+        "cosine": 0.04822048544883728
+      },
+      {
+        "id": 23677,
+        "text": " NHL",
+        "cosine": 0.048017341643571854
+      }
+    ],
+    "negative": [
+      {
+        "id": 33104,
+        "text": "(flag",
+        "cosine": 0.020926252007484436
+      },
+      {
+        "id": 109255,
+        "text": "进取",
+        "cosine": 0.02017207257449627
+      },
+      {
+        "id": 95225,
+        "text": " ['.",
+        "cosine": 0.019983801990747452
+      },
+      {
+        "id": 80634,
+        "text": ".....\n\n",
+        "cosine": 0.01984291337430477
+      },
+      {
+        "id": 88763,
+        "text": "        \r\n\r\n",
+        "cosine": 0.019361861050128937
+      },
+      {
+        "id": 118684,
+        "text": "如有侵权",
+        "cosine": 0.019278250634670258
+      },
+      {
+        "id": 14808,
+        "text": "    \n\n",
+        "cosine": 0.018873319029808044
+      },
+      {
+        "id": 38225,
+        "text": ",...\n\n",
+        "cosine": 0.017795579507946968
+      },
+      {
+        "id": 57184,
+        "text": " deutsch",
+        "cosine": 0.017732063308358192
+      },
+      {
+        "id": 60208,
+        "text": " whatsapp",
+        "cosine": 0.017710378393530846
+      },
+      {
+        "id": 38156,
+        "text": " realise",
+        "cosine": 0.017512664198875427
+      },
+      {
+        "id": 74082,
+        "text": " BaseEntity",
+        "cosine": 0.017501793801784515
+      },
+      {
+        "id": 34082,
+        "text": "(Text",
+        "cosine": 0.01749526895582676
+      },
+      {
+        "id": 58949,
+        "text": "    \r\n\r\n",
+        "cosine": 0.017351748421788216
+      },
+      {
+        "id": 109457,
+        "text": "必备",
+        "cosine": 0.01722313091158867
+      },
+      {
+        "id": 70873,
+        "text": "(Attribute",
+        "cosine": 0.017157461494207382
+      },
+      {
+        "id": 23459,
+        "text": "        \n\n",
+        "cosine": 0.017087621614336967
+      },
+      {
+        "id": 79654,
+        "text": "\r\n            \r\n",
+        "cosine": 0.017070552334189415
+      },
+      {
+        "id": 18005,
+        "text": "()\r\n\r\n",
+        "cosine": 0.01701931841671467
+      },
+      {
+        "id": 87904,
+        "text": " specialised",
+        "cosine": 0.01685328409075737
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q6267668",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.01513671875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q6267668",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": 0.06982421875,
+      "pole": 1
+    },
+    {
+      "person_id": "Q6267668",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.017578125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q6267668",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.01513671875,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "662557b368fc9ed993bd2375db4723f6f1b4ff3a2f3872dfafa3baca60f9d8c7"
+}

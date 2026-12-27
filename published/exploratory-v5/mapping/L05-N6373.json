@@ -1,0 +1,352 @@
+{
+  "layer": 5,
+  "neuron": 6373,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 5,
+        "neuron": 6373,
+        "pole": 1,
+        "fires": "nouns after 的 and Chinese abstract nouns (时机, 载体, 篇章, 道路)",
+        "fires_conf": 0.4000000059604645,
+        "writes": "question marks and line breaks before ellipsis or exclamation (?⏎⏎, !⏎⏎)",
+        "writes_conf": 0.5,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 5,
+        "neuron": 6373,
+        "pole": -1,
+        "fires": "surname endings after first names (Zoon, Henriksen, Erichson)",
+        "fires_conf": 0.5,
+        "writes": "Chinese/Western political and news terms (广播, 判决, 典礼)",
+        "writes_conf": 0.20000000298023224,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 5,
+        "neuron": 6373,
+        "pole": 1,
+        "write_R_str": "...⏎⏎ |  ...⏎⏎ | ……⏎⏎ | ......⏎⏎ |  [...]⏎⏎ | ...⏎⏎⏎⏎ | .....⏎⏎ | ...]⏎⏎",
+        "write_S_str": "赈 | oust | 替 | 四肢 | 肢体 | ␍⏎    ␍⏎ | usher | 譬如",
+        "read_R_str": " ­ |  – | 混淆 | – | agara | ​​ | éal |  ​​",
+        "read_S_str": "要害 | 时机 | 潮流 | 出道 | 片子 | 流氓 | 的姿态 | 岔"
+      },
+      {
+        "layer": 5,
+        "neuron": 6373,
+        "pole": -1,
+        "write_R_str": "。” | strand | iris | orks | esium | 婿 | 速度快 | ”⏎",
+        "write_S_str": "-gnu | addon | contract | 硬化 |  intrusive | 模式 | ended | ridged",
+        "read_R_str": "Lens | ’, | eenth | \\', |  Yus | ylum | \\\", | 瞥",
+        "read_S_str": "各单位 | imon | zerbai | adm | 盼 |  IsValid | 栩 | irms"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L5/mlp6373",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 5,
+    "neuron": 6373,
+    "output_norm": 1.0939915180206299,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 3876,
+        "text": "'\n\n",
+        "cosine": 0.07014957070350647
+      },
+      {
+        "id": 70674,
+        "text": "-----\n\n",
+        "cosine": 0.06880652159452438
+      },
+      {
+        "id": 98965,
+        "text": "～\n\n",
+        "cosine": 0.06655137985944748
+      },
+      {
+        "id": 69043,
+        "text": "---------\n\n",
+        "cosine": 0.06513164937496185
+      },
+      {
+        "id": 79567,
+        "text": "/'\n\n",
+        "cosine": 0.06505770236253738
+      },
+      {
+        "id": 65887,
+        "text": "------\n\n",
+        "cosine": 0.06497078388929367
+      },
+      {
+        "id": 54210,
+        "text": "-----------\n\n",
+        "cosine": 0.06491684168577194
+      },
+      {
+        "id": 70818,
+        "text": "--------\n\n",
+        "cosine": 0.06369315087795258
+      },
+      {
+        "id": 68303,
+        "text": "----------\n\n",
+        "cosine": 0.06365980207920074
+      },
+      {
+        "id": 15441,
+        "text": "%\n\n",
+        "cosine": 0.06354019790887833
+      },
+      {
+        "id": 71537,
+        "text": "-------\n\n",
+        "cosine": 0.06293603777885437
+      },
+      {
+        "id": 90684,
+        "text": " deline",
+        "cosine": 0.06288988143205643
+      },
+      {
+        "id": 47144,
+        "text": "///\n\n",
+        "cosine": 0.06219186261296272
+      },
+      {
+        "id": 19347,
+        "text": "@\n\n",
+        "cosine": 0.06149538978934288
+      },
+      {
+        "id": 58629,
+        "text": "~\n\n",
+        "cosine": 0.0612342432141304
+      },
+      {
+        "id": 86214,
+        "text": "?'\n\n",
+        "cosine": 0.06115097180008888
+      },
+      {
+        "id": 78929,
+        "text": "*****\n\n",
+        "cosine": 0.06108589470386505
+      },
+      {
+        "id": 45931,
+        "text": " pertaining",
+        "cosine": 0.06104124337434769
+      },
+      {
+        "id": 69911,
+        "text": " \\\n\n",
+        "cosine": 0.06063613295555115
+      },
+      {
+        "id": 65264,
+        "text": "__()\n\n",
+        "cosine": 0.060342900454998016
+      }
+    ],
+    "negative": [
+      {
+        "id": 83020,
+        "text": "SetActive",
+        "cosine": 0.02933650091290474
+      },
+      {
+        "id": 41385,
+        "text": "ModelState",
+        "cosine": 0.02924320101737976
+      },
+      {
+        "id": 109779,
+        "text": "湿地",
+        "cosine": 0.029218949377536774
+      },
+      {
+        "id": 103614,
+        "text": "管委会",
+        "cosine": 0.027843058109283447
+      },
+      {
+        "id": 103856,
+        "text": "姊",
+        "cosine": 0.027295982465147972
+      },
+      {
+        "id": 17107,
+        "text": "ør",
+        "cosine": 0.026950836181640625
+      },
+      {
+        "id": 110330,
+        "text": "发展理念",
+        "cosine": 0.026775287464261055
+      },
+      {
+        "id": 48437,
+        "text": "wik",
+        "cosine": 0.026558948680758476
+      },
+      {
+        "id": 116175,
+        "text": "重伤",
+        "cosine": 0.026425456628203392
+      },
+      {
+        "id": 42117,
+        "text": "-email",
+        "cosine": 0.02612479031085968
+      },
+      {
+        "id": 21697,
+        "text": ".nodes",
+        "cosine": 0.025912689045071602
+      },
+      {
+        "id": 92593,
+        "text": "operands",
+        "cosine": 0.024974940344691277
+      },
+      {
+        "id": 95100,
+        "text": "-archive",
+        "cosine": 0.02497296966612339
+      },
+      {
+        "id": 70744,
+        "text": "plode",
+        "cosine": 0.024936040863394737
+      },
+      {
+        "id": 92120,
+        "text": "��",
+        "cosine": 0.02490951493382454
+      },
+      {
+        "id": 119896,
+        "text": "邾",
+        "cosine": 0.02475924789905548
+      },
+      {
+        "id": 11270,
+        "text": "addComponent",
+        "cosine": 0.024409597739577293
+      },
+      {
+        "id": 68195,
+        "text": "_NR",
+        "cosine": 0.02428390644490719
+      },
+      {
+        "id": 123776,
+        "text": "蘼",
+        "cosine": 0.0238872691988945
+      },
+      {
+        "id": 111393,
+        "text": "主体责任",
+        "cosine": 0.02370825968682766
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q6267668",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -2.640625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q6267668",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -2.484375,
+      "pole": -1
+    },
+    {
+      "person_id": "Q6267668",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -2.796875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q6267668",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -2.640625,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "9ec04ecb6c06cc75eb723f968cfa61b57d7390a24fe7eb76304e59b767a0dd3b"
+}

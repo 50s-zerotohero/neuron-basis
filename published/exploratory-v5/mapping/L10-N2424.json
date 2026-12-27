@@ -1,0 +1,352 @@
+{
+  "layer": 10,
+  "neuron": 2424,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 10,
+        "neuron": 2424,
+        "pole": 1,
+        "fires": "\"Print Friendly\", \"share\" and \"email\" buttons on web pages",
+        "fires_conf": 0.8500000238418579,
+        "writes": "sharing and sending actions (email, share, send, export)",
+        "writes_conf": 0.800000011920929,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 10,
+        "neuron": 2424,
+        "pole": -1,
+        "fires": "dawn/night time words and sleep (sleep, dorm, Semester)",
+        "fires_conf": 0.30000001192092896,
+        "writes": "unclear: sleep and dorm/female-student terms with mixed Chinese words",
+        "writes_conf": 0.20000000298023224,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 10,
+        "neuron": 2424,
+        "pole": 1,
+        "write_R_str": " email |  vign | 电子邮件 |  share |  send |  export |  iPad |  Internet",
+        "write_S_str": "feeds |  calibrated | ogens | 譬 | IPP | 实践中 | _cv | 月中",
+        "read_R_str": " flyers | 或将 | 的对象 | Spread | campaign | 平台上 | 打印 | 给别人",
+        "read_S_str": "朋友圈 | SHARE | 喜欢吃 |  Affero | .share | 分享 | 爱吃 | 笑了"
+      },
+      {
+        "layer": 10,
+        "neuron": 2424,
+        "pole": -1,
+        "write_R_str": "袍 | .sleep |  Semester | 孤儿 |  slept |  dorm | sleep |  sleeps",
+        "write_S_str": "鹅 | tsy | tas |  conj | (cs |  Restr | 严肃 | 戳",
+        "read_R_str": "升起 | 未曾 | witch | dispatcher | 醒了 | 日电 | 升 | iator",
+        "read_S_str": "本网 | 什么都 | 任何时候 | 什么都不 | 每次都 | หม | 解放思想 | 奄"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L10/mlp2424",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 10,
+    "neuron": 2424,
+    "output_norm": 1.1690402030944824,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 60946,
+        "text": " Gmail",
+        "cosine": 0.04953796789050102
+      },
+      {
+        "id": 29096,
+        "text": ".jsp",
+        "cosine": 0.04742543399333954
+      },
+      {
+        "id": 121185,
+        "text": "嗔",
+        "cosine": 0.04699670895934105
+      },
+      {
+        "id": 87198,
+        "text": " Physician",
+        "cosine": 0.046525634825229645
+      },
+      {
+        "id": 146071,
+        "text": "ں",
+        "cosine": 0.0462733618915081
+      },
+      {
+        "id": 109536,
+        "text": "网民",
+        "cosine": 0.04611273854970932
+      },
+      {
+        "id": 48459,
+        "text": "\tHttp",
+        "cosine": 0.04523222893476486
+      },
+      {
+        "id": 55815,
+        "text": " MSNBC",
+        "cosine": 0.04358819127082825
+      },
+      {
+        "id": 107006,
+        "text": "漫画",
+        "cosine": 0.04347861558198929
+      },
+      {
+        "id": 87499,
+        "text": " Physicians",
+        "cosine": 0.043316006660461426
+      },
+      {
+        "id": 27337,
+        "text": "Dlg",
+        "cosine": 0.04319547861814499
+      },
+      {
+        "id": 76371,
+        "text": "=email",
+        "cosine": 0.04314783960580826
+      },
+      {
+        "id": 48416,
+        "text": "Sharper",
+        "cosine": 0.04313240200281143
+      },
+      {
+        "id": 83034,
+        "text": " komment",
+        "cosine": 0.043031103909015656
+      },
+      {
+        "id": 56754,
+        "text": " menuItem",
+        "cosine": 0.04290000721812248
+      },
+      {
+        "id": 58403,
+        "text": "mailer",
+        "cosine": 0.04260152205824852
+      },
+      {
+        "id": 90370,
+        "text": "_flight",
+        "cosine": 0.04234541207551956
+      },
+      {
+        "id": 105610,
+        "text": "短信",
+        "cosine": 0.04232650622725487
+      },
+      {
+        "id": 115031,
+        "text": "制剂",
+        "cosine": 0.042218562215566635
+      },
+      {
+        "id": 86236,
+        "text": " dialogs",
+        "cosine": 0.0420316681265831
+      }
+    ],
+    "negative": [
+      {
+        "id": 40082,
+        "text": "ModelProperty",
+        "cosine": 0.03289211541414261
+      },
+      {
+        "id": 9841,
+        "text": "/bootstrap",
+        "cosine": 0.030000125989317894
+      },
+      {
+        "id": 41466,
+        "text": "yaml",
+        "cosine": 0.029160190373659134
+      },
+      {
+        "id": 76109,
+        "text": "-keys",
+        "cosine": 0.02914968691766262
+      },
+      {
+        "id": 116907,
+        "text": "一年级",
+        "cosine": 0.027781227603554726
+      },
+      {
+        "id": 81122,
+        "text": "/YYYY",
+        "cosine": 0.026384061202406883
+      },
+      {
+        "id": 97852,
+        "text": "ELS",
+        "cosine": 0.026305604726076126
+      },
+      {
+        "id": 80750,
+        "text": "-pagination",
+        "cosine": 0.02556716650724411
+      },
+      {
+        "id": 47061,
+        "text": "oblin",
+        "cosine": 0.025334440171718597
+      },
+      {
+        "id": 69976,
+        "text": "/start",
+        "cosine": 0.02525918185710907
+      },
+      {
+        "id": 34141,
+        "text": " {}\r\n",
+        "cosine": 0.02521549165248871
+      },
+      {
+        "id": 112920,
+        "text": "搬运",
+        "cosine": 0.02513761818408966
+      },
+      {
+        "id": 30740,
+        "text": "-muted",
+        "cosine": 0.025063075125217438
+      },
+      {
+        "id": 25974,
+        "text": "*\r\n",
+        "cosine": 0.02499818243086338
+      },
+      {
+        "id": 94462,
+        "text": "-purple",
+        "cosine": 0.02469966560602188
+      },
+      {
+        "id": 111939,
+        "text": "体制机制",
+        "cosine": 0.024200614541769028
+      },
+      {
+        "id": 65033,
+        "text": "('-',",
+        "cosine": 0.024167926982045174
+      },
+      {
+        "id": 23147,
+        "text": " []\r\n",
+        "cosine": 0.024095868691802025
+      },
+      {
+        "id": 1666,
+        "text": "{\r\n",
+        "cosine": 0.02409542165696621
+      },
+      {
+        "id": 113081,
+        "text": "北极",
+        "cosine": 0.024082843214273453
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q3082758",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": -0.007293701171875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q3082758",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": 0.01544189453125,
+      "pole": 1
+    },
+    {
+      "person_id": "Q3082758",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": -0.02490234375,
+      "pole": -1
+    },
+    {
+      "person_id": "Q3082758",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": -0.007293701171875,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "52e1be5e099f576d5a0912e88a69bb77ab2423c6a3d36a8f3eb4d497cb00fc95"
+}

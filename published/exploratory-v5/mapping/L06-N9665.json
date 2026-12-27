@@ -1,0 +1,352 @@
+{
+  "layer": 6,
+  "neuron": 9665,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 6,
+        "neuron": 9665,
+        "pole": 1,
+        "fires": "French names like Rousseau, François",
+        "fires_conf": 0.699999988079071,
+        "writes": "closing quotes and brackets after nouns",
+        "writes_conf": 0.30000001192092896,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 6,
+        "neuron": 9665,
+        "pole": -1,
+        "fires": "fertilizer and plant-related words",
+        "fires_conf": 0.30000001192092896,
+        "writes": "line-break markers in tables and code",
+        "writes_conf": 0.20000000298023224,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 6,
+        "neuron": 9665,
+        "pole": 1,
+        "write_R_str": "”。 | ‟ | ”, | ”) | 大树 | 成人 | 消费者的 |  civilized",
+        "write_S_str": "签名 | _SIGNATURE |  dig | dig |  signature | Signature |  signatures |  Signature",
+        "read_R_str": "|[ | quets | ？” |  Rousse |  Francois | 峭 | \",[ | standing",
+        "read_S_str": " Rousse |  Francois |  Fou | 梭 | 蓑 | 燧 | 师资 | 葫"
+      },
+      {
+        "layer": 6,
+        "neuron": 9665,
+        "pole": -1,
+        "write_R_str": "...⏎⏎ |   ⏎⏎ |  ⏎⏎ | ...⏎⏎⏎ |  ⏎ |  ⏎    ⏎ |   ⏎ | ...␍⏎",
+        "write_S_str": "ERING | hoff |  recap | aic | hell | assing | -ios | leasing",
+        "read_R_str": " fertil | 绿 | 联赛 | 明年 | otts |  whistle | amic |  wag",
+        "read_S_str": "招股 | 孚 | 前瞻 | 组图 | 倡 | 看不出 | 前途 | 掂"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L6/mlp9665",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 6,
+    "neuron": 9665,
+    "output_norm": 1.1617600917816162,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 80293,
+        "text": "UrlParser",
+        "cosine": 0.042033422738313675
+      },
+      {
+        "id": 121153,
+        "text": "楦",
+        "cosine": 0.04079821705818176
+      },
+      {
+        "id": 120524,
+        "text": "屐",
+        "cosine": 0.04064585268497467
+      },
+      {
+        "id": 67712,
+        "text": "@ResponseBody",
+        "cosine": 0.04003697633743286
+      },
+      {
+        "id": 119635,
+        "text": "凫",
+        "cosine": 0.0390542596578598
+      },
+      {
+        "id": 103629,
+        "text": "糙",
+        "cosine": 0.03900414705276489
+      },
+      {
+        "id": 89107,
+        "text": "actionDate",
+        "cosine": 0.0382220558822155
+      },
+      {
+        "id": 83779,
+        "text": "mPid",
+        "cosine": 0.038174379616975784
+      },
+      {
+        "id": 122987,
+        "text": "甦",
+        "cosine": 0.037396106868982315
+      },
+      {
+        "id": 8846,
+        "text": "InstanceState",
+        "cosine": 0.036868322640657425
+      },
+      {
+        "id": 142421,
+        "text": " здоров",
+        "cosine": 0.03686477243900299
+      },
+      {
+        "id": 119618,
+        "text": "伛",
+        "cosine": 0.03647978976368904
+      },
+      {
+        "id": 89997,
+        "text": "EmptyEntries",
+        "cosine": 0.036452148109674454
+      },
+      {
+        "id": 106425,
+        "text": "落户",
+        "cosine": 0.03621550276875496
+      },
+      {
+        "id": 49276,
+        "text": "RuntimeException",
+        "cosine": 0.035960614681243896
+      },
+      {
+        "id": 136070,
+        "text": " Российской",
+        "cosine": 0.03593364730477333
+      },
+      {
+        "id": 70395,
+        "text": "_PRINTF",
+        "cosine": 0.03579716384410858
+      },
+      {
+        "id": 27181,
+        "text": " Robinson",
+        "cosine": 0.035787489265203476
+      },
+      {
+        "id": 120897,
+        "text": "酢",
+        "cosine": 0.03555617853999138
+      },
+      {
+        "id": 97721,
+        "text": "HeaderValue",
+        "cosine": 0.03539436310529709
+      }
+    ],
+    "negative": [
+      {
+        "id": 45432,
+        "text": "    \r\n    \r\n",
+        "cosine": 0.05021496117115021
+      },
+      {
+        "id": 58949,
+        "text": "    \r\n\r\n",
+        "cosine": 0.044861238449811935
+      },
+      {
+        "id": 34837,
+        "text": "<u",
+        "cosine": 0.04458301141858101
+      },
+      {
+        "id": 72745,
+        "text": "  \r\n\r\n",
+        "cosine": 0.04422249272465706
+      },
+      {
+        "id": 6421,
+        "text": "    \r\n",
+        "cosine": 0.04395346716046333
+      },
+      {
+        "id": 10419,
+        "text": "  \r\n",
+        "cosine": 0.043868474662303925
+      },
+      {
+        "id": 56940,
+        "text": "                                                                                                                                ",
+        "cosine": 0.043675389140844345
+      },
+      {
+        "id": 77787,
+        "text": "  \n    \n",
+        "cosine": 0.04350590705871582
+      },
+      {
+        "id": 44364,
+        "text": "---\n\n",
+        "cosine": 0.043070413172245026
+      },
+      {
+        "id": 605,
+        "text": "====",
+        "cosine": 0.0428861565887928
+      },
+      {
+        "id": 33179,
+        "text": "\r\n    \r\n",
+        "cosine": 0.042672108858823776
+      },
+      {
+        "id": 30779,
+        "text": "  \n  \n",
+        "cosine": 0.04254186153411865
+      },
+      {
+        "id": 17260,
+        "text": "      \r\n",
+        "cosine": 0.04244876652956009
+      },
+      {
+        "id": 5817,
+        "text": "~~",
+        "cosine": 0.04194650053977966
+      },
+      {
+        "id": 94807,
+        "text": "---\r\n",
+        "cosine": 0.041716527193784714
+      },
+      {
+        "id": 53751,
+        "text": "--\r\n",
+        "cosine": 0.04145171120762825
+      },
+      {
+        "id": 14808,
+        "text": "    \n\n",
+        "cosine": 0.041377101093530655
+      },
+      {
+        "id": 5238,
+        "text": "                                                                ",
+        "cosine": 0.04124896228313446
+      },
+      {
+        "id": 89160,
+        "text": "              \r\n",
+        "cosine": 0.041184358298778534
+      },
+      {
+        "id": 79871,
+        "text": "                                                                                           ",
+        "cosine": 0.0408647246658802
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q3082758",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 4.375,
+      "pole": 1
+    },
+    {
+      "person_id": "Q3082758",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 4.5,
+      "pole": 1
+    },
+    {
+      "person_id": "Q3082758",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 4.4375,
+      "pole": 1
+    },
+    {
+      "person_id": "Q3082758",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": 4.375,
+      "pole": 1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "9c4742a220bcb0164dca358791f86209280a9b03f1f4d5629b193d8fc2845c46"
+}

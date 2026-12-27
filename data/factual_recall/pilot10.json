@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "purpose": "Independent, purposively selected method-development pilot; exclude these identities from the later 100-person confirmation cohort.",
+  "relation": "primary sport for which the athlete is known",
+  "selection": "Two retired male athletes per sport, selected before model evaluation. Neither random population sampling nor validated high/low popularity strata.",
+  "source_checked_date": "2026-12-26",
+  "popularity_window": {"start": "2024010100", "end": "2024123100", "granularity": "monthly", "project": "en.wikipedia.org", "access": "all-access", "agent": "user"},
+  "people": [
+    {"id": "michael_jordan", "name": "Michael Jordan", "sport": "basketball", "target": " basketball", "accepted_answers": ["basketball"], "wikipedia_title": "Michael_Jordan", "source_url": "https://www.usab.com/players/michael-jordan", "note": "Primary-sport relation: Jordan also played professional baseball. A baseball answer is recorded explicitly rather than interpreted as evidence of no knowledge."},
+    {"id": "shane_battier", "name": "Shane Battier", "sport": "basketball", "target": " basketball", "accepted_answers": ["basketball"], "wikipedia_title": "Shane_Battier", "source_url": "https://pr.nba.com/shane-battier-2013-14-twyman-stokes-teammate-award/"},
+    {"id": "derek_jeter", "name": "Derek Jeter", "sport": "baseball", "target": " baseball", "accepted_answers": ["baseball"], "wikipedia_title": "Derek_Jeter", "source_url": "https://www.mlb.com/player/derek-jeter-116539"},
+    {"id": "david_eckstein", "name": "David Eckstein", "sport": "baseball", "target": " baseball", "accepted_answers": ["baseball"], "wikipedia_title": "David_Eckstein", "source_url": "https://www.mlb.com/player/david-eckstein-275930"},
+    {"id": "roger_federer", "name": "Roger Federer", "sport": "tennis", "target": " tennis", "accepted_answers": ["tennis"], "wikipedia_title": "Roger_Federer", "source_url": "https://www.atptour.com/en/players/roger-federer/f324/bio"},
+    {"id": "fabrice_santoro", "name": "Fabrice Santoro", "sport": "tennis", "target": " tennis", "accepted_answers": ["tennis"], "wikipedia_title": "Fabrice_Santoro", "source_url": "https://www.atptour.com/en/players/-/S424/bio"},
+    {"id": "tiger_woods", "name": "Tiger Woods", "sport": "golf", "target": " golf", "accepted_answers": ["golf"], "wikipedia_title": "Tiger_Woods", "source_url": "https://www.pgatour.com/player/08793/tiger-woods/bio"},
+    {"id": "tim_herron", "name": "Tim Herron", "sport": "golf", "target": " golf", "accepted_answers": ["golf"], "wikipedia_title": "Tim_Herron", "source_url": "https://www.pgatour.com/player/12782/tim-herron/overview"},
+    {"id": "wayne_gretzky", "name": "Wayne Gretzky", "sport": "ice_hockey", "target": " hockey", "accepted_answers": ["hockey", "ice hockey", "ice-hockey"], "wikipedia_title": "Wayne_Gretzky", "source_url": "https://www.nhl.com/player/wayne-gretzky-8447400/bio", "note": "Canonical continuation is hockey; both hockey and ice hockey count as correct free generation. This is not a test of ice-versus-field hockey disambiguation."},
+    {"id": "tomas_holmstrom", "name": "Tomas Holmstrom", "sport": "ice_hockey", "target": " hockey", "accepted_answers": ["hockey", "ice hockey", "ice-hockey"], "wikipedia_title": "Tomas_Holmström", "source_url": "https://www.nhl.com/redwings/news/tomas-holmstrom-a-goalie-s-worst-nightmare", "note": "ASCII surface form fixed for this pilot; Holmström is a future alias control, not an alternative selected after seeing predictions."}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "mode": "edit",
+  "reference": "original-reference.png",
+  "outputs": {
+    "residual-workspace-edited": "residual-workspace-v2.png",
+    "swiglu-jlens-edited": "swiglu-jlens-v2.png"
+  },
+  "prompts": [
+    {
+      "key": "residual-workspace-edited",
+      "prompt": "Use case: text-localization / scientific educational diagram edit.\nEdit target: the attached screenshot, specifically its RIGHT-HAND diagram about Residual Stream. Produce ONLY that diagram as a clean standalone blog illustration. Remove the left MLP diagram and surrounding article screenshot text. Preserve the original right diagram's dark charcoal background, rounded gray containers, teal and ochre feature tiles, vertical arrows, four progressive rows, Japanese readable typography, and overall visual organization. Adapt the wording to distinguish an explanatory analogy from measured results.\nTitle, verbatim: 「残差ストリームは『共有の作業メモ』」\nSubtitle, verbatim: 「概念図：特徴が加わったり、強まったり、弱まったりするイメージ」\nRow labels, verbatim, in order: 「入力の例」, 「更新の例①」, 「更新の例②」, 「更新の例③」. Do NOT label these rows as early/middle/late layers.\nTiles, preserve in order:\nrow 1: 「月」「文体・書式」\nrow 2: 「月」「文体・書式」「夜」\nrow 3: 「月」「夜」「三日月」\nrow 4: 「月」「夜」「三日月」「宇宙」\nMaintain distinguishable ochre styling for the 文体・書式 tile. These are conceptual labels; not literal tokens in memory.\nFooter, verbatim on two readable lines: 「単語の箱は説明用。実際には数値ベクトルで表現される。」 and 「特徴名・追加順・消去は、今回の実験で確認した結果ではない。」\nDo not include the old claim 「今回の結果を踏まえると」. No watermark, no photography, no extra invented measurements, no arrows to J-Lens here. Give generous margins and sufficiently large Japanese text for a Zenn article. Opaque background, portrait or nearly square layout."
+    },
+    {
+      "key": "swiglu-jlens-edited",
+      "prompt": "Use case: text-localization / scientific educational diagram edit.\nEdit target: attached screenshot, specifically its LEFT-HAND SwiGLU flow diagram. Produce ONLY that flow diagram as a clean standalone illustration, remove the right-hand Residual Stream tile diagram and screenshot surroundings. Preserve the original dark theme, gray outlined rounded rectangles, parallel Gate and Up branches, multiplication node, green highlighted Down Projection and green dashed side connection to J-Lens.\nTitle verbatim: 「MLPは共有のメモへ何を書き込むのか」\nSmall subtitle verbatim: 「SwiGLU型MLPの構造図（正規化などは省略）」\nMain top node text: 「Residual Stream」\nSmall second line in top node: 「その位置の内部表現」\nParallel nodes, exactly:\nleft 「Gate Projection」「+ SiLU」\nright 「Up Projection」\nBoth branches lead into a single circled ×. Label the circled multiplication clearly 「成分ごとの積」. Below it label 「各ニューロンの活性 a(x)」.\nGreen main node: 「Down Projection」 with second line 「残差ストリーム空間へ変換」.\nInside or immediately below this green box put a readable annotation 「1列が1ニューロンの固定出力ベクトル w」. This is a matrix; avoid depicting the entire matrix as a single neuron's vector.\nGreen SIDE node reached only by a DASHED connection from Down Projection: 「J-Lens」「出力方向 w を読む」. Add a small side note 「解析用」. This is an analysis tool, not part of the model's actual computation. It must not connect to the main lower output node.\nMain arrow continues from Down Projection to gray lower node: 「Residual Streamへの加算」.\nFooter two lines, verbatim: 「1ニューロンの寄与 = 活性 a(x) × 固定の出力ベクトル w」 and 「構造を説明する図。J-Lensの読み出しは役割の仮説として検証する。」\nKeep clean readable Japanese with generous spacing, sufficient canvas width for the side J-Lens card. Opaque background; no watermark or decorative icons."
+    }
+  ]
+}

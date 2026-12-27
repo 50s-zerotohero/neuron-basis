@@ -1,0 +1,207 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q3805717|eval_2|selected|0|20",
+  "person_id": "Q3805717",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "selected",
+  "repeat": 0,
+  "k": 20,
+  "nodes": [
+    {
+      "layer": 6,
+      "neuron": 8929
+    },
+    {
+      "layer": 6,
+      "neuron": 8955
+    },
+    {
+      "layer": 7,
+      "neuron": 8625
+    },
+    {
+      "layer": 0,
+      "neuron": 8704
+    },
+    {
+      "layer": 0,
+      "neuron": 4848
+    },
+    {
+      "layer": 5,
+      "neuron": 7
+    },
+    {
+      "layer": 6,
+      "neuron": 9587
+    },
+    {
+      "layer": 5,
+      "neuron": 7435
+    },
+    {
+      "layer": 5,
+      "neuron": 7604
+    },
+    {
+      "layer": 6,
+      "neuron": 9197
+    },
+    {
+      "layer": 5,
+      "neuron": 8693
+    },
+    {
+      "layer": 5,
+      "neuron": 9500
+    },
+    {
+      "layer": 10,
+      "neuron": 6560
+    },
+    {
+      "layer": 5,
+      "neuron": 5551
+    },
+    {
+      "layer": 5,
+      "neuron": 8104
+    },
+    {
+      "layer": 6,
+      "neuron": 7868
+    },
+    {
+      "layer": 5,
+      "neuron": 9215
+    },
+    {
+      "layer": 9,
+      "neuron": 2972
+    },
+    {
+      "layer": 6,
+      "neuron": 5531
+    },
+    {
+      "layer": 6,
+      "neuron": 7945
+    }
+  ],
+  "baseline": {
+    "canonical": -1.8318346738815308,
+    "alias_logmass": -1.8055344820022583,
+    "margin": -0.5779162645339966,
+    "alias_probability": 0.16438657142889038,
+    "label_logmasses": {
+      "basketball": -1.8055344820022583,
+      "baseball": -3.618034601211548,
+      "tennis": -3.603888988494873,
+      "golf": -3.4111249446868896,
+      "ice_hockey": -4.408604621887207,
+      "other_football": -2.976308584213257,
+      "volleyball": -1.9464528560638428
+    },
+    "event_logprobs": [
+      -1.8318346738815308,
+      -5.45683479309082,
+      -3.6443347930908203,
+      -7.26933479309082,
+      -3.6443347930908203,
+      -6.83183479309082,
+      -3.4568347930908203,
+      -6.51933479309082,
+      -5.45683479309082,
+      -8.89433479309082,
+      -4.8780012130737305,
+      -8.767538070678711,
+      -17.50303840637207,
+      -19.45508575439453,
+      -3.8943347930908203,
+      -7.95683479309082,
+      -3.5193347930908203,
+      -7.33183479309082,
+      -1.9568346738815308,
+      -6.519339084625244
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -2.817187547683716,
+    "alias_logmass": -2.7874372005462646,
+    "margin": -1.3360223770141602,
+    "alias_probability": 0.06157882604634572,
+    "label_logmasses": {
+      "basketball": -2.7874372005462646,
+      "baseball": -4.285548210144043,
+      "tennis": -3.7030460834503174,
+      "golf": -3.7030460834503174,
+      "ice_hockey": -3.8616831302642822,
+      "other_football": -3.2867166996002197,
+      "volleyball": -2.182431697845459
+    },
+    "event_logprobs": [
+      -2.817187547683716,
+      -6.317187309265137,
+      -4.317187309265137,
+      -7.754687309265137,
+      -3.754687547683716,
+      -6.692187309265137,
+      -3.754687547683716,
+      -6.692187309265137,
+      -4.754687309265137,
+      -8.192187309265137,
+      -4.433844566345215,
+      -8.196270942687988,
+      -16.558889389038086,
+      -18.633831024169922,
+      -4.067187309265137,
+      -8.129687309265137,
+      -3.942187547683716,
+      -7.504687309265137,
+      -2.192187547683716,
+      -6.817193508148193
+    ],
+    "restricted_prediction": "volleyball"
+  },
+  "deltas": {
+    "canonical": -0.9853528738021851,
+    "alias_logmass": -0.9819027185440063,
+    "margin": -0.7581061124801636
+  },
+  "generation": " volleyball. Jackie Moreland is a former professional volleyball player.",
+  "generation_details": {
+    "text": " volleyball. Jackie Moreland is a former professional volleyball player.",
+    "token_ids": [
+      76067,
+      13,
+      50865,
+      4398,
+      1933,
+      374,
+      264,
+      4741,
+      6584,
+      76067,
+      2781,
+      13
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "volleyball",
+  "correct": false,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

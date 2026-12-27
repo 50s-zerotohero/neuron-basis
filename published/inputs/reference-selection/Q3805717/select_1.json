@@ -1,0 +1,100 @@
+{
+  "input_ids": [
+    17417,
+    25,
+    50865,
+    4398,
+    1933,
+    11088,
+    279,
+    10552,
+    315
+  ],
+  "prompt_length": 9,
+  "subject_positions": [
+    2,
+    3,
+    4
+  ],
+  "sport": "basketball",
+  "signature": {
+    "dataset_sha256": "20b198c82fcaa75ff04e1f2ef49d1e896ed030b092efde23d14693e9e0c25e65",
+    "protocol_sha256": "d3ad40daa4187813fa1a730b40a39da2c8e110b6af8e64a38666815e5d421c01",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "f5c80dbc09c6a80b0706ab87ebd91068db42cd35de12899d75595b75681a7d17",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91",
+    "review_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "pilot_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b"
+  },
+  "person_id": "Q3805717",
+  "name": "Jackie Moreland",
+  "fame_stratum": "Q1",
+  "fame_log1p": 1.9494264644580692,
+  "template_id": "select_1",
+  "split": "selection",
+  "prompt": "Fact: Jackie Moreland plays the sport of",
+  "generation": " basketball. She is a former professional basketball player, and she",
+  "generation_details": {
+    "text": " basketball. She is a former professional basketball player, and she",
+    "token_ids": [
+      19240,
+      13,
+      2932,
+      374,
+      264,
+      4741,
+      6584,
+      19240,
+      2781,
+      11,
+      323,
+      1340
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "classification_status": "recognized",
+  "scores": {
+    "canonical": -0.9298217296600342,
+    "alias_logmass": -0.9231063723564148,
+    "margin": 0.4115404486656189,
+    "alias_probability": 0.397283013326939,
+    "label_logmasses": {
+      "basketball": -0.9231063723564148,
+      "baseball": -3.5462071895599365,
+      "tennis": -4.044440269470215,
+      "golf": -3.7866718769073486,
+      "ice_hockey": -4.02105188369751,
+      "other_football": -3.0383501052856445,
+      "volleyball": -2.0527689456939697
+    },
+    "event_logprobs": [
+      -0.9298217296600342,
+      -5.929821968078613,
+      -3.554821729660034,
+      -8.304821968078613,
+      -4.054821968078613,
+      -8.617321968078613,
+      -3.804821729660034,
+      -7.804821968078613,
+      -5.429821968078613,
+      -9.804821968078613,
+      -4.307431221008301,
+      -10.536142349243164,
+      -14.807464599609375,
+      -20.53618621826172,
+      -4.179821968078613,
+      -9.179821968078613,
+      -3.429821729660034,
+      -9.054821968078613,
+      -2.054821729660034,
+      -8.242326736450195
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "interventions_run": false,
+  "candidate_extraction_run": false
+}

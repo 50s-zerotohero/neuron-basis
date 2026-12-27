@@ -1,0 +1,131 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q322063|eval_2|random|1|1",
+  "person_id": "Q322063",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 1,
+  "k": 1,
+  "nodes": [
+    {
+      "layer": 8,
+      "neuron": 2485
+    }
+  ],
+  "baseline": {
+    "canonical": -0.010461492463946342,
+    "alias_logmass": -0.0007055839523673058,
+    "margin": 8.872572898864746,
+    "alias_probability": 0.9992946649134543,
+    "label_logmasses": {
+      "basketball": -0.0007055839523673058,
+      "baseball": -9.371298789978027,
+      "tennis": -15.353822708129883,
+      "golf": -16.99407196044922,
+      "ice_hockey": -14.879132270812988,
+      "other_football": -9.855816841125488,
+      "volleyball": -13.169988632202148
+    },
+    "event_logprobs": [
+      -0.010461492463946342,
+      -4.635461330413818,
+      -9.385461807250977,
+      -13.635461807250977,
+      -15.385461807250977,
+      -18.822961807250977,
+      -17.072961807250977,
+      -19.572961807250977,
+      -15.947961807250977,
+      -21.229211807250977,
+      -15.38822078704834,
+      -17.801799774169922,
+      -26.888229370117188,
+      -27.30181121826172,
+      -10.010461807250977,
+      -14.322961807250977,
+      -11.885461807250977,
+      -17.635461807250977,
+      -13.197961807250977,
+      -16.760469436645508
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -0.011859034188091755,
+    "alias_logmass": -0.0008112909272313118,
+    "margin": 8.704964637756348,
+    "alias_probability": 0.9991890380802734,
+    "label_logmasses": {
+      "basketball": -0.0008112909272313118,
+      "baseball": -9.247695922851562,
+      "tennis": -15.169608116149902,
+      "golf": -16.80797004699707,
+      "ice_hockey": -14.63387680053711,
+      "other_football": -9.62419319152832,
+      "volleyball": -12.926114082336426
+    },
+    "event_logprobs": [
+      -0.011859034188091755,
+      -4.511858940124512,
+      -9.261858940124512,
+      -13.511858940124512,
+      -15.199358940124512,
+      -18.699359893798828,
+      -16.886859893798828,
+      -19.386859893798828,
+      -15.699358940124512,
+      -21.043109893798828,
+      -15.139532089233398,
+      -17.61625862121582,
+      -26.764541625976562,
+      -27.053768157958984,
+      -9.761858940124512,
+      -14.199358940124512,
+      -11.761858940124512,
+      -17.511859893798828,
+      -12.949358940124512,
+      -16.699369430541992
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": -0.0013975417241454124,
+    "alias_logmass": -0.00010570697486400604,
+    "margin": -0.16760826110839844
+  },
+  "generation": " basketball. Delonte West is a professional basketball player who plays",
+  "generation_details": {
+    "text": " basketball. Delonte West is a professional basketball player who plays",
+    "token_ids": [
+      19240,
+      13,
+      7313,
+      52277,
+      4312,
+      374,
+      264,
+      6584,
+      19240,
+      2781,
+      879,
+      11088
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

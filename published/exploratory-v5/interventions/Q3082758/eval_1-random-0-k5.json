@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q3082758|eval_1|random|0|5",
+  "person_id": "Q3082758",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 0,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 6,
+      "neuron": 9192
+    },
+    {
+      "layer": 10,
+      "neuron": 2424
+    },
+    {
+      "layer": 6,
+      "neuron": 4169
+    },
+    {
+      "layer": 4,
+      "neuron": 6121
+    },
+    {
+      "layer": 9,
+      "neuron": 6691
+    }
+  ],
+  "baseline": {
+    "canonical": -1.5213897228240967,
+    "alias_logmass": -1.4934169054031372,
+    "margin": -0.6069475412368774,
+    "alias_probability": 0.22460389263802005,
+    "label_logmasses": {
+      "basketball": -1.624537467956543,
+      "baseball": -1.4934169054031372,
+      "tennis": -4.483348369598389,
+      "golf": -4.682589530944824,
+      "ice_hockey": -2.602356433868408,
+      "other_football": -2.233733654022217,
+      "volleyball": -4.3178558349609375
+    },
+    "event_logprobs": [
+      -1.6463897228240967,
+      -5.458889961242676,
+      -1.5213897228240967,
+      -5.083889961242676,
+      -4.521389961242676,
+      -7.771389961242676,
+      -4.708889961242676,
+      -8.333889961242676,
+      -4.771389961242676,
+      -9.021389961242676,
+      -2.7724156379699707,
+      -5.809714317321777,
+      -15.272436141967773,
+      -17.497230529785156,
+      -2.7713897228240967,
+      -7.021389961242676,
+      -3.1463897228240967,
+      -7.333889961242676,
+      -4.333889961242676,
+      -8.458892822265625
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -1.4356815814971924,
+    "alias_logmass": -1.40938138961792,
+    "margin": -0.49094605445861816,
+    "alias_probability": 0.24429435944697495,
+    "label_logmasses": {
+      "basketball": -1.6624361276626587,
+      "baseball": -1.40938138961792,
+      "tennis": -4.460139751434326,
+      "golf": -4.659380912780762,
+      "ice_hockey": -2.6343605518341064,
+      "other_football": -2.272632360458374,
+      "volleyball": -4.295611381530762
+    },
+    "event_logprobs": [
+      -1.6856815814971924,
+      -5.435681343078613,
+      -1.4356815814971924,
+      -5.060681343078613,
+      -4.498181343078613,
+      -7.748181343078613,
+      -4.685681343078613,
+      -8.310681343078613,
+      -4.748181343078613,
+      -8.998181343078613,
+      -2.811891555786133,
+      -5.849176406860352,
+      -15.186909675598145,
+      -17.411691665649414,
+      -2.8106815814971924,
+      -7.060681343078613,
+      -3.1856815814971924,
+      -7.310681343078613,
+      -4.310681343078613,
+      -8.498183250427246
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": 0.0857081413269043,
+    "alias_logmass": 0.08403551578521729,
+    "margin": 0.11600148677825928
+  },
+  "generation": " baseball.\nFact: Frank Mancuso is a former professional",
+  "generation_details": {
+    "text": " baseball.\nFact: Frank Mancuso is a former professional",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      9270,
+      386,
+      1129,
+      46435,
+      374,
+      264,
+      4741,
+      6584
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

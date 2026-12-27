@@ -1,0 +1,207 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q1074704|eval_2|random|2|20",
+  "person_id": "Q1074704",
+  "template_id": "eval_2",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 2,
+  "k": 20,
+  "nodes": [
+    {
+      "layer": 9,
+      "neuron": 3527
+    },
+    {
+      "layer": 8,
+      "neuron": 7362
+    },
+    {
+      "layer": 12,
+      "neuron": 7672
+    },
+    {
+      "layer": 4,
+      "neuron": 5218
+    },
+    {
+      "layer": 0,
+      "neuron": 1823
+    },
+    {
+      "layer": 10,
+      "neuron": 8522
+    },
+    {
+      "layer": 7,
+      "neuron": 6239
+    },
+    {
+      "layer": 9,
+      "neuron": 8299
+    },
+    {
+      "layer": 1,
+      "neuron": 8982
+    },
+    {
+      "layer": 7,
+      "neuron": 5719
+    },
+    {
+      "layer": 10,
+      "neuron": 7239
+    },
+    {
+      "layer": 4,
+      "neuron": 9462
+    },
+    {
+      "layer": 0,
+      "neuron": 1600
+    },
+    {
+      "layer": 9,
+      "neuron": 4703
+    },
+    {
+      "layer": 2,
+      "neuron": 592
+    },
+    {
+      "layer": 7,
+      "neuron": 5363
+    },
+    {
+      "layer": 11,
+      "neuron": 9551
+    },
+    {
+      "layer": 7,
+      "neuron": 1582
+    },
+    {
+      "layer": 22,
+      "neuron": 2331
+    },
+    {
+      "layer": 14,
+      "neuron": 538
+    }
+  ],
+  "baseline": {
+    "canonical": -0.28760814666748047,
+    "alias_logmass": -0.2643626928329468,
+    "margin": 2.316685199737549,
+    "alias_probability": 0.7676950516638323,
+    "label_logmasses": {
+      "basketball": -4.026560306549072,
+      "baseball": -0.2643626928329468,
+      "tennis": -6.338325023651123,
+      "golf": -5.78427267074585,
+      "ice_hockey": -6.946505069732666,
+      "other_football": -3.0468716621398926,
+      "volleyball": -5.393299102783203
+    },
+    "event_logprobs": [
+      -4.0376081466674805,
+      -8.53760814666748,
+      -0.28760814666748047,
+      -4.0376081466674805,
+      -6.4126081466674805,
+      -8.97510814666748,
+      -5.8501081466674805,
+      -8.53760814666748,
+      -7.9751081466674805,
+      -11.91260814666748,
+      -7.424674987792969,
+      -11.10897445678711,
+      -17.174732208251953,
+      -20.359054565429688,
+      -3.2876081466674805,
+      -7.6001081466674805,
+      -4.6626081466674805,
+      -8.41260814666748,
+      -5.4126081466674805,
+      -9.350115776062012
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -0.26669690012931824,
+    "alias_logmass": -0.2403966784477234,
+    "margin": 2.422229290008545,
+    "alias_probability": 0.786315884628945,
+    "label_logmasses": {
+      "basketball": -4.12918758392334,
+      "baseball": -0.2403966784477234,
+      "tennis": -6.432926654815674,
+      "golf": -5.821760654449463,
+      "ice_hockey": -6.9636640548706055,
+      "other_football": -3.1225392818450928,
+      "volleyball": -5.494844913482666
+    },
+    "event_logprobs": [
+      -4.141696929931641,
+      -8.51669692993164,
+      -0.26669690012931824,
+      -3.8916969299316406,
+      -6.516696929931641,
+      -8.95419692993164,
+      -5.891696929931641,
+      -8.51669692993164,
+      -7.954196929931641,
+      -11.89169692993164,
+      -7.4659318923950195,
+      -11.087206840515137,
+      -17.215986251831055,
+      -20.337282180786133,
+      -3.3916969299316406,
+      -7.579196929931641,
+      -4.641696929931641,
+      -8.32919692993164,
+      -5.516696929931641,
+      -9.329204559326172
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": 0.02091124653816223,
+    "alias_logmass": 0.02396601438522339,
+    "margin": 0.1055440902709961
+  },
+  "generation": " baseball, and he is a former professional baseball player who played",
+  "generation_details": {
+    "text": " baseball, and he is a former professional baseball player who played",
+    "token_ids": [
+      19507,
+      11,
+      323,
+      566,
+      374,
+      264,
+      4741,
+      6584,
+      19507,
+      2781,
+      879,
+      6342
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

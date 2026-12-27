@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q3930438|eval_1|random|1|5",
+  "person_id": "Q3930438",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 1,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 10,
+      "neuron": 2044
+    },
+    {
+      "layer": 22,
+      "neuron": 1132
+    },
+    {
+      "layer": 5,
+      "neuron": 9505
+    },
+    {
+      "layer": 12,
+      "neuron": 6025
+    },
+    {
+      "layer": 4,
+      "neuron": 1959
+    }
+  ],
+  "baseline": {
+    "canonical": -2.370594024658203,
+    "alias_logmass": -2.3555240631103516,
+    "margin": -1.0476272106170654,
+    "alias_probability": 0.0948437893770384,
+    "label_logmasses": {
+      "basketball": -2.3555240631103516,
+      "baseball": -6.864665508270264,
+      "tennis": -4.702594757080078,
+      "golf": -10.286824226379395,
+      "ice_hockey": -6.125972747802734,
+      "other_football": -1.6048129796981812,
+      "volleyball": -2.862499475479126
+    },
+    "event_logprobs": [
+      -2.370594024658203,
+      -6.558094024658203,
+      -6.870594024658203,
+      -11.995594024658203,
+      -4.745594024658203,
+      -7.870594024658203,
+      -10.370594024658203,
+      -12.808094024658203,
+      -7.120594024658203,
+      -11.558094024658203,
+      -6.74725866317749,
+      -8.550782203674316,
+      -17.49733543395996,
+      -18.80089569091797,
+      -1.6205940246582031,
+      -5.933094024658203,
+      -7.620594024658203,
+      -12.120594024658203,
+      -2.870594024658203,
+      -7.683099746704102
+    ],
+    "restricted_prediction": "other_football"
+  },
+  "after": {
+    "canonical": -2.464095115661621,
+    "alias_logmass": -2.448060989379883,
+    "margin": -1.1449776887893677,
+    "alias_probability": 0.08646107300662316,
+    "label_logmasses": {
+      "basketball": -2.448060989379883,
+      "baseball": -6.895666599273682,
+      "tennis": -4.671095848083496,
+      "golf": -10.197705268859863,
+      "ice_hockey": -6.122817039489746,
+      "other_football": -1.5748651027679443,
+      "volleyball": -2.9554808139801025
+    },
+    "event_logprobs": [
+      -2.464095115661621,
+      -6.589095115661621,
+      -6.901595115661621,
+      -12.026595115661621,
+      -4.714095115661621,
+      -7.839095115661621,
+      -10.276595115661621,
+      -12.776595115661621,
+      -7.151595115661621,
+      -11.526595115661621,
+      -6.716065883636475,
+      -8.581950187683105,
+      -17.216148376464844,
+      -18.707080841064453,
+      -1.589095115661621,
+      -6.026595115661621,
+      -7.589095115661621,
+      -12.089095115661621,
+      -2.964095115661621,
+      -7.7141008377075195
+    ],
+    "restricted_prediction": "other_football"
+  },
+  "deltas": {
+    "canonical": -0.09350109100341797,
+    "alias_logmass": -0.09253692626953125,
+    "margin": -0.09735047817230225
+  },
+  "generation": " handball.\nGiven the fact above, what is the most",
+  "generation_details": {
+    "text": " handball.\nGiven the fact above, what is the most",
+    "token_ids": [
+      1424,
+      3959,
+      624,
+      22043,
+      279,
+      2097,
+      3403,
+      11,
+      1128,
+      374,
+      279,
+      1429
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": null,
+  "correct": false,
+  "baseline_correct": false,
+  "restoration_error": 0.0
+}

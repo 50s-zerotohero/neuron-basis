@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q5483904|eval_1|random|0|5",
+  "person_id": "Q5483904",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 0,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 4,
+      "neuron": 9479
+    },
+    {
+      "layer": 8,
+      "neuron": 2997
+    },
+    {
+      "layer": 4,
+      "neuron": 7749
+    },
+    {
+      "layer": 6,
+      "neuron": 913
+    },
+    {
+      "layer": 9,
+      "neuron": 2651
+    }
+  ],
+  "baseline": {
+    "canonical": -1.1533629894256592,
+    "alias_logmass": -1.0834267139434814,
+    "margin": 0.1136789321899414,
+    "alias_probability": 0.3384338204744846,
+    "label_logmasses": {
+      "basketball": -2.098480701446533,
+      "baseball": -1.0834267139434814,
+      "tennis": -4.809713363647461,
+      "golf": -4.723618507385254,
+      "ice_hockey": -5.456948280334473,
+      "other_football": -1.9972621202468872,
+      "volleyball": -3.7978644371032715
+    },
+    "event_logprobs": [
+      -2.153362989425659,
+      -5.028363227844238,
+      -1.1533629894256592,
+      -3.778362989425659,
+      -5.090863227844238,
+      -6.215863227844238,
+      -4.903363227844238,
+      -6.528363227844238,
+      -5.903363227844238,
+      -8.653363227844238,
+      -6.71921443939209,
+      -8.776969909667969,
+      -17.34423828125,
+      -18.33950424194336,
+      -2.528362989425659,
+      -5.465863227844238,
+      -3.028362989425659,
+      -5.715863227844238,
+      -3.840862989425659,
+      -6.965874195098877
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -1.1554325819015503,
+    "alias_logmass": -1.093464970588684,
+    "margin": 0.10450756549835205,
+    "alias_probability": 0.33505352942666966,
+    "label_logmasses": {
+      "basketball": -2.1037912368774414,
+      "baseball": -1.093464970588684,
+      "tennis": -4.77850341796875,
+      "golf": -4.6631879806518555,
+      "ice_hockey": -5.479953765869141,
+      "other_football": -1.9993318319320679,
+      "volleyball": -3.799933910369873
+    },
+    "event_logprobs": [
+      -2.15543270111084,
+      -5.09293270111084,
+      -1.1554325819015503,
+      -3.90543270111084,
+      -5.03043270111084,
+      -6.28043270111084,
+      -4.84293270111084,
+      -6.46793270111084,
+      -5.96793270111084,
+      -8.71793270111084,
+      -6.658885478973389,
+      -8.717144012451172,
+      -17.283906936645508,
+      -18.342174530029297,
+      -2.53043270111084,
+      -5.46793270111084,
+      -3.03043270111084,
+      -5.71793270111084,
+      -3.84293270111084,
+      -6.9679412841796875
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -0.0020695924758911133,
+    "alias_logmass": -0.010038256645202637,
+    "margin": -0.009171366691589355
+  },
+  "generation": " baseball. Francisco Rosario is a professional baseball player. He",
+  "generation_details": {
+    "text": " baseball. Francisco Rosario is a professional baseball player. He",
+    "token_ids": [
+      19507,
+      13,
+      12879,
+      16465,
+      3290,
+      374,
+      264,
+      6584,
+      19507,
+      2781,
+      13,
+      1260
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

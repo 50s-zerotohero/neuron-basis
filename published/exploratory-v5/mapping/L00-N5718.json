@@ -1,0 +1,352 @@
+{
+  "layer": 0,
+  "neuron": 5718,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 0,
+        "neuron": 5718,
+        "pole": 1,
+        "fires": "past-tense verbs of firing, paying, and stopping (fired, paid, shutdown, stopped)",
+        "fires_conf": 0.4000000059604645,
+        "writes": "nouns for things sold or used (Coins, Tokens, Cheat, Pickup, Phones)",
+        "writes_conf": 0.20000000298023224,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 0,
+        "neuron": 5718,
+        "pole": -1,
+        "fires": "the word extent and Ext-prefixed words",
+        "fires_conf": 0.800000011920929,
+        "writes": "beyond, largely, far, further, greater",
+        "writes_conf": 0.30000001192092896,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 0,
+        "neuron": 5718,
+        "pole": 1,
+        "write_R_str": " npc |  Pickup |  idiots |  occured | inspection |  Monsters |  italian |  france",
+        "write_S_str": "ários | 碧 | idy | 组合 | None | 搔 | __ | 团体",
+        "read_R_str": " ​​ | grounds | iday | ground |  <$ | owntown | ?$ |  `$",
+        "read_S_str": " fired |  copyrighted | 长时间 |  operated |  Fired |  unpaid |  paid |  safety"
+      },
+      {
+        "layer": 0,
+        "neuron": 5718,
+        "pole": -1,
+        "write_R_str": " beyond |  ­ |  largely | ­ing |  far | , |  much |  more",
+        "write_S_str": "extent |  extent | .extent |  extents | Extent | _extent | enburg | -degree",
+        "read_R_str": "extent |  extent | 程度 | (ext | claims | 夸张 | 爆发 | ENT",
+        "read_S_str": " extent | extent | Extent | _extent |  extents | .extent | 程度 | 的程度"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L0/mlp5718",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 0,
+    "neuron": 5718,
+    "output_norm": 1.18955659866333,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 87123,
+        "text": " antics",
+        "cosine": 0.05885907635092735
+      },
+      {
+        "id": 70652,
+        "text": " -->\n\n\n",
+        "cosine": 0.05455271154642105
+      },
+      {
+        "id": 32623,
+        "text": " :)\n\n",
+        "cosine": 0.05162394419312477
+      },
+      {
+        "id": 31420,
+        "text": " jokes",
+        "cosine": 0.051099952310323715
+      },
+      {
+        "id": 56096,
+        "text": " snakes",
+        "cosine": 0.050446681678295135
+      },
+      {
+        "id": 17619,
+        "text": " phones",
+        "cosine": 0.04992777109146118
+      },
+      {
+        "id": 31167,
+        "text": " switches",
+        "cosine": 0.04885760322213173
+      },
+      {
+        "id": 15173,
+        "text": " funny",
+        "cosine": 0.04873279482126236
+      },
+      {
+        "id": 121674,
+        "text": "澍",
+        "cosine": 0.04863833263516426
+      },
+      {
+        "id": 79033,
+        "text": " idiots",
+        "cosine": 0.04799572378396988
+      },
+      {
+        "id": 54244,
+        "text": " weddings",
+        "cosine": 0.04797520115971565
+      },
+      {
+        "id": 67209,
+        "text": " checkpoints",
+        "cosine": 0.04791386425495148
+      },
+      {
+        "id": 85849,
+        "text": " cliffs",
+        "cosine": 0.04779622703790665
+      },
+      {
+        "id": 34208,
+        "text": " jumps",
+        "cosine": 0.04734402522444725
+      },
+      {
+        "id": 20643,
+        "text": " mistakes",
+        "cosine": 0.047330088913440704
+      },
+      {
+        "id": 29295,
+        "text": " checkpoint",
+        "cosine": 0.04725254327058792
+      },
+      {
+        "id": 4540,
+        "text": " phone",
+        "cosine": 0.04667198285460472
+      },
+      {
+        "id": 93470,
+        "text": "mps",
+        "cosine": 0.04605337604880333
+      },
+      {
+        "id": 52948,
+        "text": " japanese",
+        "cosine": 0.04589641094207764
+      },
+      {
+        "id": 94978,
+        "text": " trenches",
+        "cosine": 0.0454692579805851
+      }
+    ],
+    "negative": [
+      {
+        "id": 14023,
+        "text": "aylor",
+        "cosine": 0.0937851071357727
+      },
+      {
+        "id": 55341,
+        "text": "Beyond",
+        "cosine": 0.08728382736444473
+      },
+      {
+        "id": 110157,
+        "text": "学业",
+        "cosine": 0.08670073747634888
+      },
+      {
+        "id": 111905,
+        "text": "其间",
+        "cosine": 0.086625836789608
+      },
+      {
+        "id": 19875,
+        "text": "enden",
+        "cosine": 0.08515098690986633
+      },
+      {
+        "id": 70933,
+        "text": "ilinear",
+        "cosine": 0.0839567482471466
+      },
+      {
+        "id": 32755,
+        "text": "Overlay",
+        "cosine": 0.08375456184148788
+      },
+      {
+        "id": 22650,
+        "text": "eyond",
+        "cosine": 0.0837441086769104
+      },
+      {
+        "id": 4661,
+        "text": "olume",
+        "cosine": 0.08309828490018845
+      },
+      {
+        "id": 34146,
+        "text": "ancellor",
+        "cosine": 0.08272489905357361
+      },
+      {
+        "id": 125832,
+        "text": "òa",
+        "cosine": 0.08225524425506592
+      },
+      {
+        "id": 41366,
+        "text": "Greater",
+        "cosine": 0.08225437998771667
+      },
+      {
+        "id": 32027,
+        "text": "Pending",
+        "cosine": 0.08100312948226929
+      },
+      {
+        "id": 84079,
+        "text": "modifiable",
+        "cosine": 0.08063669502735138
+      },
+      {
+        "id": 116513,
+        "text": "疏导",
+        "cosine": 0.08043050765991211
+      },
+      {
+        "id": 117829,
+        "text": "酝酿",
+        "cosine": 0.07954990118741989
+      },
+      {
+        "id": 15263,
+        "text": "itled",
+        "cosine": 0.07954901456832886
+      },
+      {
+        "id": 5336,
+        "text": "endl",
+        "cosine": 0.07945500314235687
+      },
+      {
+        "id": 90986,
+        "text": "endon",
+        "cosine": 0.07929055392742157
+      },
+      {
+        "id": 37909,
+        "text": "Bounding",
+        "cosine": 0.07904377579689026
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q8073510",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.005462646484375,
+      "pole": -1
+    },
+    {
+      "person_id": "Q8073510",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.0050048828125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q8073510",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.00762939453125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q8073510",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.005462646484375,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "c73f8b3ea92d1a00e67b4f0e205829046abcd46b2507910fab8540c62ebe7805"
+}

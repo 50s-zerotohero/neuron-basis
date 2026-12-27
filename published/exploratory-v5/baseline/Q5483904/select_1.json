@@ -1,0 +1,109 @@
+{
+  "person_id": "Q5483904",
+  "name": "Francisco Rosario",
+  "sport": "baseball",
+  "fame_stratum": "Q1",
+  "pair_id": "baseball|original_735|2",
+  "source_cohort": "original_735",
+  "template_id": "select_1",
+  "split": "selection",
+  "prompt": "Fact: Francisco Rosario plays the sport of",
+  "input_ids": [
+    17417,
+    25,
+    12879,
+    16465,
+    3290,
+    11088,
+    279,
+    10552,
+    315
+  ],
+  "prompt_length": 9,
+  "subject_positions": [
+    2,
+    3,
+    4
+  ],
+  "subject_position": 4,
+  "selection_reference_path": "results/factual_recall/supplement-screening-v1/screening/Q5483904/select_1.json",
+  "selection_reference_sha256": "e503e7181c510414a96eb16032290bdbcaff693887b68a827af129115fdb062c",
+  "selection_replication_gaps": {
+    "canonical": 0.0,
+    "alias_logmass": 0.0,
+    "margin": 0.0
+  },
+  "scores": {
+    "canonical": -1.306119680404663,
+    "alias_logmass": -1.289060115814209,
+    "margin": -0.38070714473724365,
+    "alias_probability": 0.27552962736835585,
+    "label_logmasses": {
+      "basketball": -1.671952247619629,
+      "baseball": -1.289060115814209,
+      "tennis": -4.39747428894043,
+      "golf": -3.768078327178955,
+      "ice_hockey": -4.273020267486572,
+      "other_football": -1.9867956638336182,
+      "volleyball": -3.5463643074035645
+    },
+    "event_logprobs": [
+      -1.681119680404663,
+      -6.368619918823242,
+      -1.306119680404663,
+      -5.368619918823242,
+      -4.431119918823242,
+      -7.806119918823242,
+      -3.806119680404663,
+      -7.056119918823242,
+      -5.181119918823242,
+      -9.806119918823242,
+      -4.8086161613464355,
+      -9.187289237976074,
+      -13.55865478515625,
+      -17.312345504760742,
+      -3.306119680404663,
+      -7.618619918823242,
+      -2.306119680404663,
+      -7.993619918823242,
+      -3.556119680404663,
+      -8.18116569519043
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "generation": " baseball.  Fact: Francisco Rosario is a pitcher.",
+  "generation_details": {
+    "text": " baseball.  Fact: Francisco Rosario is a pitcher.",
+    "token_ids": [
+      19507,
+      13,
+      220,
+      36712,
+      25,
+      12879,
+      16465,
+      3290,
+      374,
+      264,
+      40970,
+      13
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "tensor_file": "tensors/Q5483904/select_1.pt",
+  "tensor_sha256": "fc4c934fc862eb8a9da51bc888910443d58684a6c1dd59bc72e526fc2068b3a1",
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "intervention_applied": false
+}

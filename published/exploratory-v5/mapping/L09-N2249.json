@@ -1,0 +1,352 @@
+{
+  "layer": 9,
+  "neuron": 2249,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 9,
+        "neuron": 2249,
+        "pole": 1,
+        "fires": "American football positions and terms",
+        "fires_conf": 0.949999988079071,
+        "writes": "American football terms (NFL, quarterback)",
+        "writes_conf": 0.949999988079071,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 9,
+        "neuron": 2249,
+        "pole": -1,
+        "fires": "Python/database code (CouchDB, jsonData)",
+        "fires_conf": 0.800000011920929,
+        "writes": "photographs, travelers and celestial terms",
+        "writes_conf": 0.20000000298023224,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 9,
+        "neuron": 2249,
+        "pole": 1,
+        "write_R_str": " NFL |  Football | 球队 | 球员 |  football |  linebacker |  quarterback |  lineback",
+        "write_S_str": "中场 | 比分 | 桌面 | 绝缘 | 霏 | 琬 |  NFC | NFL",
+        "read_R_str": " NFL |  rugby |  quarterback |  football | 球队 |  halftime | 队 | 队员",
+        "read_S_str": " lineback | 职业生涯 |  ESPN | ESPN | 比分 | 传球 | NFL | 生涯"
+      },
+      {
+        "layer": 9,
+        "neuron": 2249,
+        "pole": -1,
+        "write_R_str": " photographs |  planetary |  traveller | 民宿 |  travellers | llum |  traveler |  inhabitants",
+        "write_S_str": "EventHandler | qx | uber | _batch |  Verm | veyor | 携程 | 倍",
+        "read_R_str": " jsonData | xac | 尾巴 | 卫视 | utr | 不舒服 | 不了 | 饲料",
+        "read_S_str": "沮 | 治病 |  incompet |  entertained | unread | 人脉 | .”⏎⏎⏎⏎ | 了好"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L9/mlp2249",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 9,
+    "neuron": 2249,
+    "output_norm": 1.1717019081115723,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 12588,
+        "text": " NFL",
+        "cosine": 0.053310949355363846
+      },
+      {
+        "id": 40701,
+        "text": " lineback",
+        "cosine": 0.044855955988168716
+      },
+      {
+        "id": 87101,
+        "text": "NFL",
+        "cosine": 0.04095397889614105
+      },
+      {
+        "id": 81673,
+        "text": " lineman",
+        "cosine": 0.03839193657040596
+      },
+      {
+        "id": 59278,
+        "text": " Redskins",
+        "cosine": 0.0378509983420372
+      },
+      {
+        "id": 50299,
+        "text": " ByteBuffer",
+        "cosine": 0.035944562405347824
+      },
+      {
+        "id": 40305,
+        "text": " Cowboys",
+        "cosine": 0.03506561368703842
+      },
+      {
+        "id": 47700,
+        "text": " linebacker",
+        "cosine": 0.03432061895728111
+      },
+      {
+        "id": 78614,
+        "text": " Kaepernick",
+        "cosine": 0.03373919427394867
+      },
+      {
+        "id": 112375,
+        "text": "钢板",
+        "cosine": 0.03352389484643936
+      },
+      {
+        "id": 111779,
+        "text": "违纪",
+        "cosine": 0.03348923102021217
+      },
+      {
+        "id": 50902,
+        "text": " Rugby",
+        "cosine": 0.03267019987106323
+      },
+      {
+        "id": 19481,
+        "text": " quarterback",
+        "cosine": 0.032223645597696304
+      },
+      {
+        "id": 60491,
+        "text": " quarterbacks",
+        "cosine": 0.03180711716413498
+      },
+      {
+        "id": 86323,
+        "text": "Football",
+        "cosine": 0.031345367431640625
+      },
+      {
+        "id": 94154,
+        "text": " NRL",
+        "cosine": 0.03134201094508171
+      },
+      {
+        "id": 85089,
+        "text": " Teuchos",
+        "cosine": 0.030137022957205772
+      },
+      {
+        "id": 114954,
+        "text": "支球队",
+        "cosine": 0.02981807477772236
+      },
+      {
+        "id": 41594,
+        "text": " Broncos",
+        "cosine": 0.02891281433403492
+      },
+      {
+        "id": 117630,
+        "text": "个赛季",
+        "cosine": 0.028103096410632133
+      }
+    ],
+    "negative": [
+      {
+        "id": 74250,
+        "text": "cams",
+        "cosine": 0.05918673425912857
+      },
+      {
+        "id": 53368,
+        "text": " Istanbul",
+        "cosine": 0.05907592177391052
+      },
+      {
+        "id": 24351,
+        "text": "_plot",
+        "cosine": 0.05891745537519455
+      },
+      {
+        "id": 109387,
+        "text": "精灵",
+        "cosine": 0.05564102157950401
+      },
+      {
+        "id": 137818,
+        "text": "ชวน",
+        "cosine": 0.05527089163661003
+      },
+      {
+        "id": 64627,
+        "text": "(plot",
+        "cosine": 0.05457017570734024
+      },
+      {
+        "id": 129514,
+        "text": " İstanbul",
+        "cosine": 0.05446270853281021
+      },
+      {
+        "id": 25605,
+        "text": "Plot",
+        "cosine": 0.054415635764598846
+      },
+      {
+        "id": 115867,
+        "text": "光源",
+        "cosine": 0.054349083453416824
+      },
+      {
+        "id": 118318,
+        "text": "奥地利",
+        "cosine": 0.0540490560233593
+      },
+      {
+        "id": 116117,
+        "text": "抒",
+        "cosine": 0.05370168387889862
+      },
+      {
+        "id": 4186,
+        "text": "scope",
+        "cosine": 0.052662886679172516
+      },
+      {
+        "id": 63158,
+        "text": " Alic",
+        "cosine": 0.052656762301921844
+      },
+      {
+        "id": 31937,
+        "text": " Goth",
+        "cosine": 0.052651043981313705
+      },
+      {
+        "id": 106797,
+        "text": "的不同",
+        "cosine": 0.05244121700525284
+      },
+      {
+        "id": 50156,
+        "text": "-stage",
+        "cosine": 0.05229560658335686
+      },
+      {
+        "id": 126798,
+        "text": "łat",
+        "cosine": 0.05188360810279846
+      },
+      {
+        "id": 126661,
+        "text": "muş",
+        "cosine": 0.05170629918575287
+      },
+      {
+        "id": 106959,
+        "text": "灯光",
+        "cosine": 0.051555097103118896
+      },
+      {
+        "id": 103619,
+        "text": "威尼斯",
+        "cosine": 0.05134207755327225
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q322063",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.5234375,
+      "pole": -1
+    },
+    {
+      "person_id": "Q322063",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.8203125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q322063",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.54296875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q322063",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 3,
+      "activation": -0.5234375,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "fdae20c4cf5fe406255c60e32f815eaf2a7ea5adc06f5f27d33d069245fc83c5"
+}

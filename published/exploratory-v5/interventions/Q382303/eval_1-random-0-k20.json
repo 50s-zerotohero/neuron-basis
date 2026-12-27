@@ -1,0 +1,207 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q382303|eval_1|random|0|20",
+  "person_id": "Q382303",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 0,
+  "k": 20,
+  "nodes": [
+    {
+      "layer": 8,
+      "neuron": 4510
+    },
+    {
+      "layer": 3,
+      "neuron": 5416
+    },
+    {
+      "layer": 5,
+      "neuron": 232
+    },
+    {
+      "layer": 10,
+      "neuron": 4923
+    },
+    {
+      "layer": 6,
+      "neuron": 8224
+    },
+    {
+      "layer": 6,
+      "neuron": 6010
+    },
+    {
+      "layer": 22,
+      "neuron": 3146
+    },
+    {
+      "layer": 6,
+      "neuron": 224
+    },
+    {
+      "layer": 7,
+      "neuron": 5464
+    },
+    {
+      "layer": 10,
+      "neuron": 6335
+    },
+    {
+      "layer": 8,
+      "neuron": 445
+    },
+    {
+      "layer": 7,
+      "neuron": 2111
+    },
+    {
+      "layer": 15,
+      "neuron": 7722
+    },
+    {
+      "layer": 10,
+      "neuron": 7243
+    },
+    {
+      "layer": 1,
+      "neuron": 5023
+    },
+    {
+      "layer": 3,
+      "neuron": 2613
+    },
+    {
+      "layer": 8,
+      "neuron": 8976
+    },
+    {
+      "layer": 9,
+      "neuron": 2015
+    },
+    {
+      "layer": 7,
+      "neuron": 1366
+    },
+    {
+      "layer": 10,
+      "neuron": 8571
+    }
+  ],
+  "baseline": {
+    "canonical": -0.025332393124699593,
+    "alias_logmass": -0.004790492355823517,
+    "margin": 10.867488861083984,
+    "alias_probability": 0.995220963751916,
+    "label_logmasses": {
+      "basketball": -11.517725944519043,
+      "baseball": -0.004790492355823517,
+      "tennis": -14.172386169433594,
+      "golf": -16.210031509399414,
+      "ice_hockey": -17.185291290283203,
+      "other_football": -11.732221603393555,
+      "volleyball": -15.595451354980469
+    },
+    "event_logprobs": [
+      -11.5253324508667,
+      -16.400331497192383,
+      -0.025332393124699593,
+      -3.900332450866699,
+      -14.2128324508667,
+      -17.400331497192383,
+      -16.400331497192383,
+      -17.962831497192383,
+      -18.900331497192383,
+      -21.025331497192383,
+      -17.52897071838379,
+      -19.60042953491211,
+      -27.52901840209961,
+      -29.100448608398438,
+      -12.9003324508667,
+      -14.7128324508667,
+      -12.2128324508667,
+      -15.6503324508667,
+      -15.6503324508667,
+      -18.525344848632812
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "after": {
+    "canonical": -0.027745265513658524,
+    "alias_logmass": -0.004499819129705429,
+    "margin": 10.931445121765137,
+    "alias_probability": 0.9955102898877937,
+    "label_logmasses": {
+      "basketball": -11.58163070678711,
+      "baseball": -0.004499819129705429,
+      "tennis": -14.288603782653809,
+      "golf": -16.388832092285156,
+      "ice_hockey": -17.32647705078125,
+      "other_football": -11.789716720581055,
+      "volleyball": -15.653278350830078
+    },
+    "event_logprobs": [
+      -11.590245246887207,
+      -16.340246200561523,
+      -0.027745265513658524,
+      -3.777745246887207,
+      -14.340245246887207,
+      -17.277746200561523,
+      -16.590246200561523,
+      -18.090246200561523,
+      -19.027746200561523,
+      -20.996496200561523,
+      -17.718650817871094,
+      -19.476768493652344,
+      -27.84369659423828,
+      -28.976787567138672,
+      -13.090245246887207,
+      -14.777745246887207,
+      -12.215245246887207,
+      -15.527745246887207,
+      -15.715245246887207,
+      -18.46525764465332
+    ],
+    "restricted_prediction": "baseball"
+  },
+  "deltas": {
+    "canonical": -0.002412872388958931,
+    "alias_logmass": 0.00029067322611808777,
+    "margin": 0.06395626068115234
+  },
+  "generation": " baseball.\nFact: Mariano Rivera is a pitcher.\nM",
+  "generation_details": {
+    "text": " baseball.\nFact: Mariano Rivera is a pitcher.\nM",
+    "token_ids": [
+      19507,
+      624,
+      17417,
+      25,
+      2876,
+      13088,
+      63110,
+      374,
+      264,
+      40970,
+      624,
+      44
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "baseball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

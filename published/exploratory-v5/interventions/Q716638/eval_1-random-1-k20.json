@@ -1,0 +1,207 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q716638|eval_1|random|1|20",
+  "person_id": "Q716638",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "random",
+  "repeat": 1,
+  "k": 20,
+  "nodes": [
+    {
+      "layer": 4,
+      "neuron": 4354
+    },
+    {
+      "layer": 9,
+      "neuron": 7193
+    },
+    {
+      "layer": 0,
+      "neuron": 9372
+    },
+    {
+      "layer": 0,
+      "neuron": 8745
+    },
+    {
+      "layer": 0,
+      "neuron": 4356
+    },
+    {
+      "layer": 5,
+      "neuron": 4080
+    },
+    {
+      "layer": 12,
+      "neuron": 2589
+    },
+    {
+      "layer": 16,
+      "neuron": 7780
+    },
+    {
+      "layer": 6,
+      "neuron": 2051
+    },
+    {
+      "layer": 6,
+      "neuron": 4611
+    },
+    {
+      "layer": 22,
+      "neuron": 7079
+    },
+    {
+      "layer": 7,
+      "neuron": 1733
+    },
+    {
+      "layer": 0,
+      "neuron": 519
+    },
+    {
+      "layer": 5,
+      "neuron": 6990
+    },
+    {
+      "layer": 11,
+      "neuron": 8793
+    },
+    {
+      "layer": 6,
+      "neuron": 6273
+    },
+    {
+      "layer": 7,
+      "neuron": 7500
+    },
+    {
+      "layer": 9,
+      "neuron": 471
+    },
+    {
+      "layer": 16,
+      "neuron": 5006
+    },
+    {
+      "layer": 1,
+      "neuron": 1036
+    }
+  ],
+  "baseline": {
+    "canonical": -0.9972500205039978,
+    "alias_logmass": -0.9847404360771179,
+    "margin": -0.06766945123672485,
+    "alias_probability": 0.37353617086839197,
+    "label_logmasses": {
+      "basketball": -0.9847404360771179,
+      "baseball": -1.7330865859985352,
+      "tennis": -5.0217084884643555,
+      "golf": -5.653110980987549,
+      "ice_hockey": -3.242147922515869,
+      "other_football": -1.792771339416504,
+      "volleyball": -4.923702239990234
+    },
+    "event_logprobs": [
+      -0.9972500205039978,
+      -5.372250080108643,
+      -1.7472500801086426,
+      -5.997250080108643,
+      -5.059750080108643,
+      -8.309749603271484,
+      -5.684750080108643,
+      -9.122249603271484,
+      -5.934750080108643,
+      -10.122249603271484,
+      -3.3730883598327637,
+      -6.1610846519470215,
+      -15.373099327087402,
+      -17.161094665527344,
+      -2.4972500801086426,
+      -6.559750080108643,
+      -2.4972500801086426,
+      -7.684750080108643,
+      -4.934750080108643,
+      -9.434752464294434
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -0.9598659873008728,
+    "alias_logmass": -0.9481099247932434,
+    "margin": 0.014325201511383057,
+    "alias_probability": 0.38747268430356907,
+    "label_logmasses": {
+      "basketball": -0.9481099247932434,
+      "baseball": -1.8197959661483765,
+      "tennis": -5.0468244552612305,
+      "golf": -5.555115699768066,
+      "ice_hockey": -3.2146968841552734,
+      "other_football": -1.8154101371765137,
+      "volleyball": -5.010610103607178
+    },
+    "event_logprobs": [
+      -0.9598659873008728,
+      -5.397366046905518,
+      -1.8348660469055176,
+      -6.022366046905518,
+      -5.084866046905518,
+      -8.33486557006836,
+      -5.584866046905518,
+      -9.08486557006836,
+      -5.959866046905518,
+      -10.14736557006836,
+      -3.3357300758361816,
+      -6.2352190017700195,
+      -15.21074104309082,
+      -17.1727294921875,
+      -2.4598660469055176,
+      -6.522366046905518,
+      -2.5848660469055176,
+      -7.709866046905518,
+      -5.022366046905518,
+      -9.459868431091309
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": 0.037384033203125,
+    "alias_logmass": 0.03663051128387451,
+    "margin": 0.08199465274810791
+  },
+  "generation": " basketball.\nFact: Derrick Zimmerman is a professional basketball player.\n",
+  "generation_details": {
+    "text": " basketball.\nFact: Derrick Zimmerman is a professional basketball player.\n",
+    "token_ids": [
+      19240,
+      624,
+      17417,
+      25,
+      72089,
+      65658,
+      374,
+      264,
+      6584,
+      19240,
+      2781,
+      624
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

@@ -1,0 +1,352 @@
+{
+  "layer": 3,
+  "neuron": 5389,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 3,
+        "neuron": 5389,
+        "pole": 1,
+        "fires": "British spellings (colour, honour, centre, harbour)",
+        "fires_conf": 0.8999999761581421,
+        "writes": "Spanish-origin surnames fragments (Perro, Villas)",
+        "writes_conf": 0.10000000149011612,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 3,
+        "neuron": 5389,
+        "pole": -1,
+        "fires": "Spanish and Hispanic surnames (Lopez, Garcia, Gonzalez)",
+        "fires_conf": 0.8999999761581421,
+        "writes": "Hispanic identity and Spanish-language terms (Latino, Hispanic, spanish)",
+        "writes_conf": 0.699999988079071,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 3,
+        "neuron": 5389,
+        "pole": 1,
+        "write_R_str": " initialise |  initialised |  endeavour |  recognised | avour |  Maths |  cosy |  Initialise",
+        "write_S_str": "igi | 暂停 |  sieve | oin | 蒲 | /ns | 夏 | 个月内",
+        "read_R_str": "ing | …⏎ | ...⏎ | 园 | 　 |  ⏎ |   |  ­",
+        "read_S_str": "alez |  remar |  García | oz |  Crescent | ez | era | ozy"
+      },
+      {
+        "layer": 3,
+        "neuron": 5389,
+        "pole": -1,
+        "write_R_str": " Latino |  pesos | 事儿 |  soccer |  spanish |  Rodriguez |  Dominican | Juan",
+        "write_S_str": " Sanchez |  Hernandez | uez |  Garcia | 帖 | ovic |  Fernandez | bler",
+        "read_R_str": "…⏎ | alez | ­t |  [… | 　 | 　　 |  ­ |  ⏎",
+        "read_S_str": "opez |  Garc |  Gonzalez | andez |  Gonz | alez |  Hernandez | endez"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L3/mlp5389",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 3,
+    "neuron": 5389,
+    "output_norm": 1.094791293144226,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 33665,
+        "text": "arium",
+        "cosine": 0.04640814661979675
+      },
+      {
+        "id": 86315,
+        "text": " Parliamentary",
+        "cosine": 0.044469110667705536
+      },
+      {
+        "id": 114836,
+        "text": "晚年",
+        "cosine": 0.04327346384525299
+      },
+      {
+        "id": 12787,
+        "text": "�",
+        "cosine": 0.042160265147686005
+      },
+      {
+        "id": 50227,
+        "text": " Yorkshire",
+        "cosine": 0.041827164590358734
+      },
+      {
+        "id": 99648,
+        "text": "�",
+        "cosine": 0.041018515825271606
+      },
+      {
+        "id": 21353,
+        "text": " {!!",
+        "cosine": 0.04081527888774872
+      },
+      {
+        "id": 101515,
+        "text": "御",
+        "cosine": 0.040689244866371155
+      },
+      {
+        "id": 21436,
+        "text": "bourne",
+        "cosine": 0.040594667196273804
+      },
+      {
+        "id": 65013,
+        "text": " æ",
+        "cosine": 0.040173739194869995
+      },
+      {
+        "id": 90737,
+        "text": "：<",
+        "cosine": 0.03991853818297386
+      },
+      {
+        "id": 102725,
+        "text": "东莞",
+        "cosine": 0.03985772281885147
+      },
+      {
+        "id": 30795,
+        "text": " &_",
+        "cosine": 0.03982817381620407
+      },
+      {
+        "id": 139079,
+        "text": "чёт",
+        "cosine": 0.039698850363492966
+      },
+      {
+        "id": 45296,
+        "text": "ardon",
+        "cosine": 0.039681002497673035
+      },
+      {
+        "id": 108152,
+        "text": "透过",
+        "cosine": 0.03961272910237312
+      },
+      {
+        "id": 54466,
+        "text": "{!!",
+        "cosine": 0.03953763470053673
+      },
+      {
+        "id": 117465,
+        "text": "应收",
+        "cosine": 0.03937691077589989
+      },
+      {
+        "id": 111213,
+        "text": "务必",
+        "cosine": 0.03916924446821213
+      },
+      {
+        "id": 113870,
+        "text": "爲",
+        "cosine": 0.038555290549993515
+      }
+    ],
+    "negative": [
+      {
+        "id": 82649,
+        "text": " Venezuelan",
+        "cosine": 0.0983462855219841
+      },
+      {
+        "id": 94894,
+        "text": " Sevilla",
+        "cosine": 0.08830809593200684
+      },
+      {
+        "id": 53421,
+        "text": " Hernandez",
+        "cosine": 0.08776392787694931
+      },
+      {
+        "id": 96008,
+        "text": " Herrera",
+        "cosine": 0.0851745679974556
+      },
+      {
+        "id": 109258,
+        "text": "云南省",
+        "cosine": 0.08424030244350433
+      },
+      {
+        "id": 44215,
+        "text": " Lopez",
+        "cosine": 0.08394446223974228
+      },
+      {
+        "id": 49365,
+        "text": " Perez",
+        "cosine": 0.0834461972117424
+      },
+      {
+        "id": 83553,
+        "text": " Colombian",
+        "cosine": 0.08338891714811325
+      },
+      {
+        "id": 84147,
+        "text": " pesos",
+        "cosine": 0.08241536468267441
+      },
+      {
+        "id": 83832,
+        "text": " Hispanics",
+        "cosine": 0.08176324516534805
+      },
+      {
+        "id": 91977,
+        "text": "Juan",
+        "cosine": 0.08169634640216827
+      },
+      {
+        "id": 86799,
+        "text": " Latinos",
+        "cosine": 0.08014539629220963
+      },
+      {
+        "id": 51086,
+        "text": " Gonzalez",
+        "cosine": 0.08008680492639542
+      },
+      {
+        "id": 43762,
+        "text": " Latino",
+        "cosine": 0.07962654531002045
+      },
+      {
+        "id": 40885,
+        "text": " Hispanic",
+        "cosine": 0.07878311723470688
+      },
+      {
+        "id": 35903,
+        "text": " Venezuela",
+        "cosine": 0.07785432785749435
+      },
+      {
+        "id": 76241,
+        "text": " Chavez",
+        "cosine": 0.07780025154352188
+      },
+      {
+        "id": 105763,
+        "text": "江苏省",
+        "cosine": 0.0774470642209053
+      },
+      {
+        "id": 76903,
+        "text": " haci",
+        "cosine": 0.07719562947750092
+      },
+      {
+        "id": 118578,
+        "text": "苏州市",
+        "cosine": 0.07602909952402115
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q382303",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -8.6875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q382303",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -7.03125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q382303",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -8.0,
+      "pole": -1
+    },
+    {
+      "person_id": "Q382303",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -8.6875,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "d1be9346cd94253a491a7e8ae41569ffc95bfdf14311743301953397ae971a9d"
+}

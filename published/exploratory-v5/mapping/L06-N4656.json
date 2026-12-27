@@ -1,0 +1,352 @@
+{
+  "layer": 6,
+  "neuron": 4656,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 6,
+        "neuron": 4656,
+        "pole": 1,
+        "fires": "\"whether,\" \"how\" and \"the question is\" framing of a point of contention",
+        "fires_conf": 0.8999999761581421,
+        "writes": "\"whether\" and \"how\" question framing and the phrase 具体的问题",
+        "writes_conf": 0.699999988079071,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 6,
+        "neuron": 4656,
+        "pole": -1,
+        "fires": "\"issues/questions to consider or ponder\" and phrases about grounds or extent",
+        "fires_conf": 0.6000000238418579,
+        "writes": "joy, dreams and lonely-journey imagery",
+        "writes_conf": 0.20000000298023224,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 6,
+        "neuron": 4656,
+        "pole": 1,
+        "write_R_str": " fundamentally | whether | 能否 |  whether | 一个问题 | 能不能 | 什么时候 | 这个问题",
+        "write_S_str": "议题 | 关键时刻 | 要害 | 乒乓 | 一个问题 | 与否 |  issue |  Whether",
+        "read_R_str": "焦点 | 关键时刻 | 次要 | 何时 | inde | 是否会 | 哑 | 问题",
+        "read_S_str": " issue | 关键 |  issues | 关键是 | 焦点 | 的关键 | 深层 |  geopol"
+      },
+      {
+        "layer": 6,
+        "neuron": 4656,
+        "pole": -1,
+        "write_R_str": " colourful | Behaviour |  neighbouring |  Behaviour |  harbour |  neighbour |  coloured |  behaviour",
+        "write_S_str": "瞳 | 年代 | 学家 | vents |  exclusive | 四川省 | 號 |  Expect",
+        "read_R_str": "grounds | ties | ？」 |  Telephone |  ]⏎ | 问我 |  extensively | 重大项目",
+        "read_S_str": "考虑 | 谈 | 问题是 | 讨论 | 问题 | 要考虑 | 涉及 | 思考"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L6/mlp4656",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 6,
+    "neuron": 4656,
+    "output_norm": 1.1008497476577759,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 109228,
+        "text": "涉及到",
+        "cosine": 0.062345024198293686
+      },
+      {
+        "id": 73234,
+        "text": " Sears",
+        "cosine": 0.0596003495156765
+      },
+      {
+        "id": 51157,
+        "text": " Midwest",
+        "cosine": 0.056127700954675674
+      },
+      {
+        "id": 117302,
+        "text": "忽悠",
+        "cosine": 0.05523092299699783
+      },
+      {
+        "id": 111720,
+        "text": "一个问题",
+        "cosine": 0.05495966225862503
+      },
+      {
+        "id": 73519,
+        "text": " IHttp",
+        "cosine": 0.05493542551994324
+      },
+      {
+        "id": 60197,
+        "text": "HOW",
+        "cosine": 0.05460861697793007
+      },
+      {
+        "id": 20700,
+        "text": " Iowa",
+        "cosine": 0.05445372313261032
+      },
+      {
+        "id": 68107,
+        "text": " UTIL",
+        "cosine": 0.05439933389425278
+      },
+      {
+        "id": 118919,
+        "text": "如何看待",
+        "cosine": 0.05426367372274399
+      },
+      {
+        "id": 110715,
+        "text": "屁股",
+        "cosine": 0.053982120007276535
+      },
+      {
+        "id": 43449,
+        "text": "--------------------------------------------------------------------------------",
+        "cosine": 0.05369728431105614
+      },
+      {
+        "id": 132909,
+        "text": "出来る",
+        "cosine": 0.053649164736270905
+      },
+      {
+        "id": 108548,
+        "text": "问题是",
+        "cosine": 0.05317879468202591
+      },
+      {
+        "id": 118390,
+        "text": "芝加哥",
+        "cosine": 0.05309642106294632
+      },
+      {
+        "id": 78031,
+        "text": " POINTER",
+        "cosine": 0.05292894318699837
+      },
+      {
+        "id": 117447,
+        "text": "盘活",
+        "cosine": 0.05279938876628876
+      },
+      {
+        "id": 28066,
+        "text": " utilize",
+        "cosine": 0.0526154451072216
+      },
+      {
+        "id": 64868,
+        "text": " ACLU",
+        "cosine": 0.052582524716854095
+      },
+      {
+        "id": 95978,
+        "text": "/rand",
+        "cosine": 0.052381470799446106
+      }
+    ],
+    "negative": [
+      {
+        "id": 60927,
+        "text": " neighbouring",
+        "cosine": 0.041655074805021286
+      },
+      {
+        "id": 30503,
+        "text": "ikh",
+        "cosine": 0.03520553559064865
+      },
+      {
+        "id": 42661,
+        "text": "anni",
+        "cosine": 0.035155266523361206
+      },
+      {
+        "id": 88931,
+        "text": " endeavour",
+        "cosine": 0.033950723707675934
+      },
+      {
+        "id": 25998,
+        "text": "avour",
+        "cosine": 0.033314552158117294
+      },
+      {
+        "id": 63101,
+        "text": " fulfil",
+        "cosine": 0.03128933161497116
+      },
+      {
+        "id": 58968,
+        "text": " travellers",
+        "cosine": 0.03106546401977539
+      },
+      {
+        "id": 89733,
+        "text": " honoured",
+        "cosine": 0.029892250895500183
+      },
+      {
+        "id": 116491,
+        "text": "心境",
+        "cosine": 0.02970844693481922
+      },
+      {
+        "id": 50270,
+        "text": " mould",
+        "cosine": 0.029100244864821434
+      },
+      {
+        "id": 21922,
+        "text": " neighbour",
+        "cosine": 0.029083864763379097
+      },
+      {
+        "id": 70077,
+        "text": " behaviours",
+        "cosine": 0.0290257316082716
+      },
+      {
+        "id": 26824,
+        "text": "ßen",
+        "cosine": 0.02894432097673416
+      },
+      {
+        "id": 79254,
+        "text": " Behaviour",
+        "cosine": 0.028795089572668076
+      },
+      {
+        "id": 14174,
+        "text": "Behaviour",
+        "cosine": 0.028633812442421913
+      },
+      {
+        "id": 33562,
+        "text": " honour",
+        "cosine": 0.028575196862220764
+      },
+      {
+        "id": 74642,
+        "text": " harbour",
+        "cosine": 0.02849520929157734
+      },
+      {
+        "id": 38664,
+        "text": " recognised",
+        "cosine": 0.02790902741253376
+      },
+      {
+        "id": 64925,
+        "text": " rumours",
+        "cosine": 0.027802791446447372
+      },
+      {
+        "id": 40093,
+        "text": " realised",
+        "cosine": 0.02770186774432659
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q3805717",
+      "template_id": "select_1",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": -0.007080078125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q3805717",
+      "template_id": "select_2",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": 0.02734375,
+      "pole": 1
+    },
+    {
+      "person_id": "Q3805717",
+      "template_id": "eval_1",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": -0.0206298828125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q3805717",
+      "template_id": "eval_2",
+      "selection": "random_control",
+      "rank": 2,
+      "activation": -0.007080078125,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "53903f24442e854c3c42e5794397aed7c5eebf2cc653bcefb97de6129f41e195"
+}

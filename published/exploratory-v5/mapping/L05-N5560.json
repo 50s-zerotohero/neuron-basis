@@ -1,0 +1,352 @@
+{
+  "layer": 5,
+  "neuron": 5560,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 5,
+        "neuron": 5560,
+        "pole": 1,
+        "fires": "English place names and surnames ending in -ford, -shire, -borough, -wick",
+        "fires_conf": 0.699999988079071,
+        "writes": "English place-name suffixes and UK locations (-shire, -borough, Yorkshire, UK)",
+        "writes_conf": 0.699999988079071,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 5,
+        "neuron": 5560,
+        "pole": -1,
+        "fires": "first names and surnames of people, mid-name before a surname (Gerald Amir-, Jason Oda-)",
+        "fires_conf": 0.4000000059604645,
+        "writes": "Mostly unclear; loose cluster of visualization and travel words (visualize, Mumbai, Chennai, Tamil)",
+        "writes_conf": 0.20000000298023224,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 5,
+        "neuron": 5560,
+        "pole": 1,
+        "write_R_str": " (£ | bred | borough | croft | owie | combe | ...⏎ | shire",
+        "write_S_str": "ble |  Bain | antt | idon | ingleton | 因果 | 但由于 | essler",
+        "read_R_str": "hurst | idge | sey | bred | igan | lest | ston | stone",
+        "read_S_str": "enton | church | Wy | England |  wes | thren | 英格兰 |  sims"
+      },
+      {
+        "layer": 5,
+        "neuron": 5560,
+        "pole": -1,
+        "write_R_str": " * |  visuals |  Later |  Sakura |  Visualization |  Tent |  hereby |  Assist",
+        "write_S_str": "是我 | fluid | Uploaded |  fluid | 在我 | 是在 | 视 |  ELSE",
+        "read_R_str": " Ã |  Records | &apos | isme | quot |  Affairs |  Â | ista",
+        "read_S_str": "sembl |  adverts |  enquiry |  commenced |  orthodox |  Tud | 拥护 |  commencement"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L5/mlp5560",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 5,
+    "neuron": 5560,
+    "output_norm": 1.0189241170883179,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 34079,
+        "text": "borough",
+        "cosine": 0.07115127146244049
+      },
+      {
+        "id": 23246,
+        "text": "ingham",
+        "cosine": 0.06657009571790695
+      },
+      {
+        "id": 91057,
+        "text": "combe",
+        "cosine": 0.06475730240345001
+      },
+      {
+        "id": 14819,
+        "text": "chester",
+        "cosine": 0.06052148714661598
+      },
+      {
+        "id": 83028,
+        "text": "legg",
+        "cosine": 0.05717480927705765
+      },
+      {
+        "id": 96169,
+        "text": "aghan",
+        "cosine": 0.05589573085308075
+      },
+      {
+        "id": 66559,
+        "text": " Nottingham",
+        "cosine": 0.05481334775686264
+      },
+      {
+        "id": 72438,
+        "text": "postcode",
+        "cosine": 0.05477206036448479
+      },
+      {
+        "id": 10881,
+        "text": "igan",
+        "cosine": 0.05343042314052582
+      },
+      {
+        "id": 41837,
+        "text": "colm",
+        "cosine": 0.053229935467243195
+      },
+      {
+        "id": 88583,
+        "text": "intree",
+        "cosine": 0.05321110039949417
+      },
+      {
+        "id": 42001,
+        "text": "ampton",
+        "cosine": 0.05281360074877739
+      },
+      {
+        "id": 60731,
+        "text": "sworth",
+        "cosine": 0.05265536159276962
+      },
+      {
+        "id": 76577,
+        "text": "smouth",
+        "cosine": 0.05216337367892265
+      },
+      {
+        "id": 110546,
+        "text": "英格兰",
+        "cosine": 0.050937265157699585
+      },
+      {
+        "id": 19603,
+        "text": "bury",
+        "cosine": 0.050424255430698395
+      },
+      {
+        "id": 34183,
+        "text": "dale",
+        "cosine": 0.04845140501856804
+      },
+      {
+        "id": 119352,
+        "text": "垛",
+        "cosine": 0.048151109367609024
+      },
+      {
+        "id": 22566,
+        "text": "xford",
+        "cosine": 0.04808134585618973
+      },
+      {
+        "id": 81693,
+        "text": "croft",
+        "cosine": 0.04807782918214798
+      }
+    ],
+    "negative": [
+      {
+        "id": 48994,
+        "text": " Naruto",
+        "cosine": 0.06366521865129471
+      },
+      {
+        "id": 21841,
+        "text": " Palestinian",
+        "cosine": 0.06320062279701233
+      },
+      {
+        "id": 19683,
+        "text": " Firebase",
+        "cosine": 0.062226302921772
+      },
+      {
+        "id": 27371,
+        "text": " Allah",
+        "cosine": 0.06182365119457245
+      },
+      {
+        "id": 78307,
+        "text": " Sakura",
+        "cosine": 0.061316296458244324
+      },
+      {
+        "id": 52695,
+        "text": " Tehran",
+        "cosine": 0.06049814447760582
+      },
+      {
+        "id": 27401,
+        "text": " Iranian",
+        "cosine": 0.059298839420080185
+      },
+      {
+        "id": 10259,
+        "text": " Iran",
+        "cosine": 0.058821652084589005
+      },
+      {
+        "id": 17904,
+        "text": " Saudi",
+        "cosine": 0.05866801738739014
+      },
+      {
+        "id": 53368,
+        "text": " Istanbul",
+        "cosine": 0.058149468153715134
+      },
+      {
+        "id": 40641,
+        "text": " Hamas",
+        "cosine": 0.05717787146568298
+      },
+      {
+        "id": 15907,
+        "text": " Israeli",
+        "cosine": 0.056918513029813766
+      },
+      {
+        "id": 40934,
+        "text": " Palestine",
+        "cosine": 0.05665375292301178
+      },
+      {
+        "id": 90139,
+        "text": " Jihad",
+        "cosine": 0.056650690734386444
+      },
+      {
+        "id": 33134,
+        "text": " Palestinians",
+        "cosine": 0.05644224211573601
+      },
+      {
+        "id": 62379,
+        "text": " Transformer",
+        "cosine": 0.0564144104719162
+      },
+      {
+        "id": 85889,
+        "text": " Xperia",
+        "cosine": 0.05633625015616417
+      },
+      {
+        "id": 66876,
+        "text": " obligated",
+        "cosine": 0.05631376802921295
+      },
+      {
+        "id": 65825,
+        "text": " Couple",
+        "cosine": 0.056070130318403244
+      },
+      {
+        "id": 64186,
+        "text": " Bollywood",
+        "cosine": 0.05561430752277374
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q5366654",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 2,
+      "activation": 3.109375,
+      "pole": 1
+    },
+    {
+      "person_id": "Q5366654",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 2,
+      "activation": 3.359375,
+      "pole": 1
+    },
+    {
+      "person_id": "Q5366654",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 2,
+      "activation": 3.46875,
+      "pole": 1
+    },
+    {
+      "person_id": "Q5366654",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 2,
+      "activation": 3.109375,
+      "pole": 1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "4dce9834f94522723ad49a48c6166ba781098c15770b894796ad4be0dd956f77"
+}

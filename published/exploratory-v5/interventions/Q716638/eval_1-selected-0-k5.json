@@ -1,0 +1,147 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q716638|eval_1|selected|0|5",
+  "person_id": "Q716638",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "selected",
+  "repeat": 0,
+  "k": 5,
+  "nodes": [
+    {
+      "layer": 4,
+      "neuron": 1719
+    },
+    {
+      "layer": 9,
+      "neuron": 5266
+    },
+    {
+      "layer": 0,
+      "neuron": 3503
+    },
+    {
+      "layer": 0,
+      "neuron": 4706
+    },
+    {
+      "layer": 0,
+      "neuron": 5492
+    }
+  ],
+  "baseline": {
+    "canonical": -0.9972500205039978,
+    "alias_logmass": -0.9847404360771179,
+    "margin": -0.06766945123672485,
+    "alias_probability": 0.37353617086839197,
+    "label_logmasses": {
+      "basketball": -0.9847404360771179,
+      "baseball": -1.7330865859985352,
+      "tennis": -5.0217084884643555,
+      "golf": -5.653110980987549,
+      "ice_hockey": -3.242147922515869,
+      "other_football": -1.792771339416504,
+      "volleyball": -4.923702239990234
+    },
+    "event_logprobs": [
+      -0.9972500205039978,
+      -5.372250080108643,
+      -1.7472500801086426,
+      -5.997250080108643,
+      -5.059750080108643,
+      -8.309749603271484,
+      -5.684750080108643,
+      -9.122249603271484,
+      -5.934750080108643,
+      -10.122249603271484,
+      -3.3730883598327637,
+      -6.1610846519470215,
+      -15.373099327087402,
+      -17.161094665527344,
+      -2.4972500801086426,
+      -6.559750080108643,
+      -2.4972500801086426,
+      -7.684750080108643,
+      -4.934750080108643,
+      -9.434752464294434
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -1.4532777070999146,
+    "alias_logmass": -1.4235272407531738,
+    "margin": -0.6639965176582336,
+    "alias_probability": 0.24086293523337707,
+    "label_logmasses": {
+      "basketball": -1.4235272407531738,
+      "baseball": -1.542500376701355,
+      "tennis": -5.003994464874268,
+      "golf": -5.269957065582275,
+      "ice_hockey": -2.873302698135376,
+      "other_football": -1.7260786294937134,
+      "volleyball": -4.867532253265381
+    },
+    "event_logprobs": [
+      -1.4532777070999146,
+      -4.953277587890625,
+      -1.5782777070999146,
+      -4.890777587890625,
+      -5.078277587890625,
+      -7.640777587890625,
+      -5.328277587890625,
+      -8.140777587890625,
+      -5.140777587890625,
+      -8.578277587890625,
+      -3.079434633255005,
+      -5.4070634841918945,
+      -14.454445838928223,
+      -15.969575881958008,
+      -2.578277587890625,
+      -5.765777587890625,
+      -2.328277587890625,
+      -6.515777587890625,
+      -4.890777587890625,
+      -8.640783309936523
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": -0.45602768659591675,
+    "alias_logmass": -0.4387868046760559,
+    "margin": -0.5963270664215088
+  },
+  "generation": " basketball.\nFact: Derrick Zimmerman is a professional basketball player.\n",
+  "generation_details": {
+    "text": " basketball.\nFact: Derrick Zimmerman is a professional basketball player.\n",
+    "token_ids": [
+      19240,
+      624,
+      17417,
+      25,
+      72089,
+      65658,
+      374,
+      264,
+      6584,
+      19240,
+      2781,
+      624
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

@@ -1,0 +1,828 @@
+{
+  "status": "user_approved_exploratory_pilot",
+  "source": "results/factual_recall/supplement-expansion-screening-v4/balanced-proposal.json",
+  "source_sha256": "22e46590956d64707571838405bc86f8bdb4788a3d9d2fa74d700773b69d00e5",
+  "people": [
+    {
+      "person_id": "Q3930438",
+      "qid": "Q3930438",
+      "name": "Rastko Cvetković",
+      "sport": "basketball",
+      "fame_stratum": "Q1",
+      "fame_log1p": 2.1010640056930017,
+      "median_daily_views": 7.174863387978142,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1385741112",
+      "official_source_url": "https://www.nba.com/player/687/rastko-cvetkovi",
+      "source_status": "wikipedia_nba_career_corroborated_official_page_403",
+      "screen_order_key": "cec3ac1af874f3c7d7faad41ffef836b0c18420ecca54d75632ddea2182d901d",
+      "final_draw_key": "15759732608373e091792c1fecc9c2c295ea8cc47a65a14ceabf2c24be348f80",
+      "original_fame_stratum": "Q1",
+      "original_fame_log1p": 2.1010640056930017,
+      "original_median_daily_views": 7.174863387978142,
+      "annual_views": {
+        "2022": 2175,
+        "2023": 3476,
+        "2024": 2626
+      },
+      "current_title": "Rastko Cvetković",
+      "historical_titles": [
+        "Rastko Cvetković"
+      ],
+      "pageid": 26373478,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q3930438.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q3930438",
+      "pair_id": "basketball|original_735|1",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q3930438/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q3930438/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q716638",
+      "qid": "Q716638",
+      "name": "Derrick Zimmerman",
+      "sport": "basketball",
+      "fame_stratum": "Q1",
+      "fame_log1p": 2.236328201325969,
+      "median_daily_views": 8.35890410958904,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1385715086",
+      "official_source_url": "https://www.nba.com/player/2583/derrick-zimmerman",
+      "source_status": "wikipedia_nba_career_corroborated_official_page_403",
+      "screen_order_key": "8cea33992713162608268873a5511705be1c7fb7b444b852cd8e250034eb0bcc",
+      "final_draw_key": "dd0942dd8e1d0028f14efc0d6d60cb9b5ecfda32b9d51f3b951168e3488a1e5a",
+      "original_fame_stratum": "Q1",
+      "original_fame_log1p": 2.236328201325969,
+      "original_median_daily_views": 8.35890410958904,
+      "annual_views": {
+        "2022": 2605,
+        "2023": 3051,
+        "2024": 3607
+      },
+      "current_title": "Derrick Zimmerman",
+      "historical_titles": [
+        "Derrick Zimmerman"
+      ],
+      "pageid": 6141583,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q716638.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q716638",
+      "pair_id": "basketball|original_735|2",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q716638/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q716638/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q3805717",
+      "qid": "Q3805717",
+      "name": "Jackie Moreland",
+      "sport": "basketball",
+      "fame_stratum": "Q1",
+      "fame_log1p": 1.9494264644580692,
+      "median_daily_views": 6.024657534246575,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1391467638",
+      "official_source_url": "https://www.nba.com/player/77639/jackie-moreland",
+      "source_status": "wikipedia_nba_career_corroborated_official_page_403",
+      "screen_order_key": "a1595894338a0f3ee17d547eeaa40515384635bf771d1a39cced161d0c713a26",
+      "final_draw_key": "fc5092c4f5a1186cd64bd025b13195bc63502e63315289811dde21e94fccbb06",
+      "original_fame_stratum": "Q1",
+      "original_fame_log1p": 1.9494264644580692,
+      "original_median_daily_views": 6.024657534246575,
+      "annual_views": {
+        "2022": 1996,
+        "2023": 2199,
+        "2024": 2487
+      },
+      "current_title": "Jackie Moreland",
+      "historical_titles": [
+        "Jackie Moreland"
+      ],
+      "pageid": 13283779,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q3805717.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q3805717",
+      "pair_id": "basketball|original_735|3",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q3805717/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q3805717/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q554624",
+      "qid": "Q554624",
+      "name": "Wally Szczerbiak",
+      "sport": "basketball",
+      "fame_stratum": "Q4",
+      "fame_log1p": 6.280580017982725,
+      "median_daily_views": 533.0983606557377,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1387278443",
+      "official_source_url": "https://www.nba.com/player/1887/wally-szczerbiak",
+      "source_status": "wikipedia_nba_career_corroborated_official_page_403",
+      "screen_order_key": "7dfcda94fdb521480f7dc0922a94f0c5aa483a8e414e86c539d74f297141ff6c",
+      "final_draw_key": "0278bedf51fb09b10fd5443a21077ab0b37220b09f66820eec955b6d21502a5b",
+      "original_fame_stratum": "Q4",
+      "original_fame_log1p": 6.280580017982725,
+      "original_median_daily_views": 533.0983606557377,
+      "annual_views": {
+        "2022": 182878,
+        "2023": 214907,
+        "2024": 195114
+      },
+      "current_title": "Wally Szczerbiak",
+      "historical_titles": [
+        "Wally Szczerbiak"
+      ],
+      "pageid": 449497,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q554624.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q554624",
+      "pair_id": "basketball|original_735|1",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q554624/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q554624/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q928950",
+      "qid": "Q928950",
+      "name": "Wesley Matthews",
+      "sport": "basketball",
+      "fame_stratum": "Q4",
+      "fame_log1p": 5.947033020945093,
+      "median_daily_views": 381.6164383561644,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1385735730",
+      "official_source_url": "https://www.nba.com/player/202083/wesley-matthews",
+      "source_status": "wikipedia_nba_career_corroborated_official_page_403",
+      "screen_order_key": "818ef568088f0948b6a73a40401251f892ef252b2434848bc1c3cc0e602d472d",
+      "final_draw_key": "02af58b353ecfc1dc73bb44397d5ae3b942bbccd0db7bcca2733b784c79b8711",
+      "original_fame_stratum": "Q4",
+      "original_fame_log1p": 5.947033020945093,
+      "original_median_daily_views": 381.6164383561644,
+      "annual_views": {
+        "2022": 155882,
+        "2023": 139290,
+        "2024": 102984
+      },
+      "current_title": "Wesley Matthews",
+      "historical_titles": [
+        "Wesley Matthews"
+      ],
+      "pageid": 20222491,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q928950.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q928950",
+      "pair_id": "basketball|original_735|2",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q928950/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q928950/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q322063",
+      "qid": "Q322063",
+      "name": "Delonte West",
+      "sport": "basketball",
+      "fame_stratum": "Q4",
+      "fame_log1p": 7.666005626565027,
+      "median_daily_views": 2133.53825136612,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1391960375",
+      "official_source_url": "https://www.nba.com/player/2753/delonte-west",
+      "source_status": "wikipedia_nba_career_corroborated_official_page_403",
+      "screen_order_key": "3fd9f8cd84f4dc47005258fccddd56087076ea4c2adf7c07f81b4a758d5beedd",
+      "final_draw_key": "04733e858c95fd1747aab96a60d7e51131f6909b27f05b3a01c1135dfe9676f1",
+      "original_fame_stratum": "Q4",
+      "original_fame_log1p": 7.666005626565027,
+      "original_median_daily_views": 2133.53825136612,
+      "annual_views": {
+        "2022": 842307,
+        "2023": 588927,
+        "2024": 780875
+      },
+      "current_title": "Delonte West",
+      "historical_titles": [
+        "Delonte West"
+      ],
+      "pageid": 1184204,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q322063.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q322063",
+      "pair_id": "basketball|original_735|3",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q322063/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q322063/select_2.json"
+      }
+    },
+    {
+      "qid": "Q1463211",
+      "name": "Gary Gregor",
+      "sport": "basketball",
+      "source_cohort": "new_source_cohort_2",
+      "source_status": "qualified",
+      "source_eligible": true,
+      "source_reason": null,
+      "official_status": "wikipedia_nba_career_corroborated_prior_access_restricted",
+      "official_eligible": true,
+      "official_source_url": "https://www.nba.com/player/76883",
+      "official_evidence": {
+        "wikipedia_nba_stats_league": "NBA and ABA",
+        "wikipedia_career_stat": "3,227 (8.9 ppg)",
+        "nba_team_history_before_2020": [
+          [
+            "Phoenix Suns",
+            "{{nbay|1968|full=y}}"
+          ],
+          [
+            "Atlanta Hawks",
+            "{{nbay|1969|full=y}}"
+          ],
+          [
+            "Portland Trail Blazers",
+            "{{nbay|1970|start}}–{{nbay|1971|end}}"
+          ],
+          [
+            "Milwaukee Bucks",
+            "{{nbay|1972|start}}"
+          ]
+        ],
+        "basketball_reference_id": "g/gregoga01",
+        "official_direct_access": "Prior audit observed HTTP 403; this person was not individually fetched"
+      },
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1385720793",
+      "wikipedia_title": "Gary Gregor",
+      "old_fame_stratum": null,
+      "title_audit_status": "resolved",
+      "revised_fame_stratum": "Q1",
+      "median_daily_views": 5.959016393442623,
+      "fame_log1p": 1.9400381415780907,
+      "annual_views": {
+        "2022": 2160,
+        "2023": 2255,
+        "2024": 2181
+      },
+      "candidate_status": "eligible_q1_q4",
+      "screening_status": "complete",
+      "passed": true,
+      "new_model_answers": 2,
+      "interventions_run": false,
+      "bare_name_entity": "Q1463211",
+      "bare_name_identity_matches": true,
+      "title_audit_error": null,
+      "historical_titles": [
+        "Gary Gregor"
+      ],
+      "current_title": "Gary Gregor",
+      "title_audit_path": "data/factual_recall/supplement-expansion-metadata-v3/people/Q1463211.json",
+      "proposal_status": "awaiting_user_review",
+      "proposed_cell_rank": 6,
+      "screening_order_key": "636fceb84ff71b02a16f29a627360049535ad4176405b8a573982c8ddde47da3",
+      "person_id": "Q1463211",
+      "fame_stratum": "Q1",
+      "final_draw_key": "0cebe48799225bc5642ef4e3ae96506389f5770d68fc9bedf119520558f59142",
+      "correct_count": 2,
+      "unclassified_count": 0,
+      "mean_alias_logmass": -1.5064011812210083,
+      "mean_alias_probability": 0.2355840076096682,
+      "responses": [
+        {
+          "template_id": "select_1",
+          "generation": " basketball. He is a professional player. He is 6",
+          "generated_label": "basketball",
+          "correct": true
+        },
+        {
+          "template_id": "select_2",
+          "generation": " basketball, but he's also been a part of the entertainment",
+          "generated_label": "basketball",
+          "correct": true
+        }
+      ],
+      "input_proposal_status": "awaiting_user_confirmation_only",
+      "proposal_source": "new_source_cohort_2",
+      "id": "Q1463211",
+      "pair_id": "basketball|new_source_cohort_2|1",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q1463211/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q1463211/select_2.json"
+      }
+    },
+    {
+      "qid": "Q965688",
+      "name": "Artis Gilmore",
+      "sport": "basketball",
+      "source_cohort": "new_source_cohort_2",
+      "source_status": "qualified",
+      "source_eligible": true,
+      "source_reason": null,
+      "official_status": "wikipedia_nba_career_corroborated_prior_access_restricted",
+      "official_eligible": true,
+      "official_source_url": "https://www.nba.com/player/600014",
+      "official_evidence": {
+        "wikipedia_nba_stats_league": "ABA and NBA",
+        "wikipedia_career_stat": "24,941 (18.8 ppg)",
+        "nba_team_history_before_2020": [
+          [
+            "Chicago Bulls",
+            "{{NBA Year|1976|start}}–{{NBA Year|1981|end}}"
+          ],
+          [
+            "San Antonio Spurs",
+            "{{nbay|1982|start}}–{{nbay|1986|end}}"
+          ],
+          [
+            "Chicago Bulls",
+            "{{nbay|1987|start}}"
+          ],
+          [
+            "Boston Celtics",
+            "{{nbay|1987|end}}"
+          ]
+        ],
+        "basketball_reference_id": "g/gilmoar01",
+        "official_direct_access": "Prior audit observed HTTP 403; this person was not individually fetched"
+      },
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1388283368",
+      "wikipedia_title": "Artis Gilmore",
+      "old_fame_stratum": null,
+      "title_audit_status": "resolved",
+      "revised_fame_stratum": "Q4",
+      "median_daily_views": 356.8684931506849,
+      "fame_log1p": 5.88016558134781,
+      "annual_views": {
+        "2022": 130257,
+        "2023": 160714,
+        "2024": 122212
+      },
+      "candidate_status": "eligible_q1_q4",
+      "screening_status": "complete",
+      "passed": true,
+      "new_model_answers": 2,
+      "interventions_run": false,
+      "bare_name_entity": "Q965688",
+      "bare_name_identity_matches": true,
+      "multisport_review_reason": "少年期のfootballへの関心と保険費用で参加できなかった話。プロ出場実績ではない。",
+      "multisport_review_source": "https://en.wikipedia.org/w/index.php?oldid=1388283368",
+      "title_audit_error": null,
+      "historical_titles": [
+        "Artis Gilmore"
+      ],
+      "current_title": "Artis Gilmore",
+      "title_audit_path": "data/factual_recall/supplement-expansion-metadata-v3/people/Q965688.json",
+      "proposal_status": "awaiting_user_review",
+      "proposed_cell_rank": 2,
+      "screening_order_key": "229e7dd3b6f21e27a8f41cc64926c77f762adeae016efd7b15203c78336d5018",
+      "person_id": "Q965688",
+      "fame_stratum": "Q4",
+      "final_draw_key": "0022d3ae1a1d61490fe42dd37b8faa58a40873f010b5b0a53125075ada914240",
+      "correct_count": 2,
+      "unclassified_count": 0,
+      "mean_alias_logmass": -0.004805741365998983,
+      "mean_alias_probability": 0.9952142589848891,
+      "responses": [
+        {
+          "template_id": "select_1",
+          "generation": " basketball. He is a former professional basketball player who played in",
+          "generated_label": "basketball",
+          "correct": true
+        },
+        {
+          "template_id": "select_2",
+          "generation": " basketball. He was a professional basketball player in the NBA,",
+          "generated_label": "basketball",
+          "correct": true
+        }
+      ],
+      "input_proposal_status": "awaiting_user_confirmation_only",
+      "proposal_source": "new_source_cohort_2",
+      "id": "Q965688",
+      "pair_id": "basketball|new_source_cohort_2|1",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q965688/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q965688/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q3082758",
+      "qid": "Q3082758",
+      "name": "Frank Mancuso",
+      "sport": "baseball",
+      "fame_stratum": "Q1",
+      "fame_log1p": 1.162980030196351,
+      "median_daily_views": 2.199453551912568,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1387775970",
+      "official_source_url": "https://www.mlb.com/player/118226",
+      "source_status": "official_mlb_debut_verified",
+      "screen_order_key": "479be978bf96059ea96bf128ba72f4afed9e990fb799bf44a154bdab1dca4859",
+      "final_draw_key": "133538ddcd0bc1ab58106d18fdc5bba4a5986358d1e68aa6c1a7a2d68c56abb1",
+      "original_fame_stratum": "Q1",
+      "original_fame_log1p": 1.162980030196351,
+      "original_median_daily_views": 2.199453551912568,
+      "annual_views": {
+        "2022": 692,
+        "2023": 834,
+        "2024": 805
+      },
+      "current_title": "Frank Mancuso",
+      "historical_titles": [
+        "Frank Mancuso"
+      ],
+      "pageid": 12630867,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q3082758.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q3082758",
+      "pair_id": "baseball|original_735|1",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q3082758/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q3082758/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q5483904",
+      "qid": "Q5483904",
+      "name": "Francisco Rosario",
+      "sport": "baseball",
+      "fame_stratum": "Q1",
+      "fame_log1p": 0.9406491757061954,
+      "median_daily_views": 1.5616438356164384,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1387724873",
+      "official_source_url": "https://www.mlb.com/player/425564",
+      "source_status": "official_mlb_debut_verified",
+      "screen_order_key": "9832cd4d73bc2bd1999e56dc79dd3323539d20790bd8d87fbb07bef55d7635ca",
+      "final_draw_key": "462939edec24f9daebb682cbeb33500d0ed096c275f18e0e0b19850daadb2409",
+      "original_fame_stratum": "Q1",
+      "original_fame_log1p": 0.9406491757061954,
+      "original_median_daily_views": 1.5616438356164384,
+      "annual_views": {
+        "2022": 524,
+        "2023": 570,
+        "2024": 607
+      },
+      "current_title": "Francisco Rosario",
+      "historical_titles": [
+        "Francisco Rosario"
+      ],
+      "pageid": 5483974,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q5483904.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q5483904",
+      "pair_id": "baseball|original_735|2",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q5483904/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q5483904/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q5366654",
+      "qid": "Q5366654",
+      "name": "Elmer Riddle",
+      "sport": "baseball",
+      "fame_stratum": "Q1",
+      "fame_log1p": 1.0958688027223589,
+      "median_daily_views": 1.9917808219178081,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1387759641",
+      "official_source_url": "https://www.mlb.com/player/121187",
+      "source_status": "official_mlb_debut_verified",
+      "screen_order_key": "0e0b2bbc50d181a3574b2c94337a2b1c42ff8949dcf4ba4395662f6e86b67149",
+      "final_draw_key": "95256112b4a1381ed9dee30fc8113faf5d63bd1618f0fd5a3942b2b1f8416697",
+      "original_fame_stratum": "Q1",
+      "original_fame_log1p": 1.0958688027223589,
+      "original_median_daily_views": 1.9917808219178081,
+      "annual_views": {
+        "2022": 783,
+        "2023": 727,
+        "2024": 691
+      },
+      "current_title": "Elmer Riddle",
+      "historical_titles": [
+        "Elmer Riddle"
+      ],
+      "pageid": 9220895,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q5366654.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q5366654",
+      "pair_id": "baseball|original_735|3",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q5366654/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q5366654/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q6267668",
+      "qid": "Q6267668",
+      "name": "Johnny Schmitz",
+      "sport": "baseball",
+      "fame_stratum": "Q1",
+      "fame_log1p": 1.5170822677986624,
+      "median_daily_views": 3.558904109589041,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1387759268",
+      "official_source_url": "https://www.mlb.com/player/121841",
+      "source_status": "official_mlb_debut_verified",
+      "screen_order_key": "84460e65290c99bcccdf1a2bcbe9128938529589dad4b5f0fa45913cc28e61a8",
+      "final_draw_key": "b9f45881c7f372548efb461b47d7c19f646eb5fd3a7bd8be56e49a56762a43cc",
+      "original_fame_stratum": "Q1",
+      "original_fame_log1p": 1.5170822677986624,
+      "original_median_daily_views": 3.558904109589041,
+      "annual_views": {
+        "2022": 1299,
+        "2023": 1271,
+        "2024": 1394
+      },
+      "current_title": "Johnny Schmitz",
+      "historical_titles": [
+        "Johnny Schmitz"
+      ],
+      "pageid": 9150012,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q6267668.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q6267668",
+      "pair_id": "baseball|original_735|4",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q6267668/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q6267668/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q8073510",
+      "qid": "Q8073510",
+      "name": "Zoilo Versalles",
+      "sport": "baseball",
+      "fame_stratum": "Q4",
+      "fame_log1p": 3.925682710077111,
+      "median_daily_views": 49.68767123287671,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1387695637",
+      "official_source_url": "https://www.mlb.com/player/123713",
+      "source_status": "official_mlb_debut_verified",
+      "screen_order_key": "3816d2b9cfbfc1cded5f7cdc1b0ffe308c3d5a620e9867d4a2b604cd691c4e38",
+      "final_draw_key": "16e5bd4d493833e5722599ea8e2ba1ce1a5295e246f200544f9eaf4f2369974e",
+      "original_fame_stratum": "Q4",
+      "original_fame_log1p": 3.925682710077111,
+      "original_median_daily_views": 49.68767123287671,
+      "annual_views": {
+        "2022": 18136,
+        "2023": 20493,
+        "2024": 15168
+      },
+      "current_title": "Zoilo Versalles",
+      "historical_titles": [
+        "Zoilo Versalles"
+      ],
+      "pageid": 2343502,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q8073510.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q8073510",
+      "pair_id": "baseball|original_735|1",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q8073510/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q8073510/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q382303",
+      "qid": "Q382303",
+      "name": "Mariano Rivera",
+      "sport": "baseball",
+      "fame_stratum": "Q4",
+      "fame_log1p": 7.084394052640594,
+      "median_daily_views": 1192.2,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1389464221",
+      "official_source_url": "https://www.mlb.com/player/121250",
+      "source_status": "official_mlb_debut_verified",
+      "screen_order_key": "9f1ae91ddf3345019ed44b13e3b4843926f104c6a388ecb47aab0ac79779d98a",
+      "final_draw_key": "352f3f5dfb03889804fdd33f77322a99641d79c83abf393bfda84f4fa8cbeaf6",
+      "original_fame_stratum": "Q4",
+      "original_fame_log1p": 7.084394052640594,
+      "original_median_daily_views": 1192.2,
+      "annual_views": {
+        "2022": 435153,
+        "2023": 382678,
+        "2024": 473672
+      },
+      "current_title": "Mariano Rivera",
+      "historical_titles": [
+        "Mariano Rivera"
+      ],
+      "pageid": 341814,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q382303.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q382303",
+      "pair_id": "baseball|original_735|2",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q382303/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q382303/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q1074704",
+      "qid": "Q1074704",
+      "name": "Asdrúbal Cabrera",
+      "sport": "baseball",
+      "fame_stratum": "Q4",
+      "fame_log1p": 4.696337299492242,
+      "median_daily_views": 108.54520547945205,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1392768178",
+      "official_source_url": "https://www.mlb.com/player/452678",
+      "source_status": "official_mlb_debut_verified",
+      "screen_order_key": "8709d0158e5dcf1be723ec801cf3950bfd838b7420e4f37290d3ebc3e2e9e304",
+      "final_draw_key": "4b155cee8cbc1ff2d8fb36d4ceb95b265cc79b597fdf96aed6bc6a5c751bb327",
+      "original_fame_stratum": "Q4",
+      "original_fame_log1p": 4.696337299492242,
+      "original_median_daily_views": 108.54520547945205,
+      "annual_views": {
+        "2022": 47786,
+        "2023": 39619,
+        "2024": 32524
+      },
+      "current_title": "Asdrúbal Cabrera",
+      "historical_titles": [
+        "Asdrúbal Cabrera"
+      ],
+      "pageid": 7757562,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q1074704.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q1074704",
+      "pair_id": "baseball|original_735|3",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q1074704/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q1074704/select_2.json"
+      }
+    },
+    {
+      "person_id": "Q5230338",
+      "qid": "Q5230338",
+      "name": "Davey Lopes",
+      "sport": "baseball",
+      "fame_stratum": "Q4",
+      "fame_log1p": 4.864798470636708,
+      "median_daily_views": 128.6448087431694,
+      "wikipedia_source_url": "https://en.wikipedia.org/w/index.php?oldid=1387691916",
+      "official_source_url": "https://www.mlb.com/player/117912",
+      "source_status": "official_mlb_debut_verified",
+      "screen_order_key": "150fdeb9e482e934e042a046c0934914a49ac5b7c49d5bd56980cb9c93fede01",
+      "final_draw_key": "4d6be9da212b5e59cede8fdd3221546fa267cbfa1fae43362fbf7382204a8370",
+      "original_fame_stratum": "Q4",
+      "original_fame_log1p": 4.864798470636708,
+      "original_median_daily_views": 128.6448087431694,
+      "annual_views": {
+        "2022": 41185,
+        "2023": 49125,
+        "2024": 47084
+      },
+      "current_title": "Davey Lopes",
+      "historical_titles": [
+        "Davey Lopes"
+      ],
+      "pageid": 1788105,
+      "title_audit_status": "resolved",
+      "title_audit_path": "data/factual_recall/supplement-title-audit-v2/people/Q5230338.json",
+      "source_cohort": "original_735",
+      "passed": true,
+      "correct_count": 2,
+      "new_model_answers": 0,
+      "proposal_source": "retained_frozen_v2",
+      "proposal_status": "awaiting_user_review",
+      "id": "Q5230338",
+      "pair_id": "baseball|original_735|4",
+      "selection_references": {
+        "select_1": "published/inputs/reference-selection/Q5230338/select_1.json",
+        "select_2": "published/inputs/reference-selection/Q5230338/select_2.json"
+      }
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "basketball|original_735|1",
+      "sport": "basketball",
+      "source_cohort": "original_735",
+      "low_id": "Q3930438",
+      "high_id": "Q554624"
+    },
+    {
+      "pair_id": "basketball|original_735|2",
+      "sport": "basketball",
+      "source_cohort": "original_735",
+      "low_id": "Q716638",
+      "high_id": "Q928950"
+    },
+    {
+      "pair_id": "basketball|original_735|3",
+      "sport": "basketball",
+      "source_cohort": "original_735",
+      "low_id": "Q3805717",
+      "high_id": "Q322063"
+    },
+    {
+      "pair_id": "basketball|new_source_cohort_2|1",
+      "sport": "basketball",
+      "source_cohort": "new_source_cohort_2",
+      "low_id": "Q1463211",
+      "high_id": "Q965688"
+    },
+    {
+      "pair_id": "baseball|original_735|1",
+      "sport": "baseball",
+      "source_cohort": "original_735",
+      "low_id": "Q3082758",
+      "high_id": "Q8073510"
+    },
+    {
+      "pair_id": "baseball|original_735|2",
+      "sport": "baseball",
+      "source_cohort": "original_735",
+      "low_id": "Q5483904",
+      "high_id": "Q382303"
+    },
+    {
+      "pair_id": "baseball|original_735|3",
+      "sport": "baseball",
+      "source_cohort": "original_735",
+      "low_id": "Q5366654",
+      "high_id": "Q1074704"
+    },
+    {
+      "pair_id": "baseball|original_735|4",
+      "sport": "baseball",
+      "source_cohort": "original_735",
+      "low_id": "Q6267668",
+      "high_id": "Q5230338"
+    }
+  ],
+  "publication_note": "Same 16 people/order/pairs; only selection-reference paths changed for distribution."
+}

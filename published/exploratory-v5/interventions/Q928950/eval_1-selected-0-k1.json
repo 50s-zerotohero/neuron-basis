@@ -1,0 +1,131 @@
+{
+  "signature": {
+    "dataset_sha256": "bb4a70eb2006de2247421e137dc1d7c3071f6ba62aaa23a1492ce0950acd26d5",
+    "protocol_sha256": "7ed36ec7624e711efbfb34fd0c48c8978b00a3e27cab28088c252df185e1ce8f",
+    "scorer_sha256": "49e2a228f186678c203079b1325aa2d43f2ec5e73411e5453d8b5947e4da290c",
+    "runner_sha256": "bfa4460769c6f1b0be6ccfaf25599eb708b0f3373759fe45b3542e6e61fb18d8",
+    "score_backend_sha256": "c009082ab406352f95585117795ca26d269ee72ad2ffea5648de4e5049d3b80e",
+    "model_backend_sha256": "a8c163c8990c4ba5a53b03e9f3f9eec4b06bdbe4847ee179ce4290c24af1ca6b",
+    "baseline_backend_sha256": "82c88bcb30089099ea220e235cd93c564efb40841ca940c3eaafd49828b32a91"
+  },
+  "key": "Q928950|eval_1|selected|0|1",
+  "person_id": "Q928950",
+  "template_id": "eval_1",
+  "split": "evaluation",
+  "mode": "zero",
+  "selection": "selected",
+  "repeat": 0,
+  "k": 1,
+  "nodes": [
+    {
+      "layer": 9,
+      "neuron": 1339
+    }
+  ],
+  "baseline": {
+    "canonical": -0.592248797416687,
+    "alias_logmass": -0.5740988254547119,
+    "margin": 0.8117496967315674,
+    "alias_probability": 0.5632121926705764,
+    "label_logmasses": {
+      "basketball": -0.5740988254547119,
+      "baseball": -2.199099063873291,
+      "tennis": -5.056471824645996,
+      "golf": -5.185609817504883,
+      "ice_hockey": -3.448885440826416,
+      "other_football": -2.426100015640259,
+      "volleyball": -4.950189113616943
+    },
+    "event_logprobs": [
+      -0.592248797416687,
+      -4.592248916625977,
+      -2.2172489166259766,
+      -6.217248916625977,
+      -5.092248916625977,
+      -8.404748916625977,
+      -5.217248916625977,
+      -8.654748916625977,
+      -5.779748916625977,
+      -9.904748916625977,
+      -3.592808723449707,
+      -6.793957710266113,
+      -15.71782398223877,
+      -18.04397201538086,
+      -2.9672489166259766,
+      -6.717248916625977,
+      -3.3422489166259766,
+      -7.904748916625977,
+      -4.967248916625977,
+      -9.02975082397461
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "after": {
+    "canonical": -0.9798178672790527,
+    "alias_logmass": -0.9579655528068542,
+    "margin": 0.11818724870681763,
+    "alias_probability": 0.3836726542620074,
+    "label_logmasses": {
+      "basketball": -0.9579655528068542,
+      "baseball": -1.8342759609222412,
+      "tennis": -4.691776275634766,
+      "golf": -4.82117223739624,
+      "ice_hockey": -3.3044729232788086,
+      "other_football": -2.134810209274292,
+      "volleyball": -4.714747905731201
+    },
+    "event_logprobs": [
+      -0.9798178672790527,
+      -4.792317867279053,
+      -1.8548178672790527,
+      -5.729817867279053,
+      -4.729817867279053,
+      -7.979817867279053,
+      -4.854817867279053,
+      -8.229818344116211,
+      -5.417317867279053,
+      -9.479818344116211,
+      -3.4803695678710938,
+      -6.566315174102783,
+      -15.855388641357422,
+      -17.878833770751953,
+      -2.7298178672790527,
+      -6.417317867279053,
+      -2.9798178672790527,
+      -7.417317867279053,
+      -4.729817867279053,
+      -8.917320251464844
+    ],
+    "restricted_prediction": "basketball"
+  },
+  "deltas": {
+    "canonical": -0.3875690698623657,
+    "alias_logmass": -0.38386672735214233,
+    "margin": -0.6935624480247498
+  },
+  "generation": " basketball. Given the fact, what is the most likely reason",
+  "generation_details": {
+    "text": " basketball. Given the fact, what is the most likely reason",
+    "token_ids": [
+      19240,
+      13,
+      16246,
+      279,
+      2097,
+      11,
+      1128,
+      374,
+      279,
+      1429,
+      4363,
+      2874
+    ],
+    "new_tokens": 12,
+    "ended_with_eos": false,
+    "hit_max_new_tokens": true
+  },
+  "generated_label": "basketball",
+  "correct": true,
+  "baseline_correct": true,
+  "restoration_error": 0.0
+}

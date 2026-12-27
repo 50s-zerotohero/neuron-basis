@@ -1,0 +1,5 @@
+﻿k,inputs,selected_correct,selected_label_changed,selected_correct_to_wrong,selected_wrong_to_correct,random_correct_mean_per_32,random_label_changes_mean
+1,32,21,8,7,0,28,0
+5,32,22,7,6,0,28,0
+20,32,18,11,10,0,28,0
+100,32,12,18,16,0,28,0

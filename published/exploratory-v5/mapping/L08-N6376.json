@@ -1,0 +1,448 @@
+{
+  "layer": 8,
+  "neuron": 6376,
+  "catalog_revision": "cb7aed652361fe603240f12de6110302879263d0",
+  "evidence": {
+    "labels": [
+      {
+        "layer": 8,
+        "neuron": 6376,
+        "pole": 1,
+        "fires": "competitive sports and tournaments (playing, tournament, 竞技, 比赛)",
+        "fires_conf": 0.800000011920929,
+        "writes": "tech/geopolitics (Huawei, Brexit, WhatsApp, EU, Xiaomi)",
+        "writes_conf": 0.30000001192092896,
+        "labelled_on": "qwen3-4b"
+      },
+      {
+        "layer": 8,
+        "neuron": 6376,
+        "pole": -1,
+        "fires": "baseball and sports terms (pitcher, inning, fastball, outfield)",
+        "fires_conf": 0.8999999761581421,
+        "writes": "baseball and sports (baseball, pitcher, MLB, softball, golf)",
+        "writes_conf": 0.8999999761581421,
+        "labelled_on": "qwen3-4b"
+      }
+    ],
+    "reads": [
+      {
+        "layer": 8,
+        "neuron": 6376,
+        "pole": 1,
+        "write_R_str": " Huawei | 跨境 | awei | 狠 | .eu |  ceasefire | ToDevice | 摄像头",
+        "write_S_str": "ptions | olic | GENCY | uges |  rec |  Capac | 毛 |  slashed",
+        "read_R_str": "playing | 棋 | ournament | 弈 | 胜利 | 乒乓 | 竞技 | 游戏",
+        "read_S_str": "角逐 | eree |  attacking | 中国队 | 品格 |  batting | 战绩 | 的性格"
+      },
+      {
+        "layer": 8,
+        "neuron": 6376,
+        "pole": -1,
+        "write_R_str": " baseball |  Baseball |  softball |  batting |  pitcher |  Phillies | 打球 |  inning",
+        "write_S_str": "ERA | 职业 | 年第 | 峡谷 | dex |  MLB | 办好 | 报记者",
+        "read_R_str": " Baseball |  baseball | 球员 |  pitcher |  infield | 球迷 |  inning |  innings",
+        "read_S_str": " innings |  pitchers |  baseball |  pitching |  MLB |  Baseball |  Phillies |  pitcher"
+      }
+    ]
+  },
+  "catalog_url": "https://neuron-lens.com/qwen3-4b/L8/mlp6376",
+  "catalog_weight_revision_unknown": true,
+  "jlens": {
+    "analysis_id": "exploratory-v5-mapping",
+    "layer": 8,
+    "neuron": 6376,
+    "output_norm": 1.166377067565918,
+    "lens": {
+      "repository": "neuronpedia/jacobian-lens",
+      "revision": "725c0b375bb3b5a8b3a2883744c59ab34bd7145a",
+      "filename": "qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "url": "https://huggingface.co/neuronpedia/jacobian-lens/blob/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt",
+      "reference_url": "https://github.com/anthropics/jacobian-lens/tree/581d398613e5602a5af361e1c34d3a92ea82ba8e",
+      "n_prompts": 479,
+      "d_model": 2560,
+      "source_layers": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "final_layer_identity": 35,
+      "model": "Qwen/Qwen3-4B",
+      "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "compatibility": "model ID/shape matched; fit metadata does not record the exact model weight revision",
+      "layer_location": "block output, before final model norm",
+      "attribution": "Anthropic J-lens reference method; Qwen3-4B fit published by Neuronpedia",
+      "license": "Apache-2.0 (see fit config and reference repository)"
+    },
+    "positive": [
+      {
+        "id": 112534,
+        "text": "叙利亚",
+        "cosine": 0.05348985269665718
+      },
+      {
+        "id": 104095,
+        "text": "新能源",
+        "cosine": 0.04685211926698685
+      },
+      {
+        "id": 100963,
+        "text": "狠",
+        "cosine": 0.0465627945959568
+      },
+      {
+        "id": 103670,
+        "text": "匈",
+        "cosine": 0.046325474977493286
+      },
+      {
+        "id": 103050,
+        "text": "跨境",
+        "cosine": 0.046129681169986725
+      },
+      {
+        "id": 115598,
+        "text": "伊斯兰",
+        "cosine": 0.04557634890079498
+      },
+      {
+        "id": 104397,
+        "text": "应对",
+        "cosine": 0.04482695087790489
+      },
+      {
+        "id": 102552,
+        "text": "充电",
+        "cosine": 0.04423880949616432
+      },
+      {
+        "id": 105905,
+        "text": "暴力",
+        "cosine": 0.043691251426935196
+      },
+      {
+        "id": 111458,
+        "text": "储能",
+        "cosine": 0.0423143170773983
+      },
+      {
+        "id": 67686,
+        "text": "Putin",
+        "cosine": 0.04153066501021385
+      },
+      {
+        "id": 108781,
+        "text": "以色列",
+        "cosine": 0.04149261489510536
+      },
+      {
+        "id": 100058,
+        "text": "液",
+        "cosine": 0.04147839918732643
+      },
+      {
+        "id": 110149,
+        "text": "脆弱",
+        "cosine": 0.04123343154788017
+      },
+      {
+        "id": 106127,
+        "text": "欧盟",
+        "cosine": 0.041167475283145905
+      },
+      {
+        "id": 104729,
+        "text": "武器",
+        "cosine": 0.04108548164367676
+      },
+      {
+        "id": 118883,
+        "text": "难民",
+        "cosine": 0.04100494086742401
+      },
+      {
+        "id": 106904,
+        "text": "恐惧",
+        "cosine": 0.0408855676651001
+      },
+      {
+        "id": 97860,
+        "text": " Raqqa",
+        "cosine": 0.040762584656476974
+      },
+      {
+        "id": 100365,
+        "text": "体系",
+        "cosine": 0.0406685471534729
+      }
+    ],
+    "negative": [
+      {
+        "id": 37158,
+        "text": " Baseball",
+        "cosine": 0.05701231211423874
+      },
+      {
+        "id": 19507,
+        "text": " baseball",
+        "cosine": 0.048400163650512695
+      },
+      {
+        "id": 40117,
+        "text": " MLB",
+        "cosine": 0.04698869213461876
+      },
+      {
+        "id": 50810,
+        "text": " batting",
+        "cosine": 0.042535219341516495
+      },
+      {
+        "id": 50043,
+        "text": " Cubs",
+        "cosine": 0.04131089150905609
+      },
+      {
+        "id": 44283,
+        "text": " Yankees",
+        "cosine": 0.04118731617927551
+      },
+      {
+        "id": 79260,
+        "text": " Orioles",
+        "cosine": 0.0391370914876461
+      },
+      {
+        "id": 85649,
+        "text": " Speedway",
+        "cosine": 0.03900527581572533
+      },
+      {
+        "id": 69731,
+        "text": " Athletics",
+        "cosine": 0.03860544413328171
+      },
+      {
+        "id": 46441,
+        "text": " pitching",
+        "cosine": 0.038579680025577545
+      },
+      {
+        "id": 95268,
+        "text": " softball",
+        "cosine": 0.038343414664268494
+      },
+      {
+        "id": 82986,
+        "text": " Phillies",
+        "cosine": 0.0374554842710495
+      },
+      {
+        "id": 58196,
+        "text": " bowling",
+        "cosine": 0.03742546588182449
+      },
+      {
+        "id": 115772,
+        "text": "锦标",
+        "cosine": 0.03680359199643135
+      },
+      {
+        "id": 116576,
+        "text": "老字号",
+        "cosine": 0.03669331222772598
+      },
+      {
+        "id": 35000,
+        "text": " innings",
+        "cosine": 0.03650802746415138
+      },
+      {
+        "id": 20623,
+        "text": " Alabama",
+        "cosine": 0.036428168416023254
+      },
+      {
+        "id": 40970,
+        "text": " pitcher",
+        "cosine": 0.03619362786412239
+      },
+      {
+        "id": 117152,
+        "text": "白糖",
+        "cosine": 0.03539498150348663
+      },
+      {
+        "id": 45034,
+        "text": " Louisville",
+        "cosine": 0.03490733727812767
+      }
+    ],
+    "metric": "cosine(signed down-projection column, token row of (unembedding * final-norm gain) @ J_l)",
+    "context": "fixed output direction; independent of prompt activation magnitude"
+  },
+  "observations": [
+    {
+      "person_id": "Q5483904",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -3.28125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q5483904",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -4.15625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q5483904",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -4.15625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q5483904",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -3.28125,
+      "pole": -1
+    },
+    {
+      "person_id": "Q382303",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -5.46875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q382303",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -5.9375,
+      "pole": -1
+    },
+    {
+      "person_id": "Q382303",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -5.1875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q382303",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -5.46875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q1074704",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -1.5625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q1074704",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -1.71875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q1074704",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -2.296875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q1074704",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 2,
+      "activation": -1.5625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q5230338",
+      "template_id": "select_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -3.921875,
+      "pole": -1
+    },
+    {
+      "person_id": "Q5230338",
+      "template_id": "select_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -4.40625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q5230338",
+      "template_id": "eval_1",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -3.625,
+      "pole": -1
+    },
+    {
+      "person_id": "Q5230338",
+      "template_id": "eval_2",
+      "selection": "selected",
+      "rank": 1,
+      "activation": -3.921875,
+      "pole": -1
+    }
+  ],
+  "publication_note": "Activation-context excerpts omitted; labels, readouts and observations retained.",
+  "original_card_sha256": "2c03d9d02a7f4453a7d96a98972f5960859d27aa27c57f5df7375736e9b0b54c"
+}
