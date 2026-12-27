@@ -1,70 +1,70 @@
-# 固定8組・16人の探索的ニューロン介入実験
+# Exploratory neuron interventions: eight fixed pairs, 16 athletes
 
-公開準備用の軽量版。実測値は原本と同一。全層テンソル、外部カタログ全体、固定アーカイブは配布に含めず、照合カードから発火文脈の抜粋を省略した。原本での検証結果と、この配布版で可能な再集計は区別する。
+This is an English rendering of the fixed v5 report for the lightweight distribution. Measured values are unchanged. Full-layer tensors, complete external catalogs, and frozen archives are not bundled, and activation-context excerpts were removed from interpretation cards. Validation performed on the original archive is distinguished from reaggregation possible with this distribution.
 
-固定済みの8組を使用し、評価失敗者の除外・補充を行わず全16人を解析した。S1/S2で候補を抽出し、未使用だったE1/E2で介入効果を評価した。20組の群比較ではなく、2競技・回答で選別された標本での探索実験である。
+All 16 athletes in the eight fixed pairs were analyzed, without excluding or replacing anyone after evaluation failures. Candidates were selected using S1/S2, and intervention effects were measured on previously unused E1/E2 prompts. This is an exploratory study of a response-selected sample across two sports, rather than the planned 20-pair group comparison.
 
-[全64基準値](../published/exploratory-v5/baseline64.csv) ／ [人物別効果](../published/exploratory-v5/effects-by-person.csv) ／ [組別効果](../published/exploratory-v5/effects-by-pair.csv) ／ [全介入条件](../published/exploratory-v5/intervention-conditions.csv) ／ [Neuron Lens照合](../published/exploratory-v5/neuron-lens-mapping.csv)
+[All 64 baseline records](../published/exploratory-v5/baseline64.csv) / [Per-person effects](../published/exploratory-v5/effects-by-person.csv) / [Per-pair effects](../published/exploratory-v5/effects-by-pair.csv) / [All intervention conditions](../published/exploratory-v5/intervention-conditions.csv) / [Neuron Lens mapping](../published/exploratory-v5/neuron-lens-mapping.csv)
 
-## 介入前の評価と検証
+## Baseline evaluation and checks
 
-E1/E2の正答は **28/32回答**。評価結果にかかわらず16人全員を維持した。
+E1/E2 accuracy was **28/32 answers**. All 16 athletes were retained regardless of evaluation performance.
 
-|層|E1/E2正答|人物数|
+| Popularity stratum | Correct E1/E2 answers | Athletes |
 |---|---:|---:|
-|Q1|13/16|8|
-|Q4|15/16|8|
+| Q1 | 13/16 | 8 |
+| Q4 | 15/16 | 8 |
 
-介入は544条件。内訳は上位集合128、同層ランダム384、恒等sham32。復元誤差の最大値は0で、全条件が1e-5以内。恒等shamのスコア差は許容差内で、生成トークンは全て完全一致した。
+There were 544 intervention conditions: 128 selected-candidate conditions, 384 layer-matched random conditions, and 32 identity shams. The maximum restoration error was zero, within the 1e-5 tolerance in every condition. Identity-sham score differences were within tolerance, and generated tokens matched exactly.
 
-## 介入効果
+## Intervention effects
 
-主指標は「上位集合をゼロ化した正解表記集合のlog確率低下 − 同層・同数のランダム3集合による低下の平均」。正なら上位集合の方が正解の確率を大きく下げた。負値や逆効果もそのまま残す。各人でE1/E2を平均してから群の記述平均を計算し、書式やランダム集合を独立人数へ数えない。
+The primary metric is the decrease in correct-answer alias-set log probability after zeroing selected candidates, minus the mean decrease from three layer- and count-matched random sets. Positive values indicate a larger decrease for selected candidates. Negative values and effects in the opposite direction are retained. E1/E2 effects are averaged within each person before computing descriptive group means. Prompt templates and random sets are not counted as additional independent people.
 
-|k|Q1：上位低下|Q1：ランダム低下|Q1：差分効果|Q4：上位低下|Q4：ランダム低下|Q4：差分効果|
+| k | Q1: selected decrease | Q1: random decrease | Q1: excess effect | Q4: selected decrease | Q4: random decrease | Q4: excess effect |
 |---:|---:|---:|---:|---:|---:|---:|
-|1|0.1489|0.0193|0.1296|0.8519|-0.0045|0.8564|
-|5|0.3995|0.0224|0.3772|1.2518|-0.0025|1.2542|
-|20|0.5278|0.0042|0.5236|1.3616|-0.0047|1.3663|
-|100|0.8871|0.0025|0.8846|1.2176|0.0073|1.2103|
+| 1 | 0.1489 | 0.0193 | 0.1296 | 0.8519 | -0.0045 | 0.8564 |
+| 5 | 0.3995 | 0.0224 | 0.3772 | 1.2518 | -0.0025 | 1.2542 |
+| 20 | 0.5278 | 0.0042 | 0.5236 | 1.3616 | -0.0047 | 1.3663 |
+| 100 | 0.8871 | 0.0025 | 0.8846 | 1.2176 | 0.0073 | 1.2103 |
 
-単位はnats。小標本の記述値であり、有意差や母集団効果として提示しない。
+Units are nats. These are descriptive values from a small sample, not claims of statistical significance or population effects.
 
-![差分効果と8組の個別差](../published/exploratory-v5/figures/primary-effects.png)
+![Excess effects and individual differences across eight matched pairs](../published/exploratory-v5/figures/primary-effects.png)
 
-## 回答自体は変わったか
+## Did the generated answers change?
 
-|k|上位集合後の正答/32|正答→非正答|非正答→正答|競技ラベル変化|ランダム後の正答数平均/32|
+| k | Correct after selected ablation /32 | Correct → incorrect | Incorrect → correct | Sport-label changes | Mean correct after random ablation /32 |
 |---:|---:|---:|---:|---:|---:|
-|1|21/32|7|0|8|28.00|
-|5|22/32|6|0|7|28.00|
-|20|18/32|10|0|11|28.00|
-|100|12/32|16|0|18|28.00|
+| 1 | 21/32 | 7 | 0 | 8 | 28.00 |
+| 5 | 22/32 | 6 | 0 | 7 | 28.00 |
+| 20 | 18/32 | 10 | 0 | 11 | 28.00 |
+| 100 | 12/32 | 16 | 0 | 18 | 28.00 |
 
-log確率の変化、競技ラベルの変化、説明文だけの変化を区別した。ランダム条件にも同じ生成・採点を行った。
+Log-probability changes, sport-label changes, and changes confined to explanatory text were distinguished. Random conditions used the same generation and scoring procedure.
 
-## 知名度と局在・分散についての評価
+## Popularity, localization, and distributed representations
 
-少数ニューロンへの介入で、未使用書式の正解確率と生成競技が変わった。候補抽出が出力への寄与を持つ単位を拾えていることを支持する。ただし、本人の知識がそこに保存されていることや、知名度による表現形式の違いまでを確定する結果ではない。
+Ablating a small number of neurons changed correct-answer probabilities and generated sports on held-out prompt templates. This supports the candidate method's ability to identify units that contribute to output. It does not establish that a person's knowledge is stored in those units or that representation differs systematically with popularity.
 
-|k|高群の効果が大きい組|低群の効果が大きい組|
+| k | Pairs with larger high-popularity effects | Pairs with larger low-popularity effects |
 |---:|---:|---:|
-|1|5/8|3/8|
-|5|5/8|3/8|
-|20|6/8|2/8|
-|100|5/8|3/8|
+| 1 | 5/8 | 3/8 |
+| 5 | 5/8 | 3/8 |
+| 20 | 6/8 | 2/8 |
+| 100 | 5/8 | 3/8 |
 
-上位1個の差分効果は平均で低群0.1296、高群0.8564 natsだったが、中央値は低群0.1550、高群0.2060 nats。高群の効果合計の約86%はWally SzczerbiakとDavey Lopesの2人が占めた。これは結果を見た後の感度確認で、2人を除いた別標本へ主解析を変更するものではない。
+For the top candidate, mean excess effects were 0.1296 nats in the low-popularity group and 0.8564 in the high-popularity group. Medians were 0.1550 and 0.2060, respectively. Wally Szczerbiak and Davey Lopes accounted for about 86% of the summed high-popularity effect. This was a post-hoc sensitivity check; the primary analysis was not replaced with a sample excluding them.
 
-評価時の正解表記確率の平均も低群0.249、高群0.838と異なる。高確率ではlog確率が飽和するため、同じスコア低下量が同じ内部変化を意味するとは限らない。[競技間marginの副指標](../published/exploratory-v5/secondary-margin-effects.csv)も保存したが、基準確率を対応させた比較や分散表現の直接検証は未実施。
+Mean baseline correct-alias probabilities also differed: 0.249 in the low-popularity group and 0.838 in the high-popularity group. Differences in baseline confidence and the bounded scale of log probability complicate comparisons: equal score changes need not imply equal internal changes. The [secondary contrastive-margin metric](../published/exploratory-v5/secondary-margin-effects.csv) is retained, but baseline-probability matching and direct tests of distributed representation were not performed.
 
-低群でも上位1個で正答から別競技へ変化した入力があり、高群でもDelonte WestやMariano Riveraの上位1個のlog確率効果は小さかった。また、上位5個の正答数は上位1個より1件多く、上位集合を増やした効果は単調ではない。局所一次近似による順位、非線形な相互作用、代替経路の影響があり得る。低群が一律に分散し、高群が一律に局在するという強い仮説は支持されない。
+Some low-popularity inputs changed from the correct sport to another sport after top-1 ablation. Conversely, the top-1 log-probability effects for high-popularity athletes such as Delonte West and Mariano Rivera were small. Top-5 ablation also yielded one more correct answer than top-1 ablation, so effects were not monotonic in set size. Rankings based on local first-order estimates, nonlinear interactions, and alternative pathways are possible explanations. A strong claim that low-popularity knowledge is uniformly distributed while high-popularity knowledge is uniformly localized is not supported.
 
-## 候補ニューロンとNeuron Lens
+## Candidate neurons and Neuron Lens
 
-上位3個と第1ランダム集合の3個を全員で照合し、重複を除く88ニューロンを保存した。以下は各人の最上位候補。層・ニューロン番号は0始まり。正負poleの説明を両方保存し、各書式の実際の活性符号も記録した。
+For every athlete, the top three candidates and three neurons from the first random control set were mapped, producing 88 unique neuron cards. The table shows each person's top candidate. Layer and neuron indices are zero-based. Descriptions for both positive and negative poles were retained, along with the observed activation sign for each template.
 
-|人物|層|top1|活性pole|k=1差分効果|fires|writes|対応poleのJ-Lens上位語|
+| Athlete | Popularity stratum | Top candidate | Activation pole | k=1 excess effect | Fires | Writes | Top J-Lens tokens for the observed pole |
 |---|---|---|---:|---:|---|---|---|
 |Rastko Cvetković|Q1|[L10:N1565](../published/exploratory-v5/mapping/L10-N1565.json)|1|0.2893|Slavic and Balkan country and language names (Croatian, Slovenia, Bosnia, Yugoslavia)|Slavic and Balkan countries and languages (Croatian, Serbian, Slovak, Bulgarian)|[' Croatian', ' Sloven', ' Serbian', ' Slovenia', ' Yugosl']|
 |Derrick Zimmerman|Q1|[L4:N1719](../published/exploratory-v5/mapping/L04-N1719.json)|-1|0.2238|Surnames and first names of people, especially in celebrity or author contexts|Closing punctuation with quotes and line breaks (?", ？」, */⏎)|[" '&#", '企业提供', 'っぱ', '版权归', ' équipé']|
@@ -83,46 +83,46 @@ log確率の変化、競技ラベルの変化、説明文だけの変化を区�
 |Asdrúbal Cabrera|Q4|[L9:N1985](../published/exploratory-v5/mapping/L09-N1985.json)|-1|0.5327|baseball bases and base-running terms like second, hit, and singled|education, schools, and teachers|['秫', '理事', '民政', '蔗', ' Duffy']|
 |Davey Lopes|Q4|[L8:N6376](../published/exploratory-v5/mapping/L08-N6376.json)|-1|3.6159|baseball and sports terms (pitcher, inning, fastball, outfield)|baseball and sports (baseball, pitcher, MLB, softball, golf)|[' Baseball', ' baseball', ' MLB', ' batting', ' Cubs']|
 
-カタログ説明は自動生成された解釈資料で、役割の正解ラベルではない。J-Lensは固定出力方向の読み出しで、活性量や因果効果と同一視しない。照合と効果の関係の解釈は事後探索として扱う。
+Catalog descriptions are automatically generated interpretive evidence, not ground-truth role labels. J-Lens reads fixed output directions; it is not an activation magnitude or a causal-effect measurement. Relationships between descriptions and effects are treated as post-hoc exploration. Multilingual token strings in the table are model readouts and remain untranslated.
 
-Wally SzczerbiakとDelonte Westは同じL8:N1434を最上位に持ち、対応poleの説明・J-Lensはバスケットボールに整合した。Davey LopesとMariano Riveraも同じL8:N6376を最上位に持ち、実際に活性化した負poleの説明・J-Lensは野球に整合した。複数人で共有される競技特徴という解釈が可能で、人物固有ニューロンという解釈には追加検証が必要である。しかも同じ単位の除去でも人物間で効果が異なる。以下はその事後例であり、全結果はCSVに残した。
+Wally Szczerbiak and Delonte West shared L8:N1434 as their top candidate; the observed pole's descriptions and J-Lens readouts were consistent with basketball. Davey Lopes and Mariano Rivera shared L8:N6376; the observed negative pole's descriptions and readouts were consistent with baseball. These observations allow a shared sport-feature interpretation. A person-specific neuron interpretation requires further testing. Even ablation of the same unit had different effects across athletes. The following are post-hoc examples; the CSV retains all results.
 
-|人物・書式|未介入の競技|top1除去後の競技|正解表記確率：前→後|
+| Athlete and template | Baseline sport | Sport after top-1 ablation | Correct-alias probability: before → after |
 |---|---|---|---:|
-|Wally Szczerbiak・eval_2|basketball|baseball|0.8227 → 0.0154|
-|Delonte West・eval_2|basketball|basketball|0.9993 → 0.9984|
-|Davey Lopes・eval_1|baseball|golf|0.9330 → 0.0157|
-|Mariano Rivera・eval_1|baseball|baseball|0.9952 → 0.9979|
+| Wally Szczerbiak, eval_2 | basketball | baseball | 0.8227 → 0.0154 |
+| Delonte West, eval_2 | basketball | basketball | 0.9993 → 0.9984 |
+| Davey Lopes, eval_1 | baseball | golf | 0.9330 → 0.0157 |
+| Mariano Rivera, eval_1 | baseball | baseball | 0.9952 → 0.9979 |
 
-低群の候補には、地域・人名断片・句読点等の説明も見られた。説明との不一致だけで候補を除外せず、表層形の処理や一般的な読み出しへの寄与も代替説明として残す。
+Low-popularity candidates also had descriptions involving geography, name fragments, or punctuation. Candidates were not discarded because their descriptions were difficult to reconcile with the task. Surface-form processing and general readout contributions remain alternative explanations.
 
-![全16人の上位集合とランダム対照](../published/exploratory-v5/figures/individual-curves.png)
+![Selected-candidate and random-control curves for all 16 athletes](../published/exploratory-v5/figures/individual-curves.png)
 
-人物別図の縦軸は各パネルで異なる。小さい効果を大きく描く場合があるため、群間の大きさは共通軸の図と数値で比較する。
+Individual panels use different vertical scales. Small effects can therefore appear large. Compare group magnitudes using the shared-axis figure and numerical values.
 
-## 手法と限界
+## Methods and limitations
 
-- 対象は低8人・高8人、バスケットボール4組・野球4組。人数目標20組からの縮小を明示した探索実験。知名度が局在を引き起こすという因果効果や全競技への一般化は主張しない。
-- ニューロン選択はS1/S2の競技間log確率差M2のsigned activation×gradientのみ。E1/E2の正誤・勾配・介入効果、Lensの説明は選択に使わない。
-- 全36層のMLP post-gate/pre-down-projection活性とブロック出力残差を、4書式の全プロンプト位置で保存。介入位置は最後の人名トークンだけで、回答トークンは編集しない。
-- 上位1/5/20/100は同じ順位の入れ子集合。ランダム3集合は上位100個と重ならず、各kで層別個数が一致する。ただし活性量・出力ノルムまでは対応させていない。3反復は探索用で、校正された帰無分布ではない。
-- 低群と高群の基準確率・評価正答率が異なる場合、床効果や確信度の違いも効果差に影響し得る。今回の比較だけで単一ニューロンへの知識保存や低群の分散表現を証明しない。
-- 小さい効果には、介入位置・目的関数・冗長性・Attention等の別経路も関係し得る。上位100個で効果が小さいだけで分散表現と断定しない。
-- 通常名の同定は出典で確認したが、モデルが本人の記憶・名前からの推測・同競技の一般的特徴のどれを使ったかは未分離。別属性・別人物への交差介入は今回未実行。
-- Neuron LensとJ-LensはモデルID・形状が一致するが、参照カタログ・fitの厳密な重みrevisionは不明。座標対応と記述の妥当性にはこの制限が残る。
-- 活性符号・信頼度・各ニューロンの活性例やR/S-lensはJSON/CSVに保存した。説明の一致だけを因果証拠にせず、介入とランダム対照の差を合わせて読む。
+- The sample contains eight low-popularity and eight high-popularity athletes: four basketball pairs and four baseball pairs. This is explicitly a reduction from the 20-pair target. No causal effect of popularity or generalization across all sports is claimed.
+- Neurons were selected only by signed activation × gradient for the S1/S2 contrastive log-probability objective, M2. E1/E2 correctness, gradients, intervention effects, and Lens descriptions were not used for selection.
+- MLP post-gate/pre-down-projection activations and block-output residuals were saved across all 36 layers and every prompt position for four templates. Interventions edited only the final name-token position, never answer tokens.
+- Top-1/5/20/100 sets are nested within one ranking. Three random sets exclude the top 100 candidates and match per-layer counts at each k. Activation magnitude and output norm were not matched. Three repeats are exploratory controls, not a calibrated null distribution.
+- Baseline-probability and evaluation-accuracy differences between groups can introduce floor effects and confidence-related differences. These comparisons do not prove single-neuron knowledge storage or distributed low-popularity representations.
+- Small effects may reflect intervention position, objective choice, redundancy, or alternative routes such as attention. A small top-100 effect alone does not demonstrate distributed representation.
+- Athlete identities were checked against sources, but the experiment does not distinguish recall of the individual from name-based inference or general sport features. Cross-interventions on other attributes or people were not run.
+- Neuron Lens and J-Lens match the model ID and dimensions, but the exact weight revisions of the reference catalog and fit are unknown. This limits confidence in coordinate correspondence and interpretation.
+- Activation signs, confidence, activation examples, and R/S-lens readouts were saved in the original JSON/CSV. Distributed cards omit context excerpts as documented above. Descriptive agreement alone is not causal evidence; interpret it alongside intervention effects and random controls.
 
-## 次に優先する実験案（未実行）
+## Proposed next experiments — not performed
 
-1. 基準の正解確率・marginを揃えた低高比較を副解析として設計し、元の全16人の主解析を保持する。今回の群差と確信度の違いを切り分ける。
-2. ランダム反復を増やし、活性量や出力方向ノルムも対応させた対照、平均値・resample介入を追加する。ゼロ化に特有の異常状態への依存を調べる。
-3. 共有されたL8:N1434・L8:N6376を別人物・別競技・別属性の問いへ交差介入し、人物知識と競技共通の読み出しを区別する。
-4. 人名の別表記・複数トークン位置・追加の未使用書式で再現性を検証する。追加候補や大標本化は現在の結果と分けて版管理する。
+1. Design a secondary low/high comparison matched on baseline correct-answer probability and margin, retaining the original 16-person primary analysis. This would help separate popularity differences from confidence differences.
+2. Increase random repeats; match activation magnitudes and output-direction norms; add mean and resample interventions. Test whether results depend on atypical states introduced by zeroing.
+3. Apply cross-interventions with shared units L8:N1434 and L8:N6376 to other athletes, sports, and attributes, distinguishing person knowledge from sport-level readout.
+4. Test alternate name spellings, multiple token positions, and additional held-out templates. Keep added candidates or larger samples versioned separately from these results.
 
-## 再現性と出典
+## Reproducibility and sources
 
-旧データと固定v2のハッシュ一致、全64基準値とテンソル、S1/S2だけからの再順位付け、ランダム層別個数、全介入条件、sham、復元を検証した。復元で別の人や重みへ置換せず、同じモデル・入力の未編集forwardを確認した。
+The original study checked historical data and frozen-v2 hashes, all 64 baseline records and tensors, reranking from S1/S2 alone, random per-layer counts, every intervention condition, shams, and restoration. Restoration was checked with an unedited forward pass using the same model and input, rather than substituting another person or weights. Tensor and archive checks describe validation of the original local study, not checks possible using the lightweight distribution alone.
 
-Neuron Lens: a9lim and treetown, with Claude、CC BY 4.0。[固定データセット](https://huggingface.co/datasets/stdlogits/neuron-lens-qwen3/tree/cb7aed652361fe603240f12de6110302879263d0)。J-Lens: NeuronpediaのQwen3-4B fit、AnthropicのJacobian Lens参照手法、Apache-2.0。
+Neuron Lens: a9lim and treetown, with Claude; CC BY 4.0. [Pinned dataset](https://huggingface.co/datasets/stdlogits/neuron-lens-qwen3/tree/cb7aed652361fe603240f12de6110302879263d0). J-Lens: Neuronpedia's Qwen3-4B fit and Anthropic's Jacobian Lens reference method; Apache-2.0 provenance.
 
-[検証JSON](../published/exploratory-v5/checks.json) ／ [集計JSON](../published/exploratory-v5/summary.json) ／ [実行プロトコル](../published/exploratory-v5/protocol.json) ／ [手順](REPRODUCIBILITY.md)
+[Checks JSON](../published/exploratory-v5/checks.json) / [Summary JSON](../published/exploratory-v5/summary.json) / [Protocol](../published/exploratory-v5/protocol.json) / [Reproduction guide](REPRODUCIBILITY.md)

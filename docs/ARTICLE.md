@@ -1,280 +1,290 @@
-# LLMのニューロンは読めるのか？Neuron Basisの研究を手元で確かめてみた
+# Can We Read LLM Neurons? Testing Ideas from Neuron Basis Research
 
-「この選手の競技は？」と聞くと、LLMは「野球です」と答えます。
+This is the English version of the [original Japanese Zenn draft](../articles/neuron-basis-recall.md). The original Japanese illustrations are retained, with English captions below. The [existing PDF](../exports/neuron-basis-recall.pdf) is in Japanese.
 
-では、その答えが出るまで、モデルの中では何が起きているのでしょうか。内部に「野球」と関係する部品を見つけて、その部品だけを止めたら、答えは変わるのでしょうか。
+Ask an LLM, "What sport does this athlete play?" and it may answer, "Baseball."
 
-以前から、LLMのニューロンを一つずつ調べる難しさが指摘されてきました。しかし最近は、**ニューロンが何に反応するかに加えて、計算に何を足しているかを見る**ことで、元のニューロンを直接調べる研究が進んでいます。
+What happens inside the model before that answer appears? Could we find a component related to baseball, temporarily turn it off, and change the answer?
 
-その一つが、Anthropicの[Returning to the neuron basis for interpretability, part 1](https://alignment.anthropic.com/2026/neuron-basis-theory/)です。
+Individual neurons have long been considered difficult to interpret. Recent work is revisiting them by asking **not only what makes a neuron activate, but also what it adds to the computation**.
 
-この研究を参考に、手元のQwen3-4Bで人物から競技を答える課題を調べました。この記事では、ニューロンの解析が見直されている背景と、実際に手を動かして確認できたことを紹介します。原研究の全実験を再現したものではなく、その考え方の一部を別モデル・別標本で確かめる小規模な追試です。
+One example is Anthropic's [Returning to the neuron basis for interpretability, part 1](https://alignment.anthropic.com/2026/neuron-basis-theory/).
 
-**先に結果を書くと、回答への推定寄与から選んだ候補1個を止めるだけで、正答数は28/32から21/32へ減りました。ランダム対照は28/32を維持し、同じ「野球関連」の候補でも人物によって頼り方が違いました。** 以下では、この部品をどう読み、どう確かめたのかをたどります。
+Inspired by that work, I investigated athlete-to-sport recall in a local Qwen3-4B model. This article explains why neuron-level analysis is being revisited and what I could test directly. This is a small investigation of some of the ideas using a different model and sample, not a reproduction of every experiment in the original research.
 
-## なぜ、ニューロンをそのまま見るのは難しかったのか
+**The main result: turning off just one candidate per athlete, selected by its estimated contribution to the answer, reduced correct responses from 28/32 to 21/32. Random controls stayed at 28/32. Even athletes sharing the same "baseball-related" candidate depended on it to different degrees.** The rest of the article explains how these components were interpreted and tested.
 
-ここでいうニューロンは、人間の脳細胞ではなく、ニューラルネットワークの中にある小さな計算単位です。この記事では、主にMLPという部品の中のニューロンを扱います。
+## Why were individual neurons difficult to interpret?
 
-もし一つのニューロンが野球の話だけで反応するなら、「野球に関係する部品だ」と考えられそうです。
+A neuron here is a small computational unit in a neural network, not a biological brain cell. This article focuses on neurons inside MLP blocks.
 
-ところが実際には、同じニューロンが、関係なさそうな複数の話題で反応することがあります。これが**多義性**の問題です。さらに、モデルは限られた次元に多数の特徴を重ねて表現している可能性があります。この重ね合わせは、superpositionと呼ばれます。[Toy Models of Superposition](https://transformer-circuits.pub/2022/toy_model/index.html)では、小さなモデルを使って、そのような表現が生まれる条件を調べています。
+If a neuron activated only during baseball discussions, calling it baseball-related would seem reasonable.
 
-こうなると、「光っているニューロンを見つけて名前を付ける」だけでは、仕組みを説明できません。
+But the same neuron can activate for several apparently unrelated topics. This is the problem of **polysemanticity**. A model may also represent many features using overlapping directions in a limited number of dimensions, a phenomenon called **superposition**. [Toy Models of Superposition](https://transformer-circuits.pub/2022/toy_model/index.html) investigates conditions that produce such representations in small models.
 
-そこで、ニューロンとは別の切り口でも内部を調べる方法が使われてきました。
+Simply finding a neuron that "lights up" and giving it a name is therefore insufficient to explain the mechanism.
 
-|方法|何をするのか|分かることの例|
+Researchers have also developed other ways to examine internal representations:
+
+| Method | What it does | Example question |
 |---|---|---|
-|Probe|中間層の数値から、ある情報を読み取る小さなモデルを学習する|その層から人物の競技を判別できるか|
-|SAE（疎なオートエンコーダ）|内部の活性を、少数ずつ働く多数の特徴に分けて表す|元のニューロンをまたいだ、解釈しやすい特徴があるか|
+| Probe | Trains a small model to read information from intermediate activations | Can an athlete's sport be decoded from this layer? |
+| Sparse autoencoder, or SAE | Represents activations using many features, with only a few active at a time | Are there interpretable features spanning multiple original neurons? |
 
-これらもLLMを理解するための有効な手法です。ただ、「情報を読み取れたこと」と「元モデルがその情報をどう使って回答したか」は別の問いです。SAEで見つけた特徴にも介入できますし、元のニューロンを調べる方法と組み合わせることもできます。
+These are useful tools for understanding LLMs. However, decoding information and explaining how the original model uses it to produce an answer are different questions. SAE features can also be intervened on, and these methods can complement analysis of original neurons.
 
-背景として、Probeは[Understanding intermediate layers using linear classifier probes](https://arxiv.org/abs/1610.01644)、SAEは[Towards Monosemanticity](https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning)が参考になります。これらの方法が、順番に登場して前の方法を置き換えた、という歴史ではありません。
+For background, see [Understanding intermediate layers using linear classifier probes](https://arxiv.org/abs/1610.01644) and [Towards Monosemanticity](https://www.anthropic.com/research/towards-monosemanticity-decomposing-language-models-with-dictionary-learning). This is not a sequence in which each method appeared and replaced its predecessor.
 
-## 中間層を「言葉」で読むLens
+## Reading intermediate representations with a lens
 
-モデル内部の状態は、大量の数値の並びです。そのまま眺めても、何を表しているのか分かりません。
+Internal states are large arrays of numbers. Looking at the numbers alone does not tell us what they represent.
 
-Lensは、その数値を、私たちが読める単語などに対応づける道具です。
+A lens maps these numerical states to something we can inspect, such as words.
 
-例えば、最終的には「8」とだけ答える問題でも、途中の状態から「クモ」に関係する表現を読み取れることがあります。「クモの脚は8本」という知識を使う途中段階が、回答には現れなくても内部に存在する、という見方です。
+For example, a model might ultimately answer only "8," while an intermediate representation contains information related to spiders. The idea is that knowledge about a spider's eight legs may be present during computation even when the word "spider" is absent from the final answer.
 
-Anthropicの[Verbalizable Representations Form a Global Workspace in Language Models](https://transformer-circuits.pub/2026/workspace/)では、クモの脚の数を問う課題などを使い、J-Lensで読み取った中間表現と、その介入効果を調べています。
+Anthropic's [Verbalizable Representations Form a Global Workspace in Language Models](https://transformer-circuits.pub/2026/workspace/) studies J-Lens readouts and interventions on intermediate representations, including questions about spider legs.
 
-J-Lensは、ある内部の方向が、後続の層を通じてどのトークンを出しやすくするかを近似します。「basketball」「NBA」などが並べば、バスケットボールに関係する方向かもしれない、と考えられます。
+J-Lens approximates which tokens an internal direction tends to promote through subsequent layers. A readout containing "basketball" and "NBA" suggests a possible basketball-related direction.
 
-これは、**回答として書かれなかった情報を調べる窓**になります。ただし、人間の頭の中をそのまま文章にしたような「完全な思考の字幕」ではありません。近似であり、読める情報にも限りがあります。
+This gives us **a way to inspect information that does not appear in the answer**. It is an approximation with limited coverage, rather than a complete transcript of a model's thoughts.
 
-そしてLensを、層全体の状態だけでなく、一つのニューロンが書き込む方向に向けることもできます。
+A lens can examine the direction written by one neuron as well as a layer's overall state.
 
-## 残差ストリームを「共有の作業メモ」として見る
+## The residual stream as a shared working note
 
-ニューロンが何を書き込むかを考える前に、書き込み先を見てみます。
+Before asking what a neuron writes, consider where it writes.
 
-LLMでは、**残差ストリーム（Residual Stream）**という内部の状態を、各層のAttentionとMLPが読み書きします。各トークン位置に用意された「共有の作業メモ」と考えると、イメージをつかみやすくなります。実体は文章のメモではなく、数値のベクトルです。
+Attention and MLP blocks read and update an internal state called the **residual stream**. A useful analogy is a shared working note at each token position. The actual state is a numerical vector, not a written document.
 
-![月に関係する特徴が共有の作業メモへ加わったり更新されたりする説明用の概念図](../images/neuron-basis-recall/residual-workspace-v2.png)
-*図1：残差ストリームを「共有の作業メモ」に見立てた概念図。「月→夜→三日月→宇宙」は説明用の連想であり、今回の人物―競技実験で確認した処理順や層の役割ではありません。*
+![Conceptual illustration of moon-related features being added to or updated in a shared working note](../images/neuron-basis-recall/residual-workspace-v2.png)
+*Figure 1. A conceptual analogy for the residual stream. The Japanese feature labels correspond to "moon," "style/format," "night," "crescent moon," and "space." The moon → night → crescent moon → space sequence is an illustrative association, not a measured processing order or layer assignment in the athlete–sport experiment.*
 
-図中の箱は、「月」や「文体・書式」に関係する特徴を表しています。層を通る間に、関連する手がかりが加わったり、既にある情報の強さが変わったりする、というイメージです。
+The boxes represent features related to concepts such as the moon or writing style. As processing proceeds, relevant cues may be added and the strengths of existing information may change.
 
-途中から「文体・書式」の箱を省いたのは、情報の選び直しを示すためです。完全な消去を実測した図でも、単語が独立した箱に保存されているという説明でもありません。
+The style/format box disappears partway through the illustration to suggest changes in which information is emphasized. It is not evidence of complete deletion or a claim that words occupy separate boxes.
 
-ここで「作業メモ」と呼ぶのは比喩で、人間の作業記憶と同じ仕組みだと主張しているわけではありません。
+The working-note analogy also does not imply that the model implements human working memory.
 
-では、誰がこのメモを更新するのでしょうか。大まかには、Attentionは**自分自身を含む、それまでの位置から情報を集める処理**、MLPは**その位置の文脈に応じて特徴を加えたり変えたりする処理**と考えられます。
+Who updates this note? Roughly, attention gathers information from the current and earlier positions, while an MLP adds or changes features according to the context at that position.
 
-Attention headが扱うのは、トークンそのものや、その日本語の意味を直接足し合わせたものではありません。各位置の内部表現を変換し、重みを付けて組み合わせます。一つのheadに一つの概念が対応するとも限りません。
+Attention heads transform internal representations, weight them, and combine them. They do not directly add token strings or their dictionary meanings, and one head need not correspond to one concept.
 
-AttentionとMLPがメモを更新する処理を層ごとに繰り返し、最後に、最終正規化とLM Headが内部表現を次のトークンの予測へ変換します。ここでいうLM Headは、情報を集めるAttention headとは別の部品です。基本構造は[Attention Is All You Need](https://arxiv.org/abs/1706.03762)などで説明されています。
+Attention and MLP updates repeat across layers. Final normalization and the LM head then convert the resulting representation into predictions for the next token. The LM head is distinct from an attention head. For background on the architecture, see [Attention Is All You Need](https://arxiv.org/abs/1706.03762).
 
-この全体像の中で、一つのMLPニューロンはどんな書き込みをしているのでしょうか。
+Within this picture, what does a single MLP neuron write?
 
-## 見直すポイントは「入力」と「出力」を分けること
+## Separate what activates a neuron from what it writes
 
-ニューロンの役割を考えるときには、二つの問いがあります。
+Two questions help clarify a neuron's role:
 
-- どんな文脈で、そのニューロンが働くのか。
-- 働いたとき、後続の計算へどんな情報を足すのか。
+- In what contexts does it activate?
+- When it activates, what does it add to the subsequent computation?
 
-前者だけを見ると、関係のなさそうな話題で反応するニューロンは解釈しにくく見えます。しかし、いろいろな文脈で働いていても、共通する情報を足している可能性があります。
+Looking only at the first question can make a neuron seem uninterpretable when it responds to unrelated topics. Yet it may contribute something shared across those contexts.
 
-下の図は、今回使ったQwen3のようなSwiGLU型MLPの構造です。
+The following diagram shows a SwiGLU-style MLP, as used in Qwen3.
 
-![GateとUpの成分ごとの積で活性を計算しDown Projectionで残差ストリームへ加算するSwiGLU型MLPの構造図](../images/neuron-basis-recall/swiglu-jlens-v2.png)
-*図2：SwiGLU型MLPの構造図。GateとUpの成分ごとの積から各ニューロンの活性が決まります。Down Projectionの1列が1ニューロンの出力ベクトルに対応します。点線のJ-Lensは解析用で、モデル本体の計算経路には含まれません。正規化などは省略しています。*
+![SwiGLU structure: elementwise gate/up multiplication determines activations, which down projection writes to the residual stream](../images/neuron-basis-recall/swiglu-jlens-v2.png)
+*Figure 2. A structural diagram of a SwiGLU MLP. Elementwise multiplication of gate and up components determines each neuron's activation. One column of the down-projection matrix corresponds to one neuron's output vector. The dashed J-Lens connection is an analysis tool, not part of the model's computation. Details such as normalization are omitted.*
 
-図の英語の名前を全て覚える必要はありません。ここで押さえたいのは、**入力から「どれくらい働くか」が決まり、その値を使ってメモへ書き込む**という流れです。
+The key point is simple: the input determines how strongly a neuron acts, and this value controls its contribution to the shared state.
 
-図2はMLP全体を描いています。Down Projectionは、多数のニューロンの寄与をまとめる行列です。その中の1列に注目すると、一つのニューロンが足すものは、次の形で表せます。
+Figure 2 depicts the whole MLP. Down projection is a matrix combining contributions from many neurons. Focusing on one column, a single neuron's contribution has the form
 
 $$
-\text{ニューロンの寄与} = a(x)\,\mathbf{w}
+\text{Neuron contribution} = a(x)\,\mathbf{w}
 $$
 
-難しい計算をする必要はありません。$a(x)$は「今の文脈で、どれくらい働くか」、$\mathbf{w}$は「どの方向へ書き込むか」を表します。
+Here, $a(x)$ describes how strongly the neuron acts in the current context, and $\mathbf{w}$ is its output direction.
 
-ベクトルは、ここでは「向きと大きさを持つ矢印」と考えてください。同じ矢印を、入力に応じて長くしたり短くしたり、反対向きにしたりするイメージです。
+Think of a vector as an arrow with a direction and a length. Depending on the input, the same arrow can be stretched, shortened, or reversed.
 
-**固定なのは出力ベクトル$\mathbf{w}$で、出力される値そのものではありません。** 入力によって強さが変わり、$a(x)$が負なら反対向きに書き込みます。SwiGLUの構造については[GLU Variants Improve Transformer](https://arxiv.org/abs/2002.05202)を参照してください。
+**The fixed quantity is the output vector $\mathbf{w}$, not the output value itself.** Strength depends on the input, and a negative $a(x)$ reverses the contribution. See [GLU Variants Improve Transformer](https://arxiv.org/abs/2002.05202) for the SwiGLU structure.
 
-![異なる文脈でも同じ出力ベクトルを使い、活性によって強さと符号が変わる概念図](../images/neuron-basis-recall/fixed-output-direction.png)
-*図3：図2の1ニューロンだけを取り出した概念図。同じ出力ベクトルを、活性に応じて伸縮・反転して加えます。係数2、0.5、−1と2次元の矢印は説明用で、今回のニューロンを測った値ではありません。*
+![Conceptual illustration: different contexts scale or reverse the same fixed output vector](../images/neuron-basis-recall/fixed-output-direction.png)
+*Figure 3. A conceptual view of one neuron from Figure 2. Its activation scales or reverses the same output vector. The coefficients 2, 0.5, and −1 and the two-dimensional arrows are illustrative, not measured neuron values from this experiment.*
 
-この構造に注目すれば、発火する文章を集めるだけでなく、「何を書き込む部品なのか」を調べられます。ただし、同じベクトルでも実際の影響は周囲の状態や後続の計算に左右されるため、「いつでも必ず同じ単語を出す装置」という意味ではありません。
+This structure lets us investigate what a neuron writes, rather than only collecting texts that activate it. Its actual effect still depends on the surrounding state and subsequent computation. A fixed vector is not a device that always produces one fixed word.
 
-Neuron Basisの研究は、発火文脈と出力方向の両方を使って役割の仮説を立て、ニューロンを止めたり出力方向を加えたりして、その仮説を確かめています。多義性が全て解決したという主張ではなく、出力まで見ると、以前より解釈できる場合がある、という捉え方が大切です。
+The Neuron Basis research uses both activation contexts and output directions to form hypotheses, then tests them by ablating neurons or adding output directions. The point is that output analysis can make some neurons more interpretable, not that all polysemanticity has been solved.
 
-## Anthropicが確認した「9割以上」とは
+## What does Anthropic's "over 90%" result mean?
 
-出力ベクトルが固定でも、その先にある層が違えば、効果の意味も変わってしまうかもしれません。そこで原著は、**ある語を出しやすくするニューロンの出力方向を、別の層へ加えても、その語を押し上げるか**を調べました。
+Even with a fixed output vector, later layers might interpret its contribution differently. The original research therefore asked: **if a neuron's output direction promotes a target token, does adding that direction at another layer still promote the token?**
 
-考え方をつかむため、架空の「野球に関係するニューロン」を例にします。これは今回の記事に合わせた説明用の例で、原著の特定ニューロンを紹介するものではありません。
+Consider a hypothetical baseball-related neuron. This is an illustration for this article, not an identification of a particular neuron in the original paper.
 
-このニューロンが書き込む矢印を取り出し、元の層とは違う層へ足してみます。前の方に足しても、少し後ろに足しても、`baseball`を出しやすくする効果があったとしたら、どうでしょうか。
+Take the direction it writes and add it at a different layer. If adding it earlier or somewhat later still promotes `baseball`, that strengthens the interpretation of this direction as contributing baseball-related information.
 
-その矢印を「野球に関係する情報の書き込み」と見立てる根拠が強くなります。逆に、足す層によって野球にも天気にも全く別の働きをするなら、一つのニューロンに役割の名前を付けるのは難しくなります。
+If the effect instead changed arbitrarily from baseball to weather depending on the layer, assigning a stable role would be harder.
 
-ここで移すのは、入力への反応を決める部分を含むニューロン全体ではなく、**そのニューロンの出力方向だけ**です。その方向が、違う層でも同じ対象語を促すかを確かめます。
+The experiment transfers **only the output direction**, not the entire neuron and its input-dependent activation mechanism.
 
-後続層の処理を経て効くタイプでは、選定した「概念×加えた層」の**90.4～97.5%**で、同じ大きさのランダム方向より対象語の出力スコアを高めました。
+For indirect effects that act through subsequent processing, the target-token output score exceeded that of a same-magnitude random direction in **90.4–97.5% of selected concept–layer pairs**.
 
-|モデル|選定した概念数|ランダム対照を上回った概念×層の割合|
+| Model | Selected concepts | Concept–layer pairs outperforming random controls |
 |---|---:|---:|
-|Llama-3.1-8B-Instruct|1,254|97.5%|
-|Qwen3-8B|141|91.4%|
-|Qwen3-14B|926|93.3%|
-|OLMo-3-32B|147|90.4%|
+| Llama-3.1-8B-Instruct | 1,254 | 97.5% |
+| Qwen3-8B | 141 | 91.4% |
+| Qwen3-14B | 926 | 93.3% |
+| OLMo-3-32B | 147 | 90.4% |
 
-出典：[Neuron Basis研究、Finding 2・Appendix C.2のTable C1](https://alignment.anthropic.com/2026/neuron-basis-theory/)。表は間接型の結果で、モデルの最後の10%の層を除いた集計です。元の層で対象語を安定して押し上げる方向を選んでから調べています。全ニューロンの意味を解明できた割合や、対象語を必ず生成した割合ではありません。
+Source: [Neuron Basis research, Finding 2 and Appendix C.2, Table C1](https://alignment.anthropic.com/2026/neuron-basis-theory/). These indirect-effect results exclude the final 10% of layers. Directions were first selected for reliably promoting their target token at the original layer. The percentages are not the fraction of all neurons whose meaning was explained, nor the fraction of cases in which the target token was necessarily generated.
 
-この結果は、**選定したニューロンの書き込み方向が、層を移しても同じ概念を促す働きを保ちやすい**ことを支持します。「固定の矢印」という構造上の話に加えて、その方向の効果が介入でも確かめられた点が重要です。
+The result supports the idea that **selected neuron output directions often retain a concept-related effect when moved across layers**. It adds intervention evidence to the architectural fact that an output vector is fixed.
 
-ニューロン単位の解析を後押しするのは、ここです。**「どんな入力で反応する部品か」に加え、「何の情報を足す部品か」という、確かめられる役割の仮説を立てやすくなる。** 複雑な計算を、実際の部品の働きとして少しずつ調べる足がかりになります。層を移した実験の結果なので、あらゆる入力で意味が同じだと保証するものではありません。
+This is why it encourages neuron-level analysis: **we can form testable hypotheses about what a component adds, alongside hypotheses about what activates it.** That gives us a practical way to investigate a complex computation in terms of its original components. Cross-layer results do not guarantee identical meaning in every possible input context.
 
-また原著は、出力への効果を測定できた中間層ニューロンの正負の方向について、1回の活性で無関係な2概念を同時に加えるタイプが、無作為標本では約1%以下だったと報告しています。入力で何に反応するかと、出力へ何を足すかを分ける意義を示す結果です。[原著Finding 1・Appendix B](https://alignment.anthropic.com/2026/neuron-basis-theory/)
+The original work also reports that, in a random sample of eligible signed mid-layer neuron directions with measurable output effects, roughly 1% or fewer added two unrelated concepts in a single activation. This further motivates separating what activates a neuron from what it writes. See [Finding 1 and Appendix B](https://alignment.anthropic.com/2026/neuron-basis-theory/).
 
-今回の手元の実験では、この層移植実験や多義性の頻度調査は行っていません。原著の結果を手がかりに、ニューロンの意味を読み、実際の回答への寄与を調べる方針を採りました。
+My local experiment did not repeat the layer-transfer experiment or the polysemanticity-frequency survey. It used those findings as motivation to read neuron directions and test their contributions to particular answers.
 
-## 元のニューロンを直接調べる方向へ
+## Returning to the model's original components
 
-Anthropicは2026年12月の[Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html)で、特定の振る舞いに関係する部品を調べる際、ニューロンやAttention headなど、元モデルの部品を主に研究していると説明しています。
+Anthropic's December 2026 [Interpretability team priorities update](https://transformer-circuits.pub/2026/priorities-update/index.html) describes a focus on original model components, including neurons and attention heads, when investigating specific behaviors.
 
-元の部品を使えば、役割について立てた仮説を、そのモデルへ直接介入して確かめられます。代わりのモデルで捉えきれない部分を気にせず、元の計算を対象にできる点も挙げられています。これはSAEを全面的に否定する話ではなく、研究の重点の変化です。
+Working with original components allows hypotheses to be tested by direct interventions on the original model. The update also discusses studying the original computation without depending on what a replacement model captures. This is a change in research emphasis, not a wholesale rejection of SAEs.
 
-一方、[Neuron Lens](https://neuron-lens.com/)は、個々のニューロンについて、どんな文章で反応するか、何を書き込む方向と読めるかなどの資料を調べられるツールです。J-Lensという読み取り手法と、Neuron Lensというツール・カタログは区別して使っています。
+[Neuron Lens](https://neuron-lens.com/) provides descriptions, readouts, and activation evidence for individual neurons. J-Lens, the readout method, is distinct from Neuron Lens, the tool and catalog.
 
-こうした資料を使うと、候補ニューロンを単に番号で扱うだけでなく、「野球関連の方向を書き込む部品かもしれない」という仮説を立てられます。すると、次の問いが生まれます。
+Instead of treating a candidate as just an index, we can form a hypothesis such as "this component may write a baseball-related direction."
 
-**その部品は、この選手について「野球」と答えるとき、本当に使われているのだろうか。**
+That leads to a concrete question:
 
-Anthropicの層移植実験が調べたのは、「その出力方向が、層を変えても同じ概念を促すか」です。今回調べるのは、「その部品の書き込みを止めると、この人物の競技を答えるときの出力に影響するか」です。
+**Does this component actually contribute when the model answers "baseball" for this athlete?**
 
-野球の回答を強く支える部品なら、止めたときに`baseball`が出にくくなるはずです。一方、ほかの部品から十分な支えがあれば、答えは変わらないかもしれません。この予測を、手元のQwen3-4Bで確かめました。
+Anthropic's layer-transfer experiment asks whether a direction promotes the same concept at other layers. My experiment asks whether stopping a component's contribution at a particular name position affects the answer about that person's sport.
 
-## ここからは手元の実測：確認したかったこと
+If the component strongly supports a baseball answer, ablating it should make `baseball` less likely. If other components provide enough support, the answer may remain unchanged. I tested this in Qwen3-4B.
 
-ここまでの図は構造や見方を説明するためのもので、「9割以上」などの数値はAnthropicの報告です。以下では、**手元でニューロンを実際に操作して、何が変わったか**を紹介します。
+## The local experiment: what I wanted to test
 
-|ここまでの説明・原著の結果|今回の実験の範囲|
+The preceding figures explain architecture and concepts; the "over 90%" figures are Anthropic's results. From here, the article describes **what changed when I directly manipulated neurons in the local model**.
+
+| Earlier explanation or published finding | Scope of this experiment |
 |---|---|
-|図1：「月」などの特徴を並べた共有メモの比喩|人物名から競技を答えるときの活性と回答への影響|
-|図2：SwiGLU型MLPの構造とJ-Lensの読み取り先|その構造にある候補ニューロンの選定、説明との照合、ゼロ化|
-|図3：固定の矢印を活性で伸縮・反転する例|候補の働きを0にした前後の回答と正解表記確率|
-|Anthropic：別の層へ加えた出力方向の効果が約9割以上で対照を上回る|今回は未追試。人物名位置の候補をゼロ化する実験を実施|
+| Figure 1: shared-note analogy using moon-related features | Activations and answer effects during athlete-to-sport recall |
+| Figure 2: SwiGLU structure and J-Lens readout target | Candidate selection, comparison with descriptions, and zero ablation |
+| Figure 3: activation scales or reverses a fixed output arrow | Answers and correct-alias probabilities before and after zeroing |
+| Anthropic: transferred directions outperform controls in over 90% of selected concept–layer pairs | Not repeated here; this experiment ablated candidates at name-token positions |
 
-課題はシンプルです。
+The task was simple:
 
 ```text
-人物名 → 主な競技
+Athlete name → Primary sport
 ```
 
-Qwen3-4Bに選手の競技を尋ね、回答に関係しそうなMLPニューロンを探します。
+I asked Qwen3-4B about athletes' sports and looked for MLP neurons likely to contribute to the answer.
 
-10人で手法を調整した後、回答を見る前に選んだ100人を調べました。低知名度で安定して正答する例が不足したため、元100人を保持して補助標本を別に選別し、最終介入はバスケットボール・野球の16人としました。この16人は正答を条件に選んだ探索用の標本で、元100人の成績とは分けています。
+After developing the method with 10 athletes, I evaluated a separate 100-person cohort selected before inspecting answers. There were too few reliably correct low-popularity examples, so I retained the original cohort and screened supplemental samples separately. The final intervention study used 16 basketball and baseball athletes. They were selected for correct screening answers and are treated as a separate exploratory sample, not combined with the original cohort's accuracy.
 
-手順は、次のようにしました。
+The procedure was:
 
-1. 候補を探す質問を、人物ごとに2種類用意する。
-2. 全36層のMLPから、正解競技を他の競技より押し上げると推定される候補を選ぶ。
-3. 候補選びに使っていない別の2種類の質問で、候補を一時的に止める。
-4. 同じ層から同じ個数をランダムに止めた場合と比べる。
+1. Prepare two selection prompts for each athlete.
+2. Search all 36 MLP layers for candidates estimated to promote the correct sport over competing sports.
+3. Temporarily ablate candidates using two other, held-out prompts.
+4. Compare with ablation of the same number of random neurons from the same layers.
 
-推定の大きい候補が、本当に大きな影響を持つとは限らないので、最後の介入による確認が必要です。候補は人物ごとに選び、人名の最後のトークン位置でだけ働きを0にしました。重みを書き換えたり、モデルを再学習したりしたわけではありません。
+An estimated contribution is not a guarantee of a large intervention effect, so the last step matters. Candidates were selected per athlete and zeroed only at the final token of the person's name. Model weights were not changed, and the model was not retrained.
 
-候補は競技間の回答スコアへの推定寄与で選び、Lensの説明は後から照合しました。説明の読みやすさや、評価用の回答を見て候補を選び直していません。
+Candidate ranking used estimated contributions to the contrastive sport score. Lens descriptions were consulted afterward. Candidates were not reselected for readable descriptions or based on evaluation answers.
 
-ランダム対照は、候補と**層ごとの個数・人名内の介入位置**を揃えた3集合です。例えば候補がある層に2個、別の層に3個なら、対照もその層から同じ個数を選びます。本人の上位100候補との重複は避けました。ただし、活性の大きさまでは揃えていません。
+The three random control sets matched **the number of neurons per layer and the intervention position within the name**. If a candidate set contained two neurons from one layer and three from another, a random set contained the same counts from those layers. Controls excluded that athlete's top 100 candidates. Activation magnitude was not matched.
 
-また、`hockey`と`ice hockey`のような表記の違いも考慮しました。答え方が少し変わっただけで「知識を失った」と判定しないためです。
+Scoring allowed equivalent answer forms, such as `hockey` and `ice hockey`, so a wording change alone would not be mistaken for loss of knowledge.
 
-## 候補を止めると、回答が変わった
+## Turning off candidates changed answers
 
-通常時は、16人×2種類の聞き方、計32回答のうち28回答が正解でした。
+Without intervention, 28 of the 32 responses were correct: 16 athletes, each with two evaluation prompts.
 
-|条件|正答数|
+| Condition | Correct answers |
 |---|---:|
-|通常時|28/32|
-|人物ごとの候補上位1個を止める|21/32|
-|上位5個を止める|22/32|
-|上位20個を止める|18/32|
-|上位100個を止める|12/32|
-|同じ層・同じ個数をランダムに止める|各条件・3集合とも28/32|
+| Baseline | 28/32 |
+| Ablate each athlete's top 1 candidate | 21/32 |
+| Top 5 | 22/32 |
+| Top 20 | 18/32 |
+| Top 100 | 12/32 |
+| Layer- and count-matched random ablation | 28/32 at every k for all three sets |
 
-32回答は32人ではなく、同じ16人への二つの質問です。通常時に誤答した例も入れ替えず、そのまま残しています。
+These are 32 answers from 16 people, not 32 independent people. Baseline failures were retained without replacing athletes.
 
-選んだ1個を止めただけでも、7回答が正答から非正答へ変わりました。ランダムに止めた場合には見られなかった変化です。今回の候補抽出が、回答に実際に寄与する部品を拾えていたと考える根拠になります。
+Ablating just one selected candidate changed seven correct answers into incorrect ones. The matched random controls did not show this accuracy decrease. This is evidence that the ranking identified components contributing to the answers.
 
-止める個数を増やすほど単純に悪化するわけではありません。上位1個から5個へ増やすと、Lopesの2回答が正答へ戻る一方、Cabreraの1回答が非正答となり、合計が21→22になりました。
+More ablated candidates did not simply mean fewer correct answers. Moving from top-1 to top-5 restored both Lopes answers but made one Cabrera answer incorrect, changing the total from 21 to 22.
 
-候補順位は別の質問での局所的な推定なので、複数の部品を同時に止めた結果まで正確に予測するものではありません。後続処理の相互作用や別経路の影響が考えられますが、どの仕組みがこの逆転を起こしたかは未確認です。
+The ranking is a local estimate computed on different prompts, not a complete prediction of simultaneous multi-neuron interventions. Interactions in subsequent processing or alternative routes are possible explanations, but this experiment did not identify which mechanism caused the reversal.
 
-上位100個の除去後に非正答だった20回答（正答から変わった16回答を含む）を保存文で見直すと、いずれも先頭には別競技の名前がありました。例えばZimmermanは`basketball`から`baseball`、Schmitzの一方の質問では`baseball`から`golf`へ変わっています。これは保存済み回答の事後確認で、採点は変更していません。
+A post-hoc review of saved top-100 outputs found that all 20 incorrect responses, including the 16 that had been correct at baseline, began with another sport. For example, Zimmerman changed from `basketball` to `baseball`, and one Schmitz answer changed from `baseball` to `golf`. This inspection did not change the scoring.
 
-ただし、後続の説明で競技が食い違ったり、別の質問へ脱線したりする例もありました。最大12トークンの生成だけを見ているため、一般的な文章生成能力が保たれたかどうかまでは評価できません。正答数の低下を、そのまま知識の消去とは解釈しません。
+Some continuations later contradicted the initial sport or drifted into another question. Generations were limited to 12 new tokens, so these observations do not establish preserved general language-generation quality. Reduced accuracy is not, by itself, evidence that knowledge was erased.
 
-## 「野球関連」と読める同じ部品でも、頼り方が違う
+## Athletes can share a baseball-related component but depend on it differently
 
-Neuron LensとJ-Lensを照合すると、競技に関係すると解釈できる候補が見つかりました。候補とランダム対照の計88ニューロンについて資料を保存しています。
+Neuron Lens and J-Lens readouts suggested sport-related interpretations for some candidates. Evidence was saved for 88 unique candidate and random-control neurons.
 
-例えば、Davey LopesとMariano Riveraでは、同じニューロン`L8:N6376`が最上位候補になりました。実際に観測した活性の符号に対応する説明や読み出しは、野球やMLBに関係していました。層番号は0始まりです。
+For Davey Lopes and Mariano Rivera, the same neuron, `L8:N6376`, ranked first. Descriptions and readouts for the actually observed activation sign were consistent with baseball and MLB. Layer indices are zero-based.
 
-ところが、そのニューロンを止めた結果は違いました。
+Yet ablating that neuron produced different outcomes:
 
-|人物|ある聞き方での通常回答|同じ候補1個を止めた後|
+| Athlete | Baseline answer on one evaluation prompt | After ablating the shared top candidate |
 |---|---|---|
-|Davey Lopes|baseball|golf|
-|Mariano Rivera|baseball|baseball|
+| Davey Lopes | baseball | golf |
+| Mariano Rivera | baseball | baseball |
 
-この聞き方での正解表記の確率は、Lopesでは約93.3%から約1.6%へ下がりました。一方、Riveraでは約99.5%から約99.8%で、野球という回答を維持しました。
+On this prompt, Lopes's correct-alias probability fell from about 93.3% to about 1.6%. Rivera's changed from about 99.5% to about 99.8%, and the answer remained baseball.
 
-同じ部品を共有していても、そこにどれだけ頼っているかは異なるわけです。
+Sharing a component does not imply depending on it equally.
 
-ここで、Anthropicの結果とのつながりが見えてきます。出力方向の意味を手がかりに「野球に関係する部品かもしれない」と考え、実際に止めてみる。その結果、Lopesのこの回答には影響があり、Riveraのこの回答は保たれました。**意味を読み取ることを出発点に、特定の回答での役割を検証する**という流れです。
+This is the connection to Anthropic's results: output-direction meaning motivates a hypothesis that a component is baseball-related, and intervention tests its role in a particular answer. Here, the intervention affected Lopes's answer while Rivera's answer was maintained. **Interpreting meaning becomes a starting point for testing a component's actual contribution.**
 
-ここから「Riveraには別の経路があるのでは」と考えることはできますが、今回、その経路全体まで特定したわけではありません。また、この2例は結果を見た後の説明例です。競技と直接結びつかない説明を持つ候補や、止めても影響の小さい候補も残しています。
+Rivera may have other supporting routes, but this study did not trace them. These two cases were also chosen as explanatory examples after inspecting the results. Candidates with descriptions unrelated to the sport, and candidates with small intervention effects, remain in the records.
 
-Neuron Lensの説明は、自動生成された役割の仮説です。説明だけを見て「野球の知識の保存場所」と決めず、介入結果と合わせて読む必要がありました。
+Neuron Lens descriptions are automatically generated role hypotheses. Descriptions alone do not identify a storage location for baseball knowledge; they need to be read alongside interventions.
 
-## 過去研究の、どこを確かめられたのか
+## Which ideas from prior work did this confirm?
 
-今回、過去研究と同じ方向の現象を確認できたのは、主に次の点です。
+The following observations were consistent with ideas from earlier research:
 
-|過去研究の考え方・知見|今回確認できたこと|
+| Prior idea or finding | What this experiment observed |
 |---|---|
-|[Knowledge Neurons](https://arxiv.org/abs/2104.08696)：事実に関係するニューロンを探し、その操作で事実の表出を変えられる|別モデル・別の抽出法でも、候補への介入で競技の回答が変わった|
-|[Neuron Basisの研究](https://alignment.anthropic.com/2026/neuron-basis-theory/)：出力方向も読むことで、事実に関係するニューロンの意味を調べられる|一部の候補で、競技に関係する読み出しと介入効果が整合した|
-|[Activation Patchingの方法論研究](https://arxiv.org/abs/2309.16042)：評価指標や介入方法によって局在結果が変わる|予備実験で、表記の扱いや候補抽出法を変えると、候補や介入効果が変わった|
+| [Knowledge Neurons](https://arxiv.org/abs/2104.08696): identify fact-related neurons and change the expression of facts by manipulating them | Candidate interventions changed sport answers in a different model using a different selection method |
+| [Neuron Basis research](https://alignment.anthropic.com/2026/neuron-basis-theory/): output-direction analysis can help interpret fact-related neurons | Some sport-related readouts were consistent with intervention effects |
+| [Activation Patching methodology](https://arxiv.org/abs/2309.16042): localization depends on metrics and intervention methods | In the pilots, changing alias handling and candidate extraction changed candidates and measured effects |
 
-一方、「有名な人ほど知識が少数のニューロンに集まり、そうでない人ほど分散する」という関連は、今回の結果では確定できませんでした。高知名度群の平均効果は大きかったものの、一部の人物への集中や、逆方向の組もあったためです。
+These are related observations, not a reproduction of every protocol or quantitative claim in those papers.
 
-ニューロンを止めて答えが変わることから、知識の全てがそこに保存されているとも言えません。人物を認識する処理、競技を思い出す処理、答えの単語を出す処理のどこに効いたかは、さらに切り分ける必要があります。今回の小標本とランダム3集合から、統計的な有意差や普遍性も主張していません。
+The study did not establish that knowledge about famous people is concentrated in fewer neurons while knowledge about less famous people is distributed. The high-popularity group had larger mean effects, but some effects were dominated by a few athletes, and some pairs showed the opposite pattern.
 
-## ニューロン単位で調べられると、何がうれしいのか
+An answer changing after ablation also does not show that all relevant knowledge is stored in the ablated unit. The intervention might affect recognizing a person, retrieving a sport, or producing the answer word. These possibilities require further separation. This small sample and three random control sets do not support claims of statistical significance or universality.
 
-今回、面白かったのは、「内部の数値から、それらしい言葉が読めた」というところから、もう一歩進めたことです。
+## Why is neuron-level analysis useful?
 
-**役割の仮説を立て、元モデルの部品を操作し、答えがどう変わるかを確かめられる。** ここに、ニューロン単位の解析の魅力があります。
+The interesting step was moving beyond reading plausible words from internal numbers.
 
-例えば「この部品は野球に関係しそうだ」と考えたなら、それを止めたときの予測を立てられます。結果が合うこともあれば、同じ部品を使う別の人物では答えが変わらないこともあります。その違いが、次に調べる問いになります。
+**We can propose a role, manipulate an original component of the model, and test what happens to an answer.**
 
-LLMの全体像を理解できたわけではありません。それでも、実際に答えを変える部品に触れ、その意味を少しずつ検証できることは、仕組みを調べる具体的な足がかりになります。
+A hypothesis that a component is baseball-related leads to a prediction about ablating it. Sometimes that prediction holds. Another athlete using the same component may retain the answer. That difference becomes the next research question.
 
-### 実験・図・解釈資料について
+This is not a complete explanation of an LLM. It is a concrete way to investigate mechanisms by testing components that can actually change an answer.
 
-この記事の実験値は、追加実験を行わず固定済みの研究成果からまとめました。対象はQwen3-4Bのrevision `1cfa9a7208912126459214e8b04321603b3df60c`、最終介入は16人・2競技です。図1・図2は以前作成した図をもとに、今回の記事に合わせて説明と表記を調整しました。図1・図3は概念図、図2は構造図であり、実測した回路図や活性のグラフではありません。
+### Experiment, figures, and interpretation sources
 
-Neuron Lensの説明・読み出しは、a9lim and treetown, with Claudeによる[固定カタログ](https://huggingface.co/datasets/stdlogits/neuron-lens-qwen3/tree/cb7aed652361fe603240f12de6110302879263d0)（CC BY 4.0）を参照しました。J-Lensは[NeuronpediaのQwen3-4B fit](https://huggingface.co/neuronpedia/jacobian-lens/tree/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext)を使用しました。参照カタログ・fitの厳密な重みrevisionは不明で、モデルIDと形状の対応までの確認です。
+All local results in this article come from the fixed research release; no additional experiments were run for the article or its English translation. The model was Qwen3-4B at revision `1cfa9a7208912126459214e8b04321603b3df60c`. The final intervention sample contained 16 athletes across two sports.
 
-### 用語を見返したいときに
+Figures 1 and 2 were adapted from previously prepared project diagrams. Figures 1 and 3 are conceptual illustrations, and Figure 2 is an architectural schematic. None is a measured circuit diagram or activation plot. Their original Japanese labels are retained.
 
-|用語|この記事での意味|
+Neuron Lens descriptions and readouts came from the [pinned catalog](https://huggingface.co/datasets/stdlogits/neuron-lens-qwen3/tree/cb7aed652361fe603240f12de6110302879263d0), by a9lim and treetown, with Claude, under CC BY 4.0. J-Lens used [Neuronpedia's Qwen3-4B fit](https://huggingface.co/neuronpedia/jacobian-lens/tree/725c0b375bb3b5a8b3a2883744c59ab34bd7145a/qwen3-4b/jlens/Salesforce-wikitext). Exact model weight revisions for the catalog and fit are unknown; correspondence was checked only at the model-ID and dimension level.
+
+For code and records, see the [README](../README.md), [detailed results](RESULTS.md), [reproduction guide](REPRODUCIBILITY.md), and [candidate mapping table](../published/exploratory-v5/neuron-lens-mapping.csv).
+
+### Glossary
+
+| Term | Meaning in this article |
 |---|---|
-|MLP|各位置の文脈に応じて、内部の特徴を更新する部品|
-|SwiGLU|今回のモデルが使うMLPの方式。活性と固定の出力方向を分けて考える|
-|残差ストリーム|各位置で、層をまたいで読み書きされる数値の状態|
-|J-Lens|内部の方向が、どのトークンを促すかを近似する読み取り手法|
-|Neuron Lens|ニューロンの説明・読み出し・活性例を調べるツール・カタログ|
-|介入・ゼロ化|特定の位置のニューロン活性を一時的に0にし、影響を測る操作|
+| MLP | A block that updates internal features according to the context at each position |
+| SwiGLU | The MLP structure used here, with context-dependent activations and fixed output directions |
+| Residual stream | The numerical state read and updated across layers at each position |
+| J-Lens | A method approximating which tokens an internal direction promotes |
+| Neuron Lens | A tool and catalog of neuron descriptions, readouts, and activation examples |
+| Intervention / zero ablation | Temporarily setting selected neuron activations at a specific position to zero and measuring the effect |

@@ -1,35 +1,43 @@
-# 公開予定内容の確認
+# Publication review
 
-既存の`50s-zerotohero/neuron-basis`を**Privateのまま**確認するための準備版です。Publicへの変更はこの作業に含めません。
+This is a review version of the existing `50s-zerotohero/neuron-basis` repository. **The repository remains private.** Changing it to public is outside the current preparation work.
 
-## 収録内容
+## Included
 
-- 実験・採点・介入・Lens・ローカルUIのソースとCPUテスト。
-- 軽量配布物だけを検証するモデル実験入口と、モデル不要の保存結果再集計。
-- 16人の入力・64基準値・544介入記録・候補一覧・表・グラフ。
-- 88照合カード。発火文脈の文章抜粋を除き、自動説明・読み出し・観測値を収録。
-- 元100人・補助標本の経緯を確認する小さな表。
-- 記事原稿、図3枚、PDF、再現手順、元コードと配布版の違い。
-- 所有者が選択した自作コードのMITライセンスと、第三者資料のクレジット。
+- Source code and CPU tests for experiments, scoring, interventions, lenses, and the local UI.
+- A portable model-experiment entry point that verifies the lightweight distribution, plus model-free reaggregation of saved results.
+- Inputs for 16 athletes, 64 baseline records, 544 intervention records, candidate lists, tables, and figures.
+- 88 interpretation cards containing automated descriptions, readouts, and observations, with activation-context excerpts removed.
+- Small tables documenting the original 100-person cohort and supplemental samples.
+- English repository documentation and article translation, the original Japanese article and PDF, three article illustrations, reproduction instructions, and differences between the historical and portable runners.
+- The owner's chosen MIT license for original code, with separate third-party attribution and terms.
 
-## 除外内容
+## Excluded
 
-モデル重み、全層テンソル、外部カタログ全表、J-Lens本体、巨大固定アーカイブ、API原文キャッシュ、UIの個別実行結果、ローカル用絶対パス入りのプレビュー、フォント本体。これらの原本は削除せずローカルに保持しています。
+Model weights, full-layer tensors, complete external catalog tables, the J-Lens binary, large frozen archives, raw API response caches, individual UI runs, previews containing personal absolute paths, and font files.
 
-## 検証
+These originals have not been deleted; they remain in the local research workspace.
 
-`python scripts/summarize_published_results.py`で、保存JSONから未介入28/32、上位1/5/20/100個で21/22/18/12、544条件、対照各28/32を再集計できます。元の科学的条件と人物の順序・組は保持しました。公開用モデル入口では、巨大アーカイブの代わりに軽量配布ハッシュを検証します。
+## Validation
 
-公開予定ファイルだけを別フォルダにコピーし、ローカルのモデル・テンソル・固定アーカイブなしで次を確認しました。Python環境は既存のロック済み環境を利用し、依存パッケージをゼロから再インストールする検証は行っていません。
+`python scripts/summarize_published_results.py` reaggregates the saved JSON records: 28/32 correct without intervention, 21/22/18/12 correct after ablating the top 1/5/20/100 candidates, and 28/32 for each random control set, across 544 intervention conditions. Scientific conditions, athlete order, and matched pairs are unchanged. The portable entry point verifies lightweight distribution hashes in place of the large historical archives.
 
-- 標準Pythonによる保存記録のハッシュ検証と再集計が成功。
-- CPUテスト133件が成功。モデルを読み込まない入力検証も成功。
-- 保存結果からのグラフ再生成が成功。
-- 配布ファイルの容量・種類、認証情報の既知パターン、個人用絶対パス、Markdown内のローカルリンクを検査。
-- 固定原本14,573ファイルと、保護対象の元データ・結果14,480ファイルをSHA256で検証し、一致。元の研究成果を保持。
+The following checks were completed using a separate directory containing only the files intended for distribution, without local model weights, tensors, or frozen archives. The existing locked Python environment was reused; installing all dependencies from scratch was not tested.
 
-テスト探索は`pytest.ini`で`tests/`に限定し、固定アーカイブ内の過去のテストを誤って収集しないようにしました。ローカルAPIのテストはサンドボックス内で待ち状態になったため、通常の実行環境で133件の完走を確認しました。
+- Hash verification and reaggregation succeeded using the Python standard library.
+- All 133 CPU tests passed. Input validation without model loading also passed.
+- Figures were regenerated from saved results.
+- File sizes and types, known credential patterns, personal absolute paths, and local Markdown links were checked.
+- SHA256 verification matched all 14,573 files in the frozen research snapshot and all 14,480 protected original data/result files.
 
-追加のモデル実験や介入は行っていません。GPU全行程を公開用入口から再実行したとは表示しません。
+`pytest.ini` limits test discovery to `tests/`, avoiding historical test copies inside frozen archives. Local API tests stalled inside the sandbox, so completion of all 133 tests was verified in the normal execution environment.
 
-[配布予定ファイルと容量・SHA256](publication-file-list.csv)／[ファイル検査の記録](publication-checks.json)／[再現手順](REPRODUCIBILITY.md)／[結果](RESULTS.md)
+No additional model experiments or interventions were performed. The full GPU workflow has not been rerun through the portable entry point. The English documentation changes do not alter scientific inputs, recorded scores, or experiment code.
+
+Translation checks confirmed unchanged data in all six result tables, unchanged commands in all 12 README/reproduction-guide Bash blocks, and retention of the article's 13 external research links. Distribution hashes, saved-result reaggregation, and frozen-original hashes were verified again. The export helper now leaves curated English documents untouched when rebuilding the data bundle.
+
+## Language scope
+
+README, reproduction instructions, data documentation, results, and the article preview are in English. The original Japanese Zenn draft, PDF, and illustration labels are retained. English captions explain the figures. Archived records and multilingual token readouts remain verbatim. The local UI still uses Japanese labels, which are quoted in its English guide.
+
+[File inventory, sizes, and SHA256 hashes](publication-file-list.csv) / [File-check record](publication-checks.json) / [Reproduction guide](REPRODUCIBILITY.md) / [Results](RESULTS.md)

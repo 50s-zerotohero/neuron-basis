@@ -2,10 +2,14 @@
 
 Mechanistic interpretability research environment for WSL/Linux with an NVIDIA GPU.
 
-The completed athlete-to-sport study is documented in the Japanese
-[published results report](RESULTS.md),
-covering the pilot, sampling and audits, 16-person interventions, Neuron Lens
-mapping, conclusions and limitations. The full local archive is excluded from the lightweight distribution. See [the data guide](DATA.md).
+The completed 16-person athlete-to-sport intervention study is documented in the
+[English results report](RESULTS.md), including Neuron Lens mapping, conclusions,
+and limitations. Small historical tables document earlier sampling and screening.
+The full local archive is excluded from the lightweight distribution. See
+[the data guide](DATA.md).
+
+The UI currently uses Japanese labels. This English guide quotes the actual
+button names so they can be matched to the interface.
 
 ## Setup
 

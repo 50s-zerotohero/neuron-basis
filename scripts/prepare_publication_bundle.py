@@ -3,11 +3,11 @@
 
 This preparation utility does not run a model or modify original experiments.
 End users can verify/reaggregate the prepared dataset without this utility.
+English documentation is maintained separately and is never regenerated here.
 """
 from pathlib import Path
 import hashlib
 import json
-import re
 import shutil
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -79,19 +79,9 @@ def main():
     write(PUBLIC/'source-provenance.json',provenance)
     write(PUBLIC/'manifest.json',{str(p.relative_to(ROOT)):digest(p) for p in sorted(PUBLIC.rglob('*'))
                                 if p.is_file() and p.name!='manifest.json'})
-    original=(SOURCE/'report.md').read_text()
-    def link(match):
-        target=match[1]
-        if '://' in target or target.startswith('#'):return match[0]
-        if target.startswith('../../../experiments/'):
-            return '](REPRODUCIBILITY.md)'
-        return '](../published/exploratory-v5/'+target+')'
-    report=re.sub(r'\]\(([^)]+)\)',link,original)
-    report=report.replace('\n\n','\n\n公開準備用の軽量版。実測値は原本と同一。全層テンソル、外部カタログ全体、固定アーカイブは配布に含めず、照合カードから発火文脈の抜粋を省略した。原本での検証結果と、この配布版で可能な再集計は区別する。\n\n',1)
-    (ROOT/'docs/RESULTS.md').write_text(report)
-    article=(ROOT/'articles/neuron-basis-recall.md').read_text().split('---',2)
-    title=json.loads(json.dumps(__import__('yaml').safe_load(article[1])))['title']
-    (ROOT/'docs/ARTICLE.md').write_text('# '+title+'\n\n'+article[2].lstrip().replace('](/images/','](../images/'))
+    # Keep curated English documents independent of raw-data export. In
+    # particular, rerunning this utility must not overwrite translations with
+    # the Japanese historical report or Zenn source.
     print(json.dumps(dict(files=len(provenance),public_bytes=sum(p.stat().st_size for p in PUBLIC.rglob('*') if p.is_file()),
                           new_model_experiments=0),ensure_ascii=False))
 

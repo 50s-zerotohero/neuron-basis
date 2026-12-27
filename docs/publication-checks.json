@@ -1,7 +1,7 @@
 {
   "status": "passed",
   "payload_files": 914,
-  "payload_bytes": 14125759,
+  "payload_bytes": 14125292,
   "maximum_file_bytes": 2886043,
   "excluded": [
     "model weights",

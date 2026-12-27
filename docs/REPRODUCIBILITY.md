@@ -1,18 +1,18 @@
-# 再現手順
+# Reproduction guide
 
-## 1. GPUもモデルも使わない再集計
+## 1. Reaggregate without a GPU or model
 
 ```bash
 python scripts/summarize_published_results.py
 ```
 
-標準ライブラリだけで`published/manifest.json`のハッシュを照合し、64基準値と544介入JSONを読みます。ノード座標、基準スコアとの対応、恒等sham、復元、人物ごとのE1/E2平均、ランダム3集合との差分を再集計し、配布した群平均・中央値と一致することを検証します。出力は`results/reproductions/saved-summary/`です。
+Using only the standard library, the script verifies hashes in `published/manifest.json` and reads 64 baseline records and 544 intervention JSON records. It checks neuron coordinates, baseline-score correspondence, identity shams, restoration, per-person E1/E2 averages, and differences from three random control sets. Reaggregated group means and medians must match the distributed results. Outputs go to `results/reproductions/saved-summary/`.
 
-保存された正誤を使う再集計であり、採点器を変更した再採点、テンソルからの候補再抽出、Neuron Lensの新規取得ではありません。生の生成文は[544条件CSV](../published/exploratory-v5/intervention-conditions.csv)とJSONから確認できます。
+This reuses recorded correctness judgments. It does not rescore answers with a modified scorer, reextract candidates from tensors, or fetch new Neuron Lens data. Inspect generated text in the [544-condition CSV](../published/exploratory-v5/intervention-conditions.csv) and corresponding JSON records.
 
-## 2. 記録環境とCPU検証
+## 2. Recorded environment and CPU checks
 
-Linux/WSL、Python 3.12、`uv.lock`を使用します。元実験はRTX 5090、bfloat16・eager Attention・TF32無効でした。[元の環境記録](../published/exploratory-v5/environment.json)
+Use Linux/WSL, Python 3.12, and `uv.lock`. The original experiment used an RTX 5090, bfloat16, eager attention, and disabled TF32. See the [original environment record](../published/exploratory-v5/environment.json).
 
 ```bash
 uv sync --locked
@@ -21,15 +21,15 @@ uv run python -m experiments.reproduce_exploratory_intervention --check
 uv run python scripts/summarize_published_results.py --plot
 ```
 
-`--check`は配布ハッシュ・16人と32選択用参照回答を検証し、モデルをロードしません。CPUテストは小さな合成モデルや保存データを使います。`--plot`は集計結果から記述平均の曲線を生成します。
+`--check` verifies distribution hashes, the 16-person sample, and 32 selection-reference answers without loading a model. CPU tests use small synthetic models and saved data. `--plot` generates descriptive mean curves from the aggregates.
 
-## 3. 外部依存の準備（意図してGPU実験を行う場合のみ）
+## 3. Prepare external dependencies for an intentional GPU run
 
-この節からはネットワーク取得や新しいモデル計算が発生します。Gitには外部重みやカタログ全表を同梱していません。
+The steps in this section download external files. The later `--run-model` command performs new model computation. External weights and complete catalog tables are not bundled in Git.
 
 ### Qwen3-4B
 
-revision：`1cfa9a7208912126459214e8b04321603b3df60c`。
+Revision: `1cfa9a7208912126459214e8b04321603b3df60c`.
 
 ```bash
 uv run hf download Qwen/Qwen3-4B --revision 1cfa9a7208912126459214e8b04321603b3df60c
@@ -37,41 +37,43 @@ uv run hf download Qwen/Qwen3-4B --revision 1cfa9a7208912126459214e8b04321603b3d
 
 ### J-Lens
 
-Neuronpediaのfit revision：`725c0b375bb3b5a8b3a2883744c59ab34bd7145a`。
+Neuronpedia fit revision: `725c0b375bb3b5a8b3a2883744c59ab34bd7145a`.
 
 ```bash
 uv run python scripts/download_jlens.py
 ```
 
-想定ファイル：`data/jlens/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt`。
-プロトコルのSHA256：`9c94a43ac2db2debbab36acb74480f49a3ac411fb3d7fa8e5461377028e74606`。
-モデルID・形状は対応しますが、fitの厳密な重みrevisionは不明です。[来歴](../data/JLENS.md)
+Expected file: `data/jlens/qwen3-4b/jlens/Salesforce-wikitext/Qwen3-4B_jacobian_lens.pt`.
+
+Protocol SHA256: `9c94a43ac2db2debbab36acb74480f49a3ac411fb3d7fa8e5461377028e74606`.
+
+The model ID and dimensions match, but the exact model weight revision used to fit the lens is unknown. See [provenance](../data/JLENS.md).
 
 ### Neuron Lens
 
-revision：`cb7aed652361fe603240f12de6110302879263d0`。
+Revision: `cb7aed652361fe603240f12de6110302879263d0`.
 
 ```bash
 uv run python scripts/prefetch_catalog.py
 ```
 
-`data/neuron_lens/`にlabels・reads・actsを保存します。取得元・SHA256を記録し、mapping段階で照合します。[出典と条件](../data/README.md)
+The script caches labels, reads, and acts under `data/neuron_lens/`. Sources and SHA256 hashes are recorded and checked during mapping. See [sources and terms](../data/README.md).
 
-## 4. 新しいモデル実験
+## 4. Run a new model experiment
 
 ```bash
 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 \
   uv run python -m experiments.reproduce_exploratory_intervention --run-model
 ```
 
-既定出力は`results/reproductions/exploratory-v5/`。人物・順序・競技・知名度層・4書式・k・乱数条件は固定です。全36層・全プロンプト位置の活性と残差を生成するため、数GBの出力と十分なGPUメモリが必要です。
+The default output is `results/reproductions/exploratory-v5/`. Athletes, order, sports, popularity strata, four prompt templates, k values, and randomization settings are fixed. Activations and residuals are captured at every prompt position across all 36 layers, requiring several GB of output and sufficient GPU memory.
 
-1. `evaluation`：未編集E1/E2基準値。誤答しても交換しない。
-2. `extract`：S1/S2のみでM2のsigned activation×gradientを計算。参照の生成・スコアを再現できるか確認。
-3. `mapping`：上位3個と第1ランダム集合の3個をNeuron Lens / J-Lensに照合。
-4. `intervene`：人名最終位置の上位1/5/20/100、同層ランダム3集合、恒等sham。各条件後に復元確認。
+1. `evaluation`: Record unedited E1/E2 baselines. Do not replace athletes with incorrect answers.
+2. `extract`: Compute signed activation × gradient for the M2 objective using S1/S2 only. Check replication of reference generations and scores.
+3. `mapping`: Compare the top three candidates and three neurons from the first random control set with Neuron Lens and J-Lens.
+4. `intervene`: Ablate the top 1/5/20/100 candidates at the final name-token position, apply three layer-matched random controls and identity shams, and verify restoration after every condition.
 
-段階指定例：
+Run selected stages:
 
 ```bash
 HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 \
@@ -80,9 +82,9 @@ HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1 \
   uv run python -m experiments.reproduce_exploratory_intervention --run-model --stages mapping intervene
 ```
 
-前提段階が未完了なら拒否します。再開時は保存ファイルと署名を確認します。コード・入力が変わった場合は、新しい`--output results/reproductions/別名`を指定してください。配布済みデータへの上書きは認めません。
+A stage refuses to run if its prerequisites are incomplete. Saved files and signatures are checked on resumption. If code or inputs change, choose a new directory with `--output results/reproductions/another-run`. Overwriting distributed data is not allowed.
 
-新しい実行の再集計：
+Reaggregate a new run:
 
 ```bash
 uv run python scripts/summarize_published_results.py \
@@ -90,14 +92,16 @@ uv run python scripts/summarize_published_results.py \
   --output results/reproductions/new-run-summary --plot
 ```
 
-## 5. 元コードとの差分と検証範囲
+## 5. Differences from the historical runner and validation scope
 
-元の`exploratory_intervention.py`は、固定済みの大きな履歴アーカイブに依存します。公開用`ReproductionPilot`は初期化と保護対象の検証先を軽量配布物へ置き換え、モデル読み込み・スコア・勾配取得・順位・照合・介入・復元は元クラスのメソッドを継承します。参照パスだけを配布先へ変更し、科学的な条件と人物は変更していません。新出力の署名は元の実行と区別します。
+The original `exploratory_intervention.py` depends on large frozen historical archives. The portable `ReproductionPilot` replaces initialization and the protected-artifact verification target with the lightweight distribution. It inherits the historical methods for loading the model, scoring, gradient extraction, ranking, mapping, intervention, and restoration. Only reference paths were redirected; scientific conditions and athletes are unchanged. New output signatures distinguish portable runs from the original run.
 
-公開準備で確認したのは、保存結果の再集計、CPUテスト、公開用入口のモデルを使わない入力検証です。新入口によるGPU全行程は未実施です。ハードウェア・ライブラリ差で許容差を超えた場合、基準を黙って緩めず停止します。
+Publication preparation verified saved-result reaggregation, CPU tests, and model-free input checks. The full GPU workflow has not been run through the portable entry point. If hardware or library differences exceed the tolerances, execution stops rather than silently relaxing the criteria.
 
-旧予備10人・名簿収集・アーカイブ用のソースも保持していますが、全ての入力・取得原文・テンソルは配布していません。新しいcloneでは、本ページの再集計と公開用モデル実験入口を使用してください。
+Source code for the earlier 10-person pilots, roster collection, and archiving is retained, but not all historical inputs, source responses, or tensors are distributed. In a fresh clone, use the saved-result aggregation and portable model entry point documented here.
 
-## 6. 記事PDFの扱い
+## 6. Article PDF
 
-[完成済みPDF](../exports/neuron-basis-recall.pdf)を同梱しています。`scripts/export_zenn_neuron_pdf.py`は記事用の補助ツールで、基本環境に加えてBeautifulSoup、fontTools、MarkdownIt、PyYAML、Pillow、PyMuPDF、PlaywrightのChromiumが必要です。現在のフォント設定はWSLから参照できるWindowsのMeiryoを前提とします。フォント本体は配布していません。これはモデル実験や保存結果の再集計には不要です。
+The [existing Japanese PDF](../exports/neuron-basis-recall.pdf) is included. `scripts/export_zenn_neuron_pdf.py` is an article-specific helper. In addition to the base environment, it requires BeautifulSoup, fontTools, MarkdownIt, PyYAML, Pillow, PyMuPDF, and Playwright's Chromium. Its current font configuration assumes Windows Meiryo fonts accessible from WSL. Font files are not distributed.
+
+PDF export is unnecessary for model experiments or saved-result aggregation. The [English article](ARTICLE.md) is provided as Markdown; the original Japanese PDF and illustration labels are retained.
